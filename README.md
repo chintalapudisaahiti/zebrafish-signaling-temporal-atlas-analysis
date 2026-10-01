@@ -33,11 +33,13 @@ Copy `code/.env.example` to `code/.env` (or to `.env` at the repository root) be
 
 Gene mapping also needs network access to ZFIN and Ensembl. `Rscript` and `org.Dr.eg.db` are optional; the mapping still runs if they are absent.
 
-DanioCell expression files are the Sur et al. 2023 matrix (GEO accession GSE223922). Place them in `data/daniocell/`:
+DanioCell expression files are the Sur et al. 2023 matrix. Gene names, cell IDs, and metadata are already in `data/daniocell/`. The count matrix is not in this repository.
+
+Download the UMI counts table from [Daniocell](https://daniocell.nichd.nih.gov/) (Data Availability). That page gives the counts file on GEO series [GSE223922](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223922): `GSE223922_Sur2023_counts.mtx.gz`. Decompress it and save it as `data/daniocell/Sur2023_counts.mtx`. If `data/daniocell/Sur2023_counts.npz` is already present, the scripts use that file instead.
 
 | File | Role |
 |------|------|
-| `Sur2023_counts.npz` | Count matrix (`Sur2023_counts.mtx` is accepted if the `.npz` is absent) |
+| `Sur2023_counts.mtx` or `Sur2023_counts.npz` | Count matrix. Download this file; it is not in the repository |
 | `GSE223922_Sur2023_counts_rows_genes.txt` | Gene name for each matrix row |
 | `GSE223922_Sur2023_counts_cols_cells.txt` | Cell ID for each matrix column |
 | `GSE223922_Sur2023_metadata.tsv` | Tissue (`tissue.name`) and stage (`stage.integer`) |
