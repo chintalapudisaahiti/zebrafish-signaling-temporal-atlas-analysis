@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04914",
+  "pathway_title": "Progesterone-mediated oocyte maturation",
+  "source_pathway_json": "dre04914.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04914.json"
+}

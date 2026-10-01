@@ -1,0 +1,48 @@
+canonical_symbol,gene_class,family,kegg_gene_id,sur2023_row_name,ensembl_gene_id,zfin_id,mapping_status
+abl1,NRTK,ABL family,dre:100000720,abl1,ENSDARG00000035187,ZDB-GENE-100812-9,verified_multi_source
+abl2,NRTK,ABL family,dre:570636,abl2,ENSDARG00000013841,ZDB-GENE-020809-2,verified_multi_source
+ackc,NRTK,,,,,,unresolved
+blk,NRTK,SRC family,dre:567764,blk,ENSDARG00000007783,ZDB-GENE-040724-106,verified_multi_source
+btk,NRTK,TEC family,dre:568653,btk,ENSDARG00000004433,ZDB-GENE-070531-1,verified_multi_source
+csk,NRTK,CSK family,dre:556454,csk,ENSDARG00000067996,ZDB-GENE-061103-493,verified_multi_source
+csk,NRTK,,,csk,ENSDARG00000067996,ZDB-GENE-061103-493,verified_multi_source
+csk,NRTK,,,csk,ENSDARG00000067996,ZDB-GENE-061103-493,verified_multi_source
+cskl,NRTK,CSK family,dre:101887133,cskl,,,verified_multi_source
+fer,NRTK,FES family,dre:565199,fer,ENSDARG00000012196,ZDB-GENE-060526-234,verified_multi_source
+fes,NRTK,FES family,dre:566739,fes,ENSDARG00000011449,ZDB-GENE-100812-10,verified_multi_source
+frk,NRTK,SRC family,dre:567549,frk,ENSDARG00000027807,ZDB-GENE-110411-7,verified_multi_source
+fyna,NRTK,SRC family,dre:373872,fyna,ENSDARG00000011370,ZDB-GENE-030903-5,verified_multi_source
+fynb,NRTK,SRC family,dre:574422,fynb,ENSDARG00000025319,ZDB-GENE-050706-89,verified_multi_source
+hck,NRTK,SRC family,dre:101885596,hck,ENSDARG00000058647,ZDB-GENE-090313-72,verified_multi_source
+itk,NRTK,TEC family,dre:798906,itk,ENSDARG00000017565,ZDB-GENE-990415-261,verified_multi_source
+jak1,NRTK,JAK family [OT],dre:30280,jak1,ENSDARG00000020625,ZDB-GENE-980526-142,verified_multi_source
+jak2a,NRTK,JAK family [OT],dre:30307,jak2a,ENSDARG00000104808,ZDB-GENE-980526-481,verified_multi_source
+jak2b,NRTK,JAK family [OT],dre:30298,jak2b,ENSDARG00000018882,ZDB-GENE-980526-123,verified_multi_source
+jak3,NRTK,JAK family [OT],dre:561370,jak3,ENSDARG00000010252,ZDB-GENE-070725-4,verified_multi_source
+lck,NRTK,SRC family,dre:414333,lck,ENSDARG00000102525,ZDB-GENE-040617-1,verified_multi_source
+lyn,NRTK,SRC family,dre:447804,lyn,ENSDARG00000067916,ZDB-GENE-040912-7,verified_multi_source
+matk,NRTK,CSK family,dre:567405,matk,ENSDARG00000074670,ZDB-GENE-070705-183,verified_multi_source
+pkdcca,NRTK,Other,dre:559418,pkdcca,ENSDARG00000035161,ZDB-GENE-081107-30,verified_multi_source
+pkdccb,NRTK,Other,dre:565254,pkdccb,ENSDARG00000038235,ZDB-GENE-130530-599,verified_multi_source
+ptk2aa,NRTK,FAK family,dre:386705,ptk2aa,ENSDARG00000100456,ZDB-GENE-031114-5,verified_multi_source
+ptk2ab,NRTK,FAK family,dre:142986,ptk2ab,ENSDARG00000004672,ZDB-GENE-020114-1,verified_multi_source
+ptk2ba,NRTK,FAK family,dre:557258,ptk2ba,ENSDARG00000022841,ZDB-GENE-080207-1,verified_multi_source
+ptk2bb,NRTK,FAK family,dre:245950,ptk2bb,ENSDARG00000039577,ZDB-GENE-020507-1,verified_multi_source
+ptk6a,NRTK,SRC family,dre:555232,ptk6a,ENSDARG00000017947,ZDB-GENE-081105-117,verified_multi_source
+ptk6b,NRTK,SRC family,dre:767734,ptk6b,ENSDARG00000059956,ZDB-GENE-060929-1150,verified_multi_source
+si:ch73-340m8.2,NRTK,,,si:ch73-340m8.2,ENSDARG00000040258,ZDB-GENE-110411-209,verified_multi_source
+src,NRTK,SRC family,dre:325084,src,ENSDARG00000008107,ZDB-GENE-030131-3809,verified_multi_source
+srms,NRTK,SRC family,dre:100192213,SRMS,ENSDARG00000077783,ZDB-GENE-081022-95,verified_multi_source
+styk1a,NRTK,Other,dre:101886109,styk1a,ENSDARG00000070950,ZDB-GENE-060503-428,verified_multi_source
+styk1b,NRTK,Other,dre:324714,styk1b,ENSDARG00000041947,ZDB-GENE-030131-3435,verified_multi_source
+syk,NRTK,SYK family,dre:405769,syk,ENSDARG00000008186,ZDB-GENE-040702-3,verified_multi_source
+tec,NRTK,TEC family,dre:571588,tec,ENSDARG00000098477,ZDB-GENE-030131-7499,verified_multi_source
+tnk1,NRTK,ACK family,dre:565029,tnk1,ENSDARG00000069433,ZDB-GENE-030131-7427,verified_multi_source
+tnk2a,NRTK,ACK family,dre:100148041,tnk2a,ENSDARG00000090646,ZDB-GENE-091118-85,verified_multi_source
+tnk2b,NRTK,,,tnk2b,ENSDARG00000104409,ZDB-GENE-110411-165,verified_multi_source
+tnk2b,NRTK,ACK family,dre:559119,tnk2b,ENSDARG00000104409,ZDB-GENE-110411-165,verified_multi_source
+txk,NRTK,TEC family,dre:100534735,txk,ENSDARG00000015068,ZDB-GENE-130530-553,verified_multi_source
+tyk2,NRTK,JAK family [OT],dre:100536675,tyk2,ENSDARG00000020326,ZDB-GENE-071116-4,verified_multi_source
+yes1,NRTK,SRC family,dre:407620,yes1,ENSDARG00000005941,ZDB-GENE-050126-1,verified_multi_source
+yrk,NRTK,SRC family,dre:337571,yrk,ENSDARG00000004378,ZDB-GENE-030131-9517,verified_multi_source
+zap70,NRTK,SYK family,dre:553615,zap70,ENSDARG00000015752,ZDB-GENE-050522-257,verified_multi_source

@@ -1,0 +1,378 @@
+{
+  "pathway_id": "dre03267",
+  "pathway_name_from_list": "Virion - Adenovirus - Danio rerio (zebrafish)",
+  "kegg_url": "https://www.kegg.jp/pathway/dre03267",
+  "kgml_url": "https://rest.kegg.jp/get/dre03267/kgml",
+  "kgml_attributes": {
+    "name": "path:dre03267",
+    "org": "dre",
+    "number": "03267",
+    "title": "Virion - Adenovirus",
+    "image": "https://www.kegg.jp/kegg/pathway/dre/dre03267.png",
+    "link": "https://www.kegg.jp/kegg-bin/show_pathway?dre03267"
+  },
+  "nodes": [
+    {
+      "entry_id": "3",
+      "name": "path:dre03267",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre03267",
+      "reaction": "",
+      "graphics": {
+        "name": "TITLE:Virion - Adenovirus",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 131,
+        "y": 58,
+        "width": 182,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "13",
+      "name": "ko:K19262",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K19262",
+      "reaction": "",
+      "graphics": {
+        "name": "K19262",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 437,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "42",
+      "name": "dre:550503 dre:564423 dre:791793",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:550503+dre:564423+dre:791793",
+      "reaction": "",
+      "graphics": {
+        "name": "vsig8a...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 519,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "43",
+      "name": "dre:103908881",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:103908881",
+      "reaction": "",
+      "graphics": {
+        "name": "103908881",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 204,
+        "y": 519,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "44",
+      "name": "ko:K05413",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K05413",
+      "reaction": "",
+      "graphics": {
+        "name": "K05413",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 258,
+        "y": 519,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "45",
+      "name": "ko:K04007",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K04007",
+      "reaction": "",
+      "graphics": {
+        "name": "K04007",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 149,
+        "y": 519,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "6",
+      "name": "ko:K25066",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K25066",
+      "reaction": "",
+      "graphics": {
+        "name": "K25066",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 165,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "5",
+      "name": "ko:K21076",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K21076",
+      "reaction": "",
+      "graphics": {
+        "name": "K21076",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 202,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "18",
+      "name": "ko:K26001",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26001",
+      "reaction": "",
+      "graphics": {
+        "name": "K26001",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 281,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "21",
+      "name": "ko:K26002",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26002",
+      "reaction": "",
+      "graphics": {
+        "name": "K26002",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 310,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "20",
+      "name": "ko:K26004",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26004",
+      "reaction": "",
+      "graphics": {
+        "name": "K26004",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 369,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "8",
+      "name": "ko:K26007",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26007",
+      "reaction": "",
+      "graphics": {
+        "name": "K26007",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 219,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "36",
+      "name": "ko:K26008",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26008",
+      "reaction": "",
+      "graphics": {
+        "name": "K26008",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 659,
+        "y": 219,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "37",
+      "name": "ko:K26009",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26009",
+      "reaction": "",
+      "graphics": {
+        "name": "K26009",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 247,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "38",
+      "name": "ko:K26010",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26010",
+      "reaction": "",
+      "graphics": {
+        "name": "K26010",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 275,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "39",
+      "name": "ko:K26011",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26011",
+      "reaction": "",
+      "graphics": {
+        "name": "K26011",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 339,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "41",
+      "name": "ko:K26013",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26013",
+      "reaction": "",
+      "graphics": {
+        "name": "K26013",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 403,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "62",
+      "name": "ko:K21923",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K21923",
+      "reaction": "",
+      "graphics": {
+        "name": "K21923",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 446,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "40",
+      "name": "ko:K26012",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26012",
+      "reaction": "",
+      "graphics": {
+        "name": "K26012",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 607,
+        "y": 365,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "19",
+      "name": "ko:K26003",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26003",
+      "reaction": "",
+      "graphics": {
+        "name": "K26003",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 95,
+        "y": 341,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    }
+  ],
+  "edges": [],
+  "reactions": []
+}

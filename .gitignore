@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+**/outputs/
+kegg/kegg_positive_control/Data/
+
+# Larger than GitHub's 100 MB file limit. Place or regenerate these locally.
+data/daniocell/Sur2023_counts.npz
+data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength.csv

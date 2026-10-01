@@ -1,0 +1,45 @@
+gene_class	family	kegg_gene_id	gene_symbol	description	source_brite	source_url
+NRTK	ABL family	dre:100000720	abl1	"tyrosine-protein kinase ABL1 isoform X1	K06619 ABL1; abelson tyrosine-protein kinase 1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	ABL family	dre:570636	abl2	"tyrosine-protein kinase ABL2	K08887 ABL2; abelson tyrosine-protein kinase 2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	ACK family	dre:565029	tnk1	"non-receptor tyrosine-protein kinase TNK1	K08885 TNK1; non-receptor tyrosine-protein kinase TNK1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	ACK family	dre:100148041	tnk2a	"activated CDC42 kinase 1 isoform X1	K08886 TNK2; activated CDC42 kinase 1 [EC:2.7.10.2 2.7.11.1]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	ACK family	dre:559119	tnk2b	"tyrosine kinase, non-receptor, 2b	K08886 TNK2; activated CDC42 kinase 1 [EC:2.7.10.2 2.7.11.1]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	CSK family	dre:101887133	cskl	"tyrosine-protein kinase CSK isoform X1	K05728 CSK; C-terminal Src kinase [EC:2.7.10.4]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	CSK family	dre:556454	csk	"tyrosine-protein kinase CSK	K05728 CSK; C-terminal Src kinase [EC:2.7.10.4]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	CSK family	dre:567405	matk	"megakaryocyte-associated tyrosine-protein kinase	K08888 MATK; megakaryocyte-associated tyrosine kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FAK family	dre:142986	ptk2ab	"focal adhesion kinase 1	K05725 PTK2; focal adhesion kinase 1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FAK family	dre:386705	ptk2aa	"protein tyrosine kinase 2aa	K05725 PTK2; focal adhesion kinase 1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FAK family	dre:245950	ptk2bb	"protein tyrosine kinase 2 beta, B	K05871 PTK2B; focal adhesion kinase 2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FAK family	dre:557258	ptk2ba	"protein-tyrosine kinase 2-beta isoform X2	K05871 PTK2B; focal adhesion kinase 2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FES family	dre:566739	fes	"tyrosine-protein kinase Fes/Fps	K07527 FES; tyrosine-protein kinase Fes/Fps [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	FES family	dre:565199	fer	"tyrosine-protein kinase Fer isoform X1	K08889 FER; tyrosine-protein kinase Fer [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	JAK family [OT]	dre:30280	jak1	"tyrosine-protein kinase JAK1 isoform X1	K11217 JAK1; Janus kinase 1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	JAK family [OT]	dre:30298	jak2b	"tyrosine-protein kinase JAK2	K04447 JAK2; Janus kinase 2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	JAK family [OT]	dre:30307	jak2a	"tyrosine-protein kinase JAK2a	K04447 JAK2; Janus kinase 2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	JAK family [OT]	dre:561370	jak3	"tyrosine-protein kinase JAK3	K11218 JAK3; Janus kinase 3 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	JAK family [OT]	dre:100536675	tyk2	"non-receptor tyrosine-protein kinase TYK2 isoform X1	K11219 TYK2; non-receptor tyrosine-protein kinase TYK2 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:567764	blk	"tyrosine-protein kinase Blk isoform X1	K08890 BLK; B lymphoid tyrosine kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:100332982	si	":ch73-340m8.2; tyrosine-protein kinase Src42A	K08892 FRK; fyn-related kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:567549	frk	"tyrosine-protein kinase FRK	K08892 FRK; fyn-related kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:373872	fyna	"tyrosine-protein kinase fyna	K05703 FYN; tyrosine-protein kinase Fyn [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:574422	fynb	"tyrosine-protein kinase fynb isoform X2	K05703 FYN; tyrosine-protein kinase Fyn [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:101885596	hck	"tyrosine-protein kinase HCK	K08893 HCK; hemopoietic cell kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:447804	lyn	"tyrosine-protein kinase Lyn	K05854 LYN; tyrosine-protein kinase Lyn [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:414333	lck	"tyrosine-protein kinase Lck isoform 1	K05856 LCK; lymphocyte cell-specific protein tyrosine kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:555232	ptk6a	"protein-tyrosine kinase 6	K08894 PTK6; protein tyrosine kinase 6 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:767734	ptk6b	"protein-tyrosine kinase 6b	K08894 PTK6; protein tyrosine kinase 6 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:325084	src	"proto-oncogene tyrosine-protein kinase Src	K05704 SRC; tyrosine-protein kinase Src [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:100192213	srms	"tyrosine-protein kinase Srms	K08895 SRMS; tyrosine-protein kinase Srms [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:407620	yes1	"tyrosine-protein kinase yes	K05705 YES1; tyrosine-protein kinase Yes [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SRC family	dre:337571	yrk	"tyrosine-protein kinase Fgr isoform 1	K17511 YRK; proto-oncogene tyrosine-protein kinase YRK [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	TEC family	dre:568653	btk	"tyrosine-protein kinase BTK	K07370 BTK; Bruton agammaglobulinemia tyrosine kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	TEC family	dre:798906	itk	"tyrosine-protein kinase ITK/TSK	K07363 ITK; IL2-inducible T-cell kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	TEC family	dre:571588	tec	"tyrosine-protein kinase Tec	K07364 TEC; tyrosine-protein kinase Tec [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	TEC family	dre:100534735	txk	"tyrosine-protein kinase Tec isoform X1	K08016 TXK; tyrosine-protein kinase TXK [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SYK family	dre:405769	syk	"tyrosine-protein kinase SYK isoform X1	K05855 SYK; spleen tyrosine kinase [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	SYK family	dre:553615	zap70	"tyrosine-protein kinase ZAP-70 isoform X1	K07360 ZAP70; tyrosine-protein kinase ZAP-70 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	Other	dre:101886109	styk1a	"tyrosine-protein kinase STYK1	K17510 STYK1; tyrosine-protein kinase STYK1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	Other	dre:324714	styk1b	"tyrosine-protein kinase STYK1b	K17510 STYK1; tyrosine-protein kinase STYK1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	Other	dre:561155	tyrosine-protein	"kinase STYK1 isoform X2	K17510 STYK1; tyrosine-protein kinase STYK1 [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	Other	dre:559418	pkdcca	"extracellular tyrosine-protein kinase PKDCC isoform X1	K17548 PKDCC; extracellular tyrosine-protein kinase PKDCC&#160; [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001
+NRTK	Other	dre:565254	pkdccb	"extracellular tyrosine-protein kinase PKDCC	K17548 PKDCC; extracellular tyrosine-protein kinase PKDCC&#160; [EC:2.7.10.2]"	dre01001	https://rest.kegg.jp/get/br:dre01001

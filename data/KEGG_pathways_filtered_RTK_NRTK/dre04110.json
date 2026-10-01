@@ -1,0 +1,16 @@
+{
+  "pathway_id": "dre04110",
+  "pathway_title": "Cell cycle",
+  "source_pathway_json": "dre04110.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:100000720",
+      "gene_symbol": "abl1",
+      "family": "ABL family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04110.json"
+}

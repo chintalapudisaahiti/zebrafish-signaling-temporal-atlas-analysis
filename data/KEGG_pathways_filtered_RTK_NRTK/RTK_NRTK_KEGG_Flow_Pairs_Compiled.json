@@ -1,0 +1,1649 @@
+[
+  {
+    "pathway": {
+      "pathway_id": "dre04012",
+      "pathway_title": "ErbB signaling pathway",
+      "extract_file": "dre04012.json",
+      "source_pathway_json": "dre04012.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:100000720",
+      "gene_symbol": "abl1",
+      "family": "ABL family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "19",
+      "48",
+      "63"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "19",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "activation",
+          "phosphorylation"
+        ]
+      },
+      {
+        "source_entry_id": "48",
+        "target_entry_id": "63",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04012",
+      "pathway_title": "ErbB signaling pathway",
+      "extract_file": "dre04012.json",
+      "source_pathway_json": "dre04012.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:570636",
+      "gene_symbol": "abl2",
+      "family": "ABL family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "19",
+      "48",
+      "63"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "19",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "activation",
+          "phosphorylation"
+        ]
+      },
+      {
+        "source_entry_id": "48",
+        "target_entry_id": "63",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04012",
+      "pathway_title": "ErbB signaling pathway",
+      "extract_file": "dre04012.json",
+      "source_pathway_json": "dre04012.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "19",
+      "69",
+      "49"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "19",
+        "target_entry_id": "69",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "69",
+        "target_entry_id": "49",
+        "arrow_kinds": [
+          "activation",
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04012",
+      "pathway_title": "ErbB signaling pathway",
+      "extract_file": "dre04012.json",
+      "source_pathway_json": "dre04012.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "19",
+      "69",
+      "49"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "19",
+        "target_entry_id": "69",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "69",
+        "target_entry_id": "49",
+        "arrow_kinds": [
+          "activation",
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04012",
+      "pathway_title": "ErbB signaling pathway",
+      "extract_file": "dre04012.json",
+      "source_pathway_json": "dre04012.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "19",
+      "69"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "19",
+        "target_entry_id": "69",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04370",
+      "pathway_title": "VEGF signaling pathway",
+      "extract_file": "dre04370.json",
+      "source_pathway_json": "dre04370.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "12",
+      "26"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "12",
+        "target_entry_id": "26",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04370",
+      "pathway_title": "VEGF signaling pathway",
+      "extract_file": "dre04370.json",
+      "source_pathway_json": "dre04370.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "12",
+      "26"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "12",
+        "target_entry_id": "26",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04370",
+      "pathway_title": "VEGF signaling pathway",
+      "extract_file": "dre04370.json",
+      "source_pathway_json": "dre04370.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "12",
+      "30"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "12",
+        "target_entry_id": "30",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:30121",
+      "gene_symbol": "flt4",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:30121",
+      "gene_symbol": "flt4",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:30121",
+      "gene_symbol": "flt4",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:796537",
+      "gene_symbol": "kdrl",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:796537",
+      "gene_symbol": "kdrl",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:796537",
+      "gene_symbol": "kdrl",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "70",
+      "43"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04510",
+      "pathway_title": "Focal adhesion",
+      "extract_file": "dre04510.json",
+      "source_pathway_json": "dre04510.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 2,
+    "path_entry_ids": [
+      "70",
+      "43",
+      "48"
+    ],
+    "arrow_kinds": [
+      "activation",
+      "phosphorylation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "70",
+        "target_entry_id": "43",
+        "arrow_kinds": [
+          "activation"
+        ]
+      },
+      {
+        "source_entry_id": "43",
+        "target_entry_id": "48",
+        "arrow_kinds": [
+          "phosphorylation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04540",
+      "pathway_title": "Gap junction",
+      "extract_file": "dre04540.json",
+      "source_pathway_json": "dre04540.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "59",
+      "49"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "59",
+        "target_entry_id": "49",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04540",
+      "pathway_title": "Gap junction",
+      "extract_file": "dre04540.json",
+      "source_pathway_json": "dre04540.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "59",
+      "49"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "59",
+        "target_entry_id": "49",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  },
+  {
+    "pathway": {
+      "pathway_id": "dre04540",
+      "pathway_title": "Gap junction",
+      "extract_file": "dre04540.json",
+      "source_pathway_json": "dre04540.json"
+    },
+    "rtk": {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    "nrtk": {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    "path_length": 1,
+    "path_entry_ids": [
+      "59",
+      "49"
+    ],
+    "arrow_kinds": [
+      "activation"
+    ],
+    "path_edges": [
+      {
+        "source_entry_id": "59",
+        "target_entry_id": "49",
+        "arrow_kinds": [
+          "activation"
+        ]
+      }
+    ]
+  }
+]

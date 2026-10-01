@@ -1,0 +1,1172 @@
+[
+  {
+    "pathway_id": "dre01100",
+    "pathway_name": "Metabolic pathways - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01100",
+    "kgml_url": "https://rest.kegg.jp/get/dre01100/kgml"
+  },
+  {
+    "pathway_id": "dre01200",
+    "pathway_name": "Carbon metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01200",
+    "kgml_url": "https://rest.kegg.jp/get/dre01200/kgml"
+  },
+  {
+    "pathway_id": "dre01210",
+    "pathway_name": "2-Oxocarboxylic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01210",
+    "kgml_url": "https://rest.kegg.jp/get/dre01210/kgml"
+  },
+  {
+    "pathway_id": "dre01212",
+    "pathway_name": "Fatty acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01212",
+    "kgml_url": "https://rest.kegg.jp/get/dre01212/kgml"
+  },
+  {
+    "pathway_id": "dre01230",
+    "pathway_name": "Biosynthesis of amino acids - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01230",
+    "kgml_url": "https://rest.kegg.jp/get/dre01230/kgml"
+  },
+  {
+    "pathway_id": "dre01232",
+    "pathway_name": "Nucleotide metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01232",
+    "kgml_url": "https://rest.kegg.jp/get/dre01232/kgml"
+  },
+  {
+    "pathway_id": "dre01250",
+    "pathway_name": "Biosynthesis of nucleotide sugars - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01250",
+    "kgml_url": "https://rest.kegg.jp/get/dre01250/kgml"
+  },
+  {
+    "pathway_id": "dre01240",
+    "pathway_name": "Biosynthesis of cofactors - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01240",
+    "kgml_url": "https://rest.kegg.jp/get/dre01240/kgml"
+  },
+  {
+    "pathway_id": "dre01320",
+    "pathway_name": "Sulfur cycle - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01320",
+    "kgml_url": "https://rest.kegg.jp/get/dre01320/kgml"
+  },
+  {
+    "pathway_id": "dre00010",
+    "pathway_name": "Glycolysis / Gluconeogenesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00010",
+    "kgml_url": "https://rest.kegg.jp/get/dre00010/kgml"
+  },
+  {
+    "pathway_id": "dre00020",
+    "pathway_name": "Citrate cycle (TCA cycle) - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00020",
+    "kgml_url": "https://rest.kegg.jp/get/dre00020/kgml"
+  },
+  {
+    "pathway_id": "dre00030",
+    "pathway_name": "Pentose phosphate pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00030",
+    "kgml_url": "https://rest.kegg.jp/get/dre00030/kgml"
+  },
+  {
+    "pathway_id": "dre00040",
+    "pathway_name": "Pentose and glucuronate interconversions - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00040",
+    "kgml_url": "https://rest.kegg.jp/get/dre00040/kgml"
+  },
+  {
+    "pathway_id": "dre00051",
+    "pathway_name": "Fructose and mannose metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00051",
+    "kgml_url": "https://rest.kegg.jp/get/dre00051/kgml"
+  },
+  {
+    "pathway_id": "dre00052",
+    "pathway_name": "Galactose metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00052",
+    "kgml_url": "https://rest.kegg.jp/get/dre00052/kgml"
+  },
+  {
+    "pathway_id": "dre00053",
+    "pathway_name": "Ascorbate and aldarate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00053",
+    "kgml_url": "https://rest.kegg.jp/get/dre00053/kgml"
+  },
+  {
+    "pathway_id": "dre00500",
+    "pathway_name": "Starch and sucrose metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00500",
+    "kgml_url": "https://rest.kegg.jp/get/dre00500/kgml"
+  },
+  {
+    "pathway_id": "dre00620",
+    "pathway_name": "Pyruvate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00620",
+    "kgml_url": "https://rest.kegg.jp/get/dre00620/kgml"
+  },
+  {
+    "pathway_id": "dre00630",
+    "pathway_name": "Glyoxylate and dicarboxylate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00630",
+    "kgml_url": "https://rest.kegg.jp/get/dre00630/kgml"
+  },
+  {
+    "pathway_id": "dre00640",
+    "pathway_name": "Propanoate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00640",
+    "kgml_url": "https://rest.kegg.jp/get/dre00640/kgml"
+  },
+  {
+    "pathway_id": "dre00650",
+    "pathway_name": "Butanoate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00650",
+    "kgml_url": "https://rest.kegg.jp/get/dre00650/kgml"
+  },
+  {
+    "pathway_id": "dre00660",
+    "pathway_name": "C5-Branched dibasic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00660",
+    "kgml_url": "https://rest.kegg.jp/get/dre00660/kgml"
+  },
+  {
+    "pathway_id": "dre00562",
+    "pathway_name": "Inositol phosphate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00562",
+    "kgml_url": "https://rest.kegg.jp/get/dre00562/kgml"
+  },
+  {
+    "pathway_id": "dre00190",
+    "pathway_name": "Oxidative phosphorylation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00190",
+    "kgml_url": "https://rest.kegg.jp/get/dre00190/kgml"
+  },
+  {
+    "pathway_id": "dre00910",
+    "pathway_name": "Nitrogen metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00910",
+    "kgml_url": "https://rest.kegg.jp/get/dre00910/kgml"
+  },
+  {
+    "pathway_id": "dre00920",
+    "pathway_name": "Sulfur metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00920",
+    "kgml_url": "https://rest.kegg.jp/get/dre00920/kgml"
+  },
+  {
+    "pathway_id": "dre00061",
+    "pathway_name": "Fatty acid biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00061",
+    "kgml_url": "https://rest.kegg.jp/get/dre00061/kgml"
+  },
+  {
+    "pathway_id": "dre00062",
+    "pathway_name": "Fatty acid elongation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00062",
+    "kgml_url": "https://rest.kegg.jp/get/dre00062/kgml"
+  },
+  {
+    "pathway_id": "dre00071",
+    "pathway_name": "Fatty acid degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00071",
+    "kgml_url": "https://rest.kegg.jp/get/dre00071/kgml"
+  },
+  {
+    "pathway_id": "dre00100",
+    "pathway_name": "Steroid biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00100",
+    "kgml_url": "https://rest.kegg.jp/get/dre00100/kgml"
+  },
+  {
+    "pathway_id": "dre00120",
+    "pathway_name": "Primary bile acid biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00120",
+    "kgml_url": "https://rest.kegg.jp/get/dre00120/kgml"
+  },
+  {
+    "pathway_id": "dre00140",
+    "pathway_name": "Steroid hormone biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00140",
+    "kgml_url": "https://rest.kegg.jp/get/dre00140/kgml"
+  },
+  {
+    "pathway_id": "dre00561",
+    "pathway_name": "Glycerolipid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00561",
+    "kgml_url": "https://rest.kegg.jp/get/dre00561/kgml"
+  },
+  {
+    "pathway_id": "dre00564",
+    "pathway_name": "Glycerophospholipid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00564",
+    "kgml_url": "https://rest.kegg.jp/get/dre00564/kgml"
+  },
+  {
+    "pathway_id": "dre00565",
+    "pathway_name": "Ether lipid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00565",
+    "kgml_url": "https://rest.kegg.jp/get/dre00565/kgml"
+  },
+  {
+    "pathway_id": "dre00600",
+    "pathway_name": "Sphingolipid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00600",
+    "kgml_url": "https://rest.kegg.jp/get/dre00600/kgml"
+  },
+  {
+    "pathway_id": "dre00590",
+    "pathway_name": "Arachidonic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00590",
+    "kgml_url": "https://rest.kegg.jp/get/dre00590/kgml"
+  },
+  {
+    "pathway_id": "dre00591",
+    "pathway_name": "Linoleic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00591",
+    "kgml_url": "https://rest.kegg.jp/get/dre00591/kgml"
+  },
+  {
+    "pathway_id": "dre00592",
+    "pathway_name": "alpha-Linolenic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00592",
+    "kgml_url": "https://rest.kegg.jp/get/dre00592/kgml"
+  },
+  {
+    "pathway_id": "dre01040",
+    "pathway_name": "Biosynthesis of unsaturated fatty acids - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre01040",
+    "kgml_url": "https://rest.kegg.jp/get/dre01040/kgml"
+  },
+  {
+    "pathway_id": "dre00230",
+    "pathway_name": "Purine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00230",
+    "kgml_url": "https://rest.kegg.jp/get/dre00230/kgml"
+  },
+  {
+    "pathway_id": "dre00240",
+    "pathway_name": "Pyrimidine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00240",
+    "kgml_url": "https://rest.kegg.jp/get/dre00240/kgml"
+  },
+  {
+    "pathway_id": "dre00250",
+    "pathway_name": "Alanine, aspartate and glutamate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00250",
+    "kgml_url": "https://rest.kegg.jp/get/dre00250/kgml"
+  },
+  {
+    "pathway_id": "dre00260",
+    "pathway_name": "Glycine, serine and threonine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00260",
+    "kgml_url": "https://rest.kegg.jp/get/dre00260/kgml"
+  },
+  {
+    "pathway_id": "dre00270",
+    "pathway_name": "Cysteine and methionine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00270",
+    "kgml_url": "https://rest.kegg.jp/get/dre00270/kgml"
+  },
+  {
+    "pathway_id": "dre00280",
+    "pathway_name": "Valine, leucine and isoleucine degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00280",
+    "kgml_url": "https://rest.kegg.jp/get/dre00280/kgml"
+  },
+  {
+    "pathway_id": "dre00290",
+    "pathway_name": "Valine, leucine and isoleucine biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00290",
+    "kgml_url": "https://rest.kegg.jp/get/dre00290/kgml"
+  },
+  {
+    "pathway_id": "dre00310",
+    "pathway_name": "Lysine degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00310",
+    "kgml_url": "https://rest.kegg.jp/get/dre00310/kgml"
+  },
+  {
+    "pathway_id": "dre00220",
+    "pathway_name": "Arginine biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00220",
+    "kgml_url": "https://rest.kegg.jp/get/dre00220/kgml"
+  },
+  {
+    "pathway_id": "dre00330",
+    "pathway_name": "Arginine and proline metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00330",
+    "kgml_url": "https://rest.kegg.jp/get/dre00330/kgml"
+  },
+  {
+    "pathway_id": "dre00340",
+    "pathway_name": "Histidine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00340",
+    "kgml_url": "https://rest.kegg.jp/get/dre00340/kgml"
+  },
+  {
+    "pathway_id": "dre00350",
+    "pathway_name": "Tyrosine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00350",
+    "kgml_url": "https://rest.kegg.jp/get/dre00350/kgml"
+  },
+  {
+    "pathway_id": "dre00360",
+    "pathway_name": "Phenylalanine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00360",
+    "kgml_url": "https://rest.kegg.jp/get/dre00360/kgml"
+  },
+  {
+    "pathway_id": "dre00380",
+    "pathway_name": "Tryptophan metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00380",
+    "kgml_url": "https://rest.kegg.jp/get/dre00380/kgml"
+  },
+  {
+    "pathway_id": "dre00400",
+    "pathway_name": "Phenylalanine, tyrosine and tryptophan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00400",
+    "kgml_url": "https://rest.kegg.jp/get/dre00400/kgml"
+  },
+  {
+    "pathway_id": "dre00410",
+    "pathway_name": "beta-Alanine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00410",
+    "kgml_url": "https://rest.kegg.jp/get/dre00410/kgml"
+  },
+  {
+    "pathway_id": "dre00430",
+    "pathway_name": "Taurine and hypotaurine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00430",
+    "kgml_url": "https://rest.kegg.jp/get/dre00430/kgml"
+  },
+  {
+    "pathway_id": "dre00440",
+    "pathway_name": "Phosphonate and phosphinate metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00440",
+    "kgml_url": "https://rest.kegg.jp/get/dre00440/kgml"
+  },
+  {
+    "pathway_id": "dre00450",
+    "pathway_name": "Selenocompound metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00450",
+    "kgml_url": "https://rest.kegg.jp/get/dre00450/kgml"
+  },
+  {
+    "pathway_id": "dre00470",
+    "pathway_name": "D-Amino acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00470",
+    "kgml_url": "https://rest.kegg.jp/get/dre00470/kgml"
+  },
+  {
+    "pathway_id": "dre00480",
+    "pathway_name": "Glutathione metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00480",
+    "kgml_url": "https://rest.kegg.jp/get/dre00480/kgml"
+  },
+  {
+    "pathway_id": "dre00520",
+    "pathway_name": "Amino sugar and nucleotide sugar metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00520",
+    "kgml_url": "https://rest.kegg.jp/get/dre00520/kgml"
+  },
+  {
+    "pathway_id": "dre00541",
+    "pathway_name": "Biosynthesis of various nucleotide sugars - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00541",
+    "kgml_url": "https://rest.kegg.jp/get/dre00541/kgml"
+  },
+  {
+    "pathway_id": "dre00510",
+    "pathway_name": "N-Glycan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00510",
+    "kgml_url": "https://rest.kegg.jp/get/dre00510/kgml"
+  },
+  {
+    "pathway_id": "dre00513",
+    "pathway_name": "Various types of N-glycan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00513",
+    "kgml_url": "https://rest.kegg.jp/get/dre00513/kgml"
+  },
+  {
+    "pathway_id": "dre00512",
+    "pathway_name": "Mucin type O-glycan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00512",
+    "kgml_url": "https://rest.kegg.jp/get/dre00512/kgml"
+  },
+  {
+    "pathway_id": "dre00515",
+    "pathway_name": "Mannose type O-glycan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00515",
+    "kgml_url": "https://rest.kegg.jp/get/dre00515/kgml"
+  },
+  {
+    "pathway_id": "dre00514",
+    "pathway_name": "Other types of O-glycan biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00514",
+    "kgml_url": "https://rest.kegg.jp/get/dre00514/kgml"
+  },
+  {
+    "pathway_id": "dre00532",
+    "pathway_name": "Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00532",
+    "kgml_url": "https://rest.kegg.jp/get/dre00532/kgml"
+  },
+  {
+    "pathway_id": "dre00534",
+    "pathway_name": "Glycosaminoglycan biosynthesis - heparan sulfate / heparin - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00534",
+    "kgml_url": "https://rest.kegg.jp/get/dre00534/kgml"
+  },
+  {
+    "pathway_id": "dre00533",
+    "pathway_name": "Glycosaminoglycan biosynthesis - keratan sulfate - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00533",
+    "kgml_url": "https://rest.kegg.jp/get/dre00533/kgml"
+  },
+  {
+    "pathway_id": "dre00531",
+    "pathway_name": "Glycosaminoglycan degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00531",
+    "kgml_url": "https://rest.kegg.jp/get/dre00531/kgml"
+  },
+  {
+    "pathway_id": "dre00563",
+    "pathway_name": "Glycosylphosphatidylinositol (GPI)-anchor biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00563",
+    "kgml_url": "https://rest.kegg.jp/get/dre00563/kgml"
+  },
+  {
+    "pathway_id": "dre00601",
+    "pathway_name": "Glycosphingolipid biosynthesis - lacto and neolacto series - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00601",
+    "kgml_url": "https://rest.kegg.jp/get/dre00601/kgml"
+  },
+  {
+    "pathway_id": "dre00603",
+    "pathway_name": "Glycosphingolipid biosynthesis - globo and isoglobo series - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00603",
+    "kgml_url": "https://rest.kegg.jp/get/dre00603/kgml"
+  },
+  {
+    "pathway_id": "dre00604",
+    "pathway_name": "Glycosphingolipid biosynthesis - ganglio series - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00604",
+    "kgml_url": "https://rest.kegg.jp/get/dre00604/kgml"
+  },
+  {
+    "pathway_id": "dre00511",
+    "pathway_name": "Other glycan degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00511",
+    "kgml_url": "https://rest.kegg.jp/get/dre00511/kgml"
+  },
+  {
+    "pathway_id": "dre00730",
+    "pathway_name": "Thiamine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00730",
+    "kgml_url": "https://rest.kegg.jp/get/dre00730/kgml"
+  },
+  {
+    "pathway_id": "dre00740",
+    "pathway_name": "Riboflavin metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00740",
+    "kgml_url": "https://rest.kegg.jp/get/dre00740/kgml"
+  },
+  {
+    "pathway_id": "dre00750",
+    "pathway_name": "Vitamin B6 metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00750",
+    "kgml_url": "https://rest.kegg.jp/get/dre00750/kgml"
+  },
+  {
+    "pathway_id": "dre00760",
+    "pathway_name": "Nicotinate and nicotinamide metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00760",
+    "kgml_url": "https://rest.kegg.jp/get/dre00760/kgml"
+  },
+  {
+    "pathway_id": "dre00770",
+    "pathway_name": "Pantothenate and CoA biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00770",
+    "kgml_url": "https://rest.kegg.jp/get/dre00770/kgml"
+  },
+  {
+    "pathway_id": "dre00780",
+    "pathway_name": "Biotin metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00780",
+    "kgml_url": "https://rest.kegg.jp/get/dre00780/kgml"
+  },
+  {
+    "pathway_id": "dre00785",
+    "pathway_name": "Lipoic acid metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00785",
+    "kgml_url": "https://rest.kegg.jp/get/dre00785/kgml"
+  },
+  {
+    "pathway_id": "dre00790",
+    "pathway_name": "Folate biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00790",
+    "kgml_url": "https://rest.kegg.jp/get/dre00790/kgml"
+  },
+  {
+    "pathway_id": "dre00670",
+    "pathway_name": "One carbon pool by folate - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00670",
+    "kgml_url": "https://rest.kegg.jp/get/dre00670/kgml"
+  },
+  {
+    "pathway_id": "dre00830",
+    "pathway_name": "Retinol metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00830",
+    "kgml_url": "https://rest.kegg.jp/get/dre00830/kgml"
+  },
+  {
+    "pathway_id": "dre00860",
+    "pathway_name": "Porphyrin metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00860",
+    "kgml_url": "https://rest.kegg.jp/get/dre00860/kgml"
+  },
+  {
+    "pathway_id": "dre00130",
+    "pathway_name": "Ubiquinone and other terpenoid-quinone biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00130",
+    "kgml_url": "https://rest.kegg.jp/get/dre00130/kgml"
+  },
+  {
+    "pathway_id": "dre00900",
+    "pathway_name": "Terpenoid backbone biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00900",
+    "kgml_url": "https://rest.kegg.jp/get/dre00900/kgml"
+  },
+  {
+    "pathway_id": "dre00232",
+    "pathway_name": "Caffeine metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00232",
+    "kgml_url": "https://rest.kegg.jp/get/dre00232/kgml"
+  },
+  {
+    "pathway_id": "dre00524",
+    "pathway_name": "Neomycin, kanamycin and gentamicin biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00524",
+    "kgml_url": "https://rest.kegg.jp/get/dre00524/kgml"
+  },
+  {
+    "pathway_id": "dre00980",
+    "pathway_name": "Metabolism of xenobiotics by cytochrome P450 - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00980",
+    "kgml_url": "https://rest.kegg.jp/get/dre00980/kgml"
+  },
+  {
+    "pathway_id": "dre00982",
+    "pathway_name": "Drug metabolism - cytochrome P450 - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00982",
+    "kgml_url": "https://rest.kegg.jp/get/dre00982/kgml"
+  },
+  {
+    "pathway_id": "dre00983",
+    "pathway_name": "Drug metabolism - other enzymes - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00983",
+    "kgml_url": "https://rest.kegg.jp/get/dre00983/kgml"
+  },
+  {
+    "pathway_id": "dre03020",
+    "pathway_name": "RNA polymerase - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03020",
+    "kgml_url": "https://rest.kegg.jp/get/dre03020/kgml"
+  },
+  {
+    "pathway_id": "dre03022",
+    "pathway_name": "Basal transcription factors - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03022",
+    "kgml_url": "https://rest.kegg.jp/get/dre03022/kgml"
+  },
+  {
+    "pathway_id": "dre03040",
+    "pathway_name": "Spliceosome - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03040",
+    "kgml_url": "https://rest.kegg.jp/get/dre03040/kgml"
+  },
+  {
+    "pathway_id": "dre03010",
+    "pathway_name": "Ribosome - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03010",
+    "kgml_url": "https://rest.kegg.jp/get/dre03010/kgml"
+  },
+  {
+    "pathway_id": "dre00970",
+    "pathway_name": "Aminoacyl-tRNA biosynthesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre00970",
+    "kgml_url": "https://rest.kegg.jp/get/dre00970/kgml"
+  },
+  {
+    "pathway_id": "dre03013",
+    "pathway_name": "Nucleocytoplasmic transport - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03013",
+    "kgml_url": "https://rest.kegg.jp/get/dre03013/kgml"
+  },
+  {
+    "pathway_id": "dre03015",
+    "pathway_name": "mRNA surveillance pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03015",
+    "kgml_url": "https://rest.kegg.jp/get/dre03015/kgml"
+  },
+  {
+    "pathway_id": "dre03008",
+    "pathway_name": "Ribosome biogenesis in eukaryotes - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03008",
+    "kgml_url": "https://rest.kegg.jp/get/dre03008/kgml"
+  },
+  {
+    "pathway_id": "dre03060",
+    "pathway_name": "Protein export - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03060",
+    "kgml_url": "https://rest.kegg.jp/get/dre03060/kgml"
+  },
+  {
+    "pathway_id": "dre04141",
+    "pathway_name": "Protein processing in endoplasmic reticulum - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04141",
+    "kgml_url": "https://rest.kegg.jp/get/dre04141/kgml"
+  },
+  {
+    "pathway_id": "dre04130",
+    "pathway_name": "SNARE interactions in vesicular transport - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04130",
+    "kgml_url": "https://rest.kegg.jp/get/dre04130/kgml"
+  },
+  {
+    "pathway_id": "dre04120",
+    "pathway_name": "Ubiquitin mediated proteolysis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04120",
+    "kgml_url": "https://rest.kegg.jp/get/dre04120/kgml"
+  },
+  {
+    "pathway_id": "dre04122",
+    "pathway_name": "Sulfur relay system - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04122",
+    "kgml_url": "https://rest.kegg.jp/get/dre04122/kgml"
+  },
+  {
+    "pathway_id": "dre03050",
+    "pathway_name": "Proteasome - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03050",
+    "kgml_url": "https://rest.kegg.jp/get/dre03050/kgml"
+  },
+  {
+    "pathway_id": "dre03018",
+    "pathway_name": "RNA degradation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03018",
+    "kgml_url": "https://rest.kegg.jp/get/dre03018/kgml"
+  },
+  {
+    "pathway_id": "dre03030",
+    "pathway_name": "DNA replication - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03030",
+    "kgml_url": "https://rest.kegg.jp/get/dre03030/kgml"
+  },
+  {
+    "pathway_id": "dre03410",
+    "pathway_name": "Base excision repair - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03410",
+    "kgml_url": "https://rest.kegg.jp/get/dre03410/kgml"
+  },
+  {
+    "pathway_id": "dre03420",
+    "pathway_name": "Nucleotide excision repair - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03420",
+    "kgml_url": "https://rest.kegg.jp/get/dre03420/kgml"
+  },
+  {
+    "pathway_id": "dre03430",
+    "pathway_name": "Mismatch repair - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03430",
+    "kgml_url": "https://rest.kegg.jp/get/dre03430/kgml"
+  },
+  {
+    "pathway_id": "dre03440",
+    "pathway_name": "Homologous recombination - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03440",
+    "kgml_url": "https://rest.kegg.jp/get/dre03440/kgml"
+  },
+  {
+    "pathway_id": "dre03450",
+    "pathway_name": "Non-homologous end-joining - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03450",
+    "kgml_url": "https://rest.kegg.jp/get/dre03450/kgml"
+  },
+  {
+    "pathway_id": "dre03460",
+    "pathway_name": "Fanconi anemia pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03460",
+    "kgml_url": "https://rest.kegg.jp/get/dre03460/kgml"
+  },
+  {
+    "pathway_id": "dre03082",
+    "pathway_name": "ATP-dependent chromatin remodeling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03082",
+    "kgml_url": "https://rest.kegg.jp/get/dre03082/kgml"
+  },
+  {
+    "pathway_id": "dre03083",
+    "pathway_name": "Polycomb repressive complex - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03083",
+    "kgml_url": "https://rest.kegg.jp/get/dre03083/kgml"
+  },
+  {
+    "pathway_id": "dre03250",
+    "pathway_name": "Viral life cycle - HIV-1 - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03250",
+    "kgml_url": "https://rest.kegg.jp/get/dre03250/kgml"
+  },
+  {
+    "pathway_id": "dre03260",
+    "pathway_name": "Virion - Human immunodeficiency virus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03260",
+    "kgml_url": "https://rest.kegg.jp/get/dre03260/kgml"
+  },
+  {
+    "pathway_id": "dre03271",
+    "pathway_name": "Virion - Rotavirus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03271",
+    "kgml_url": "https://rest.kegg.jp/get/dre03271/kgml"
+  },
+  {
+    "pathway_id": "dre03264",
+    "pathway_name": "Virion - Flavivirus and Alphavirus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03264",
+    "kgml_url": "https://rest.kegg.jp/get/dre03264/kgml"
+  },
+  {
+    "pathway_id": "dre03265",
+    "pathway_name": "Virion - Ebolavirus, Lyssavirus and Morbillivirus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03265",
+    "kgml_url": "https://rest.kegg.jp/get/dre03265/kgml"
+  },
+  {
+    "pathway_id": "dre03273",
+    "pathway_name": "Virion - Lassa virus and SFTS virus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03273",
+    "kgml_url": "https://rest.kegg.jp/get/dre03273/kgml"
+  },
+  {
+    "pathway_id": "dre03272",
+    "pathway_name": "Virion - Hepatitis viruses - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03272",
+    "kgml_url": "https://rest.kegg.jp/get/dre03272/kgml"
+  },
+  {
+    "pathway_id": "dre03266",
+    "pathway_name": "Virion - Herpesvirus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03266",
+    "kgml_url": "https://rest.kegg.jp/get/dre03266/kgml"
+  },
+  {
+    "pathway_id": "dre03267",
+    "pathway_name": "Virion - Adenovirus - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03267",
+    "kgml_url": "https://rest.kegg.jp/get/dre03267/kgml"
+  },
+  {
+    "pathway_id": "dre02010",
+    "pathway_name": "ABC transporters - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre02010",
+    "kgml_url": "https://rest.kegg.jp/get/dre02010/kgml"
+  },
+  {
+    "pathway_id": "dre04010",
+    "pathway_name": "MAPK signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04010",
+    "kgml_url": "https://rest.kegg.jp/get/dre04010/kgml"
+  },
+  {
+    "pathway_id": "dre04012",
+    "pathway_name": "ErbB signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04012",
+    "kgml_url": "https://rest.kegg.jp/get/dre04012/kgml"
+  },
+  {
+    "pathway_id": "dre04310",
+    "pathway_name": "Wnt signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04310",
+    "kgml_url": "https://rest.kegg.jp/get/dre04310/kgml"
+  },
+  {
+    "pathway_id": "dre04330",
+    "pathway_name": "Notch signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04330",
+    "kgml_url": "https://rest.kegg.jp/get/dre04330/kgml"
+  },
+  {
+    "pathway_id": "dre04340",
+    "pathway_name": "Hedgehog signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04340",
+    "kgml_url": "https://rest.kegg.jp/get/dre04340/kgml"
+  },
+  {
+    "pathway_id": "dre04350",
+    "pathway_name": "TGF-beta signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04350",
+    "kgml_url": "https://rest.kegg.jp/get/dre04350/kgml"
+  },
+  {
+    "pathway_id": "dre04370",
+    "pathway_name": "VEGF signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04370",
+    "kgml_url": "https://rest.kegg.jp/get/dre04370/kgml"
+  },
+  {
+    "pathway_id": "dre04371",
+    "pathway_name": "Apelin signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04371",
+    "kgml_url": "https://rest.kegg.jp/get/dre04371/kgml"
+  },
+  {
+    "pathway_id": "dre04068",
+    "pathway_name": "FoxO signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04068",
+    "kgml_url": "https://rest.kegg.jp/get/dre04068/kgml"
+  },
+  {
+    "pathway_id": "dre04020",
+    "pathway_name": "Calcium signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04020",
+    "kgml_url": "https://rest.kegg.jp/get/dre04020/kgml"
+  },
+  {
+    "pathway_id": "dre04070",
+    "pathway_name": "Phosphatidylinositol signaling system - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04070",
+    "kgml_url": "https://rest.kegg.jp/get/dre04070/kgml"
+  },
+  {
+    "pathway_id": "dre04150",
+    "pathway_name": "mTOR signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04150",
+    "kgml_url": "https://rest.kegg.jp/get/dre04150/kgml"
+  },
+  {
+    "pathway_id": "dre04080",
+    "pathway_name": "Neuroactive ligand-receptor interaction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04080",
+    "kgml_url": "https://rest.kegg.jp/get/dre04080/kgml"
+  },
+  {
+    "pathway_id": "dre04082",
+    "pathway_name": "Neuroactive ligand signaling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04082",
+    "kgml_url": "https://rest.kegg.jp/get/dre04082/kgml"
+  },
+  {
+    "pathway_id": "dre04081",
+    "pathway_name": "Hormone signaling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04081",
+    "kgml_url": "https://rest.kegg.jp/get/dre04081/kgml"
+  },
+  {
+    "pathway_id": "dre04060",
+    "pathway_name": "Cytokine-cytokine receptor interaction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04060",
+    "kgml_url": "https://rest.kegg.jp/get/dre04060/kgml"
+  },
+  {
+    "pathway_id": "dre04512",
+    "pathway_name": "ECM-receptor interaction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04512",
+    "kgml_url": "https://rest.kegg.jp/get/dre04512/kgml"
+  },
+  {
+    "pathway_id": "dre04514",
+    "pathway_name": "Cell adhesion molecule (CAM) interaction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04514",
+    "kgml_url": "https://rest.kegg.jp/get/dre04514/kgml"
+  },
+  {
+    "pathway_id": "dre04517",
+    "pathway_name": "IgSF CAM signaling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04517",
+    "kgml_url": "https://rest.kegg.jp/get/dre04517/kgml"
+  },
+  {
+    "pathway_id": "dre04518",
+    "pathway_name": "Integrin signaling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04518",
+    "kgml_url": "https://rest.kegg.jp/get/dre04518/kgml"
+  },
+  {
+    "pathway_id": "dre04519",
+    "pathway_name": "Cadherin signaling - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04519",
+    "kgml_url": "https://rest.kegg.jp/get/dre04519/kgml"
+  },
+  {
+    "pathway_id": "dre04144",
+    "pathway_name": "Endocytosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04144",
+    "kgml_url": "https://rest.kegg.jp/get/dre04144/kgml"
+  },
+  {
+    "pathway_id": "dre04145",
+    "pathway_name": "Phagosome - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04145",
+    "kgml_url": "https://rest.kegg.jp/get/dre04145/kgml"
+  },
+  {
+    "pathway_id": "dre04142",
+    "pathway_name": "Lysosome biogenesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04142",
+    "kgml_url": "https://rest.kegg.jp/get/dre04142/kgml"
+  },
+  {
+    "pathway_id": "dre04146",
+    "pathway_name": "Peroxisome - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04146",
+    "kgml_url": "https://rest.kegg.jp/get/dre04146/kgml"
+  },
+  {
+    "pathway_id": "dre04140",
+    "pathway_name": "Autophagy - animal - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04140",
+    "kgml_url": "https://rest.kegg.jp/get/dre04140/kgml"
+  },
+  {
+    "pathway_id": "dre04136",
+    "pathway_name": "Autophagy - other - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04136",
+    "kgml_url": "https://rest.kegg.jp/get/dre04136/kgml"
+  },
+  {
+    "pathway_id": "dre04137",
+    "pathway_name": "Mitophagy - animal - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04137",
+    "kgml_url": "https://rest.kegg.jp/get/dre04137/kgml"
+  },
+  {
+    "pathway_id": "dre04148",
+    "pathway_name": "Efferocytosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04148",
+    "kgml_url": "https://rest.kegg.jp/get/dre04148/kgml"
+  },
+  {
+    "pathway_id": "dre04110",
+    "pathway_name": "Cell cycle - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04110",
+    "kgml_url": "https://rest.kegg.jp/get/dre04110/kgml"
+  },
+  {
+    "pathway_id": "dre04114",
+    "pathway_name": "Oocyte meiosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04114",
+    "kgml_url": "https://rest.kegg.jp/get/dre04114/kgml"
+  },
+  {
+    "pathway_id": "dre04210",
+    "pathway_name": "Apoptosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04210",
+    "kgml_url": "https://rest.kegg.jp/get/dre04210/kgml"
+  },
+  {
+    "pathway_id": "dre04216",
+    "pathway_name": "Ferroptosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04216",
+    "kgml_url": "https://rest.kegg.jp/get/dre04216/kgml"
+  },
+  {
+    "pathway_id": "dre04217",
+    "pathway_name": "Necroptosis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04217",
+    "kgml_url": "https://rest.kegg.jp/get/dre04217/kgml"
+  },
+  {
+    "pathway_id": "dre04115",
+    "pathway_name": "p53 signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04115",
+    "kgml_url": "https://rest.kegg.jp/get/dre04115/kgml"
+  },
+  {
+    "pathway_id": "dre04218",
+    "pathway_name": "Cellular senescence - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04218",
+    "kgml_url": "https://rest.kegg.jp/get/dre04218/kgml"
+  },
+  {
+    "pathway_id": "dre04510",
+    "pathway_name": "Focal adhesion - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04510",
+    "kgml_url": "https://rest.kegg.jp/get/dre04510/kgml"
+  },
+  {
+    "pathway_id": "dre04520",
+    "pathway_name": "Adherens junction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04520",
+    "kgml_url": "https://rest.kegg.jp/get/dre04520/kgml"
+  },
+  {
+    "pathway_id": "dre04530",
+    "pathway_name": "Tight junction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04530",
+    "kgml_url": "https://rest.kegg.jp/get/dre04530/kgml"
+  },
+  {
+    "pathway_id": "dre04540",
+    "pathway_name": "Gap junction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04540",
+    "kgml_url": "https://rest.kegg.jp/get/dre04540/kgml"
+  },
+  {
+    "pathway_id": "dre04814",
+    "pathway_name": "Motor proteins - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04814",
+    "kgml_url": "https://rest.kegg.jp/get/dre04814/kgml"
+  },
+  {
+    "pathway_id": "dre04820",
+    "pathway_name": "Cytoskeleton in muscle cells - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04820",
+    "kgml_url": "https://rest.kegg.jp/get/dre04820/kgml"
+  },
+  {
+    "pathway_id": "dre04810",
+    "pathway_name": "Regulation of actin cytoskeleton - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04810",
+    "kgml_url": "https://rest.kegg.jp/get/dre04810/kgml"
+  },
+  {
+    "pathway_id": "dre04620",
+    "pathway_name": "Toll-like receptor signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04620",
+    "kgml_url": "https://rest.kegg.jp/get/dre04620/kgml"
+  },
+  {
+    "pathway_id": "dre04621",
+    "pathway_name": "NOD-like receptor signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04621",
+    "kgml_url": "https://rest.kegg.jp/get/dre04621/kgml"
+  },
+  {
+    "pathway_id": "dre04622",
+    "pathway_name": "RIG-I-like receptor signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04622",
+    "kgml_url": "https://rest.kegg.jp/get/dre04622/kgml"
+  },
+  {
+    "pathway_id": "dre04623",
+    "pathway_name": "Cytosolic DNA-sensing pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04623",
+    "kgml_url": "https://rest.kegg.jp/get/dre04623/kgml"
+  },
+  {
+    "pathway_id": "dre04625",
+    "pathway_name": "C-type lectin receptor signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04625",
+    "kgml_url": "https://rest.kegg.jp/get/dre04625/kgml"
+  },
+  {
+    "pathway_id": "dre04672",
+    "pathway_name": "Intestinal immune network for IgA production - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04672",
+    "kgml_url": "https://rest.kegg.jp/get/dre04672/kgml"
+  },
+  {
+    "pathway_id": "dre04910",
+    "pathway_name": "Insulin signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04910",
+    "kgml_url": "https://rest.kegg.jp/get/dre04910/kgml"
+  },
+  {
+    "pathway_id": "dre04920",
+    "pathway_name": "Adipocytokine signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04920",
+    "kgml_url": "https://rest.kegg.jp/get/dre04920/kgml"
+  },
+  {
+    "pathway_id": "dre03320",
+    "pathway_name": "PPAR signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre03320",
+    "kgml_url": "https://rest.kegg.jp/get/dre03320/kgml"
+  },
+  {
+    "pathway_id": "dre04912",
+    "pathway_name": "GnRH signaling pathway - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04912",
+    "kgml_url": "https://rest.kegg.jp/get/dre04912/kgml"
+  },
+  {
+    "pathway_id": "dre04914",
+    "pathway_name": "Progesterone-mediated oocyte maturation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04914",
+    "kgml_url": "https://rest.kegg.jp/get/dre04914/kgml"
+  },
+  {
+    "pathway_id": "dre04916",
+    "pathway_name": "Melanogenesis - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04916",
+    "kgml_url": "https://rest.kegg.jp/get/dre04916/kgml"
+  },
+  {
+    "pathway_id": "dre04260",
+    "pathway_name": "Cardiac muscle contraction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04260",
+    "kgml_url": "https://rest.kegg.jp/get/dre04260/kgml"
+  },
+  {
+    "pathway_id": "dre04261",
+    "pathway_name": "Adrenergic signaling in cardiomyocytes - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04261",
+    "kgml_url": "https://rest.kegg.jp/get/dre04261/kgml"
+  },
+  {
+    "pathway_id": "dre04270",
+    "pathway_name": "Vascular smooth muscle contraction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04270",
+    "kgml_url": "https://rest.kegg.jp/get/dre04270/kgml"
+  },
+  {
+    "pathway_id": "dre04977",
+    "pathway_name": "Vitamin digestion and absorption - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04977",
+    "kgml_url": "https://rest.kegg.jp/get/dre04977/kgml"
+  },
+  {
+    "pathway_id": "dre04981",
+    "pathway_name": "Folate transport and metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04981",
+    "kgml_url": "https://rest.kegg.jp/get/dre04981/kgml"
+  },
+  {
+    "pathway_id": "dre04980",
+    "pathway_name": "Cobalamin transport and metabolism - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04980",
+    "kgml_url": "https://rest.kegg.jp/get/dre04980/kgml"
+  },
+  {
+    "pathway_id": "dre04744",
+    "pathway_name": "Phototransduction - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04744",
+    "kgml_url": "https://rest.kegg.jp/get/dre04744/kgml"
+  },
+  {
+    "pathway_id": "dre04382",
+    "pathway_name": "Cornified envelope formation - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre04382",
+    "kgml_url": "https://rest.kegg.jp/get/dre04382/kgml"
+  },
+  {
+    "pathway_id": "dre05168",
+    "pathway_name": "Herpes simplex virus 1 infection - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre05168",
+    "kgml_url": "https://rest.kegg.jp/get/dre05168/kgml"
+  },
+  {
+    "pathway_id": "dre05132",
+    "pathway_name": "Salmonella infection - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre05132",
+    "kgml_url": "https://rest.kegg.jp/get/dre05132/kgml"
+  },
+  {
+    "pathway_id": "dre05100",
+    "pathway_name": "Bacterial invasion of epithelial cells - Danio rerio (zebrafish)",
+    "kegg_url": "https://www.kegg.jp/pathway/dre05100",
+    "kgml_url": "https://rest.kegg.jp/get/dre05100/kgml"
+  }
+]

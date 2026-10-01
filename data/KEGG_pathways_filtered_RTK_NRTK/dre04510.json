@@ -1,0 +1,1122 @@
+{
+  "pathway_id": "dre04510",
+  "pathway_title": "Focal adhesion",
+  "source_pathway_json": "dre04510.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30121",
+      "gene_symbol": "flt4",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:796537",
+      "gene_symbol": "kdrl",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:373872",
+      "gene_symbol": "fyna",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:574422",
+      "gene_symbol": "fynb",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:378478",
+        "gene_symbol": "egfra",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:378478",
+        "gene_symbol": "egfra",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:378478",
+        "gene_symbol": "egfra",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386966",
+        "gene_symbol": "erbb2",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386966",
+        "gene_symbol": "erbb2",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386966",
+        "gene_symbol": "erbb2",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:30121",
+        "gene_symbol": "flt4",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:30121",
+        "gene_symbol": "flt4",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:30121",
+        "gene_symbol": "flt4",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245701",
+        "gene_symbol": "igf1ra",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245701",
+        "gene_symbol": "igf1ra",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245701",
+        "gene_symbol": "igf1ra",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245702",
+        "gene_symbol": "igf1rb",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245702",
+        "gene_symbol": "igf1rb",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:245702",
+        "gene_symbol": "igf1rb",
+        "family": "INSR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:796537",
+        "gene_symbol": "kdrl",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:796537",
+        "gene_symbol": "kdrl",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:796537",
+        "gene_symbol": "kdrl",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:100150664",
+        "gene_symbol": "met",
+        "family": "MET family",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:100150664",
+        "gene_symbol": "met",
+        "family": "MET family",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:100150664",
+        "gene_symbol": "met",
+        "family": "MET family",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386856",
+        "gene_symbol": "pdgfra",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386856",
+        "gene_symbol": "pdgfra",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386856",
+        "gene_symbol": "pdgfra",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:559529",
+        "gene_symbol": "pdgfrb",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:559529",
+        "gene_symbol": "pdgfrb",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "70",
+        "43"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:559529",
+        "gene_symbol": "pdgfrb",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 2,
+      "path_entry_ids": [
+        "70",
+        "43",
+        "48"
+      ],
+      "arrow_kinds": [
+        "activation",
+        "phosphorylation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "70",
+          "target_entry_id": "43",
+          "arrow_kinds": [
+            "activation"
+          ]
+        },
+        {
+          "source_entry_id": "43",
+          "target_entry_id": "48",
+          "arrow_kinds": [
+            "phosphorylation"
+          ]
+        }
+      ]
+    }
+  ],
+  "extract_file": "dre04510.json"
+}

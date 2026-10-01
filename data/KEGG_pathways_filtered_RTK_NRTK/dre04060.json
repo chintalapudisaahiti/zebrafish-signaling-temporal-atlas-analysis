@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04060",
+  "pathway_title": "Cytokine-cytokine receptor interaction",
+  "source_pathway_json": "dre04060.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:568405",
+      "gene_symbol": "csf1rb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:64274",
+      "gene_symbol": "csf1ra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04060.json"
+}

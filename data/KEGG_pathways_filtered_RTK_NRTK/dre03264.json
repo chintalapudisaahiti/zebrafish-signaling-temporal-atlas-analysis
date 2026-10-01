@@ -1,0 +1,16 @@
+{
+  "pathway_id": "dre03264",
+  "pathway_title": "Virion - Flavivirus and Alphavirus",
+  "source_pathway_json": "dre03264.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:30709",
+      "gene_symbol": "tyro3",
+      "family": "AXL family",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre03264.json"
+}

@@ -1,0 +1,53 @@
+{
+  "pathway_id": "dre04081",
+  "pathway_title": "Hormone signaling",
+  "source_pathway_json": "dre04081.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:245699",
+      "gene_symbol": "insra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245700",
+      "gene_symbol": "insrb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:30298",
+      "gene_symbol": "jak2b",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30307",
+      "gene_symbol": "jak2a",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04081.json"
+}

@@ -1,0 +1,53 @@
+{
+  "pathway_id": "dre04148",
+  "pathway_title": "Efferocytosis",
+  "source_pathway_json": "dre04148.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:100322133",
+      "gene_symbol": "mertka",
+      "family": "AXL family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:100330721",
+      "gene_symbol": "axl",
+      "family": "AXL family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30709",
+      "gene_symbol": "tyro3",
+      "family": "AXL family",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30298",
+      "gene_symbol": "jak2b",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30307",
+      "gene_symbol": "jak2a",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04148.json"
+}

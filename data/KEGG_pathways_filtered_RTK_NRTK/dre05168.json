@@ -1,0 +1,46 @@
+{
+  "pathway_id": "dre05168",
+  "pathway_title": "Herpes simplex virus 1 infection",
+  "source_pathway_json": "dre05168.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:100536675",
+      "gene_symbol": "tyk2",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30280",
+      "gene_symbol": "jak1",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30298",
+      "gene_symbol": "jak2b",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30307",
+      "gene_symbol": "jak2a",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:405769",
+      "gene_symbol": "syk",
+      "family": "SYK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre05168.json"
+}

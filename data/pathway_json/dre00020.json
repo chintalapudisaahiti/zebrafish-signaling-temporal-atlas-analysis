@@ -1,0 +1,2764 @@
+{
+  "pathway_id": "dre00020",
+  "pathway_name_from_list": "Citrate cycle (TCA cycle) - Danio rerio (zebrafish)",
+  "kegg_url": "https://www.kegg.jp/pathway/dre00020",
+  "kgml_url": "https://rest.kegg.jp/get/dre00020/kgml",
+  "kgml_attributes": {
+    "name": "path:dre00020",
+    "org": "dre",
+    "number": "00020",
+    "title": "Citrate cycle (TCA cycle)",
+    "image": "https://www.kegg.jp/kegg/pathway/dre/dre00020.png",
+    "link": "https://www.kegg.jp/kegg-bin/show_pathway?dre00020"
+  },
+  "nodes": [
+    {
+      "entry_id": "33",
+      "name": "dre:399479",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:399479",
+      "reaction": "rn:R07618",
+      "graphics": {
+        "name": "dldh",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 467,
+        "y": 623,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "34",
+      "name": "dre:559207 dre:564552 dre:797715",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:559207+dre:564552+dre:797715",
+      "reaction": "rn:R00621",
+      "graphics": {
+        "name": "ogdhl...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 661,
+        "y": 579,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "35",
+      "name": "dre:559207 dre:564552 dre:797715",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:559207+dre:564552+dre:797715",
+      "reaction": "rn:R03316",
+      "graphics": {
+        "name": "ogdhl...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 530,
+        "y": 580,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "36",
+      "name": "dre:368262",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:368262",
+      "reaction": "rn:R02570",
+      "graphics": {
+        "name": "dlst",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 403,
+        "y": 579,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "37",
+      "name": "dre:317746 dre:406299 dre:436850",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:317746+dre:406299+dre:436850",
+      "reaction": "rn:R00405",
+      "graphics": {
+        "name": "suclg2...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 260,
+        "y": 579,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "38",
+      "name": "dre:317746 dre:406299 dre:436850",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:317746+dre:406299+dre:436850",
+      "reaction": "rn:R00432 rn:R00727",
+      "graphics": {
+        "name": "suclg2...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 260,
+        "y": 560,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "39",
+      "name": "dre:100006589 dre:386951",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:100006589+dre:386951",
+      "reaction": "rn:R00268",
+      "graphics": {
+        "name": "idh1...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 718,
+        "y": 510,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "40",
+      "name": "dre:393926 dre:415247 dre:550579",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:393926+dre:415247+dre:550579",
+      "reaction": "rn:R00709",
+      "graphics": {
+        "name": "idh3a...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 766,
+        "y": 463,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "41",
+      "name": "dre:100006589 dre:386951",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:100006589+dre:386951",
+      "reaction": "rn:R01899",
+      "graphics": {
+        "name": "idh1...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 718,
+        "y": 405,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "42",
+      "name": "dre:436922 dre:794259",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:436922+dre:794259",
+      "reaction": "rn:R00352",
+      "graphics": {
+        "name": "aclya...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 472,
+        "y": 360,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "43",
+      "name": "dre:393938",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:393938",
+      "reaction": "rn:R01082",
+      "graphics": {
+        "name": "fh",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 191,
+        "y": 441,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "44",
+      "name": "dre:322670 dre:568448",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:322670+dre:568448",
+      "reaction": "rn:R01900",
+      "graphics": {
+        "name": "aco2...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 670,
+        "y": 350,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "45",
+      "name": "dre:322670 dre:568448",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:322670+dre:568448",
+      "reaction": "rn:R01325",
+      "graphics": {
+        "name": "aco2...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 571,
+        "y": 350,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "46",
+      "name": "dre:322339",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:322339",
+      "reaction": "rn:R00351",
+      "graphics": {
+        "name": "cs",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 424,
+        "y": 339,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "47",
+      "name": "dre:335715 dre:399662 dre:406405",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:335715+dre:399662+dre:406405",
+      "reaction": "rn:R00342",
+      "graphics": {
+        "name": "mdh1ab...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 253,
+        "y": 349,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "48",
+      "name": "dre:553283 dre:58068",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:553283+dre:58068",
+      "reaction": "rn:R00344",
+      "graphics": {
+        "name": "pcxa...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 736,
+        "y": 278,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "49",
+      "name": "path:dre00630",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00630",
+      "reaction": "",
+      "graphics": {
+        "name": "Glyoxylate and dicarboxylate metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 149,
+        "y": 312,
+        "width": 158,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "50",
+      "name": "path:dre00010",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00010",
+      "reaction": "",
+      "graphics": {
+        "name": "Glycolysis / Gluconeogenesis",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 692,
+        "y": 116,
+        "width": 216,
+        "height": 46
+      },
+      "components": []
+    },
+    {
+      "entry_id": "51",
+      "name": "path:dre00061",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00061",
+      "reaction": "",
+      "graphics": {
+        "name": "Fatty acid biosynthesis",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 163,
+        "y": 153,
+        "width": 126,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "52",
+      "name": "path:dre00062",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00062",
+      "reaction": "",
+      "graphics": {
+        "name": "Fatty acid elongation",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 129,
+        "y": 181,
+        "width": 194,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "53",
+      "name": "path:dre00071",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00071",
+      "reaction": "",
+      "graphics": {
+        "name": "Fatty acid degradation",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 166,
+        "y": 239,
+        "width": 121,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "54",
+      "name": "path:dre00053",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00053",
+      "reaction": "",
+      "graphics": {
+        "name": "Ascorbate and aldarate metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 864,
+        "y": 615,
+        "width": 126,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "55",
+      "name": "path:dre00250",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00250",
+      "reaction": "",
+      "graphics": {
+        "name": "Alanine, aspartate and glutamate metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 862,
+        "y": 652,
+        "width": 121,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "56",
+      "name": "path:dre00020",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00020",
+      "reaction": "",
+      "graphics": {
+        "name": "TITLE:Citrate cycle (TCA cycle)",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 154,
+        "y": 58,
+        "width": 227,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "58",
+      "name": "path:dre00280",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00280",
+      "reaction": "",
+      "graphics": {
+        "name": "Valine, leucine and isoleucine degradation",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 266,
+        "y": 641,
+        "width": 85,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "59",
+      "name": "path:dre00250",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00250",
+      "reaction": "",
+      "graphics": {
+        "name": "Alanine, aspartate and glutamate metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 167,
+        "y": 275,
+        "width": 121,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "60",
+      "name": "path:dre00470",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00470",
+      "reaction": "",
+      "graphics": {
+        "name": "D-Amino acid metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 872,
+        "y": 685,
+        "width": 141,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "61",
+      "name": "cpd:C00022",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00022",
+      "reaction": "",
+      "graphics": {
+        "name": "C00022",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 737,
+        "y": 241,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "62",
+      "name": "cpd:C00122",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00122",
+      "reaction": "",
+      "graphics": {
+        "name": "C00122",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 190,
+        "y": 486,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "63",
+      "name": "cpd:C00036",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00036",
+      "reaction": "",
+      "graphics": {
+        "name": "C00036",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 320,
+        "y": 349,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "64",
+      "name": "cpd:C05379",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C05379",
+      "reaction": "",
+      "graphics": {
+        "name": "C05379",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 718,
+        "y": 458,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "65",
+      "name": "cpd:C00024",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00024",
+      "reaction": "",
+      "graphics": {
+        "name": "C00024",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 388,
+        "y": 241,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "66",
+      "name": "cpd:C00149",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00149",
+      "reaction": "",
+      "graphics": {
+        "name": "C00149",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 190,
+        "y": 398,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "67",
+      "name": "cpd:C00311",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00311",
+      "reaction": "",
+      "graphics": {
+        "name": "C00311",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 718,
+        "y": 349,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "68",
+      "name": "cpd:C00417",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00417",
+      "reaction": "",
+      "graphics": {
+        "name": "C00417",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 621,
+        "y": 349,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "69",
+      "name": "cpd:C00042",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00042",
+      "reaction": "",
+      "graphics": {
+        "name": "C00042",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 190,
+        "y": 579,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "70",
+      "name": "cpd:C00158",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00158",
+      "reaction": "",
+      "graphics": {
+        "name": "C00158",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 522,
+        "y": 349,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "71",
+      "name": "cpd:C15972",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C15972",
+      "reaction": "",
+      "graphics": {
+        "name": "C15972",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 522,
+        "y": 622,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "72",
+      "name": "cpd:C00068",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00068",
+      "reaction": "",
+      "graphics": {
+        "name": "C00068",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 589,
+        "y": 535,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "73",
+      "name": "cpd:C16254",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C16254",
+      "reaction": "",
+      "graphics": {
+        "name": "C16254",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 462,
+        "y": 578,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "74",
+      "name": "cpd:C15973",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C15973",
+      "reaction": "",
+      "graphics": {
+        "name": "C15973",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 408,
+        "y": 622,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "75",
+      "name": "cpd:C00091",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00091",
+      "reaction": "",
+      "graphics": {
+        "name": "C00091",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 334,
+        "y": 579,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "76",
+      "name": "cpd:C00026",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00026",
+      "reaction": "",
+      "graphics": {
+        "name": "C00026",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 718,
+        "y": 578,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "77",
+      "name": "cpd:C05381",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C05381",
+      "reaction": "",
+      "graphics": {
+        "name": "C05381",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 593,
+        "y": 578,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "83",
+      "name": "cpd:C05125",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C05125",
+      "reaction": "",
+      "graphics": {
+        "name": "C05125",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 626,
+        "y": 241,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "84",
+      "name": "dre:406428 dre:406702 dre:436672",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:406428+dre:406702+dre:436672",
+      "reaction": "rn:R00014",
+      "graphics": {
+        "name": "pdhb...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 681,
+        "y": 241,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "85",
+      "name": "cpd:C00068",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00068",
+      "reaction": "",
+      "graphics": {
+        "name": "C00068",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 626,
+        "y": 198,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "86",
+      "name": "dre:406428 dre:406702 dre:436672",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:406428+dre:406702+dre:436672",
+      "reaction": "rn:R03270",
+      "graphics": {
+        "name": "pdhb...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 577,
+        "y": 241,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "87",
+      "name": "cpd:C15972",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C15972",
+      "reaction": "",
+      "graphics": {
+        "name": "C15972",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 575,
+        "y": 284,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "89",
+      "name": "dre:399479",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:399479",
+      "reaction": "rn:R07618",
+      "graphics": {
+        "name": "dldh",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 524,
+        "y": 285,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "90",
+      "name": "cpd:C16255",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C16255",
+      "reaction": "",
+      "graphics": {
+        "name": "C16255",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 512,
+        "y": 241,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "91",
+      "name": "dre:324201",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:324201",
+      "reaction": "rn:R02569",
+      "graphics": {
+        "name": "dlat",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 459,
+        "y": 242,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "94",
+      "name": "path:dre00280",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00280",
+      "reaction": "",
+      "graphics": {
+        "name": "Valine, leucine and isoleucine degradation",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 154,
+        "y": 211,
+        "width": 144,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "96",
+      "name": "ko:K01610",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K01610",
+      "reaction": "rn:R00341",
+      "graphics": {
+        "name": "K01610",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 371,
+        "y": 126,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "97",
+      "name": "dre:378727 dre:406473",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:378727+dre:406473",
+      "reaction": "rn:R00431 rn:R00726",
+      "graphics": {
+        "name": "pck1...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 371,
+        "y": 105,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "101",
+      "name": "cpd:C15973",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C15973",
+      "reaction": "",
+      "graphics": {
+        "name": "C15973",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 473,
+        "y": 284,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "102",
+      "name": "cpd:C00074",
+      "type": "compound",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?C00074",
+      "reaction": "",
+      "graphics": {
+        "name": "C00074",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "circle",
+        "x": 471,
+        "y": 116,
+        "width": 8,
+        "height": 8
+      },
+      "components": []
+    },
+    {
+      "entry_id": "105",
+      "name": "ko:K17753",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K17753",
+      "reaction": "rn:R00709",
+      "graphics": {
+        "name": "K17753",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 816,
+        "y": 463,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "106",
+      "name": "ko:K18118",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K18118",
+      "reaction": "rn:R10343",
+      "graphics": {
+        "name": "K18118",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 260,
+        "y": 598,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "107",
+      "name": "dre:393884 dre:436762 dre:445129 dre:445500 dre:562149",
+      "type": "gene",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre:393884+dre:436762+dre:445129+dre:445500+dre:562149",
+      "reaction": "rn:R02164",
+      "graphics": {
+        "name": "sdha...",
+        "fgcolor": "#000000",
+        "bgcolor": "#BFFFBF",
+        "type": "rectangle",
+        "x": 165,
+        "y": 535,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "109",
+      "name": "ko:K00116",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K00116",
+      "reaction": "rn:R00361",
+      "graphics": {
+        "name": "K00116",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 253,
+        "y": 398,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "111",
+      "name": "path:dre00220",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00220",
+      "reaction": "",
+      "graphics": {
+        "name": "Arginine biosynthesis",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 80,
+        "y": 486,
+        "width": 120,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "113",
+      "name": "path:dre00220",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00220",
+      "reaction": "",
+      "graphics": {
+        "name": "Arginine biosynthesis",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 861,
+        "y": 583,
+        "width": 119,
+        "height": 25
+      },
+      "components": []
+    },
+    {
+      "entry_id": "115",
+      "name": "ko:K00174 ko:K00175",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K00174+K00175",
+      "reaction": "rn:R01197",
+      "graphics": {
+        "name": "K00174...",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 530,
+        "y": 656,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "117",
+      "name": "ko:K00169 ko:K00170 ko:K00172 ko:K00189 ko:K00171 ko:K03737",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K00169+K00170+K00172+K00189+K00171+K03737",
+      "reaction": "rn:R01196",
+      "graphics": {
+        "name": "K00169...",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 535,
+        "y": 157,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "118",
+      "name": "ko:K00174 ko:K00175",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K00174+K00175",
+      "reaction": "rn:R01196",
+      "graphics": {
+        "name": "K00174...",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 535,
+        "y": 179,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "119",
+      "name": "ko:K00174 ko:K00175 ko:K00177 ko:K00176",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K00174+K00175+K00177+K00176",
+      "reaction": "rn:R01197",
+      "graphics": {
+        "name": "K00174...",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 530,
+        "y": 678,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "120",
+      "name": "ko:K05942",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K05942",
+      "reaction": "rn:R00351",
+      "graphics": {
+        "name": "K05942",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 472,
+        "y": 339,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "122",
+      "name": "path:dre00190",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00190",
+      "reaction": "",
+      "graphics": {
+        "name": "Oxidative phosphorylation",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 73,
+        "y": 579,
+        "width": 99,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "57",
+      "name": "path:dre00350",
+      "type": "map",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?dre00350",
+      "reaction": "",
+      "graphics": {
+        "name": "Tyrosine metabolism",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "roundrectangle",
+        "x": 102,
+        "y": 448,
+        "width": 76,
+        "height": 34
+      },
+      "components": []
+    },
+    {
+      "entry_id": "123",
+      "name": "ko:K26318",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K26318",
+      "reaction": "rn:R13137",
+      "graphics": {
+        "name": "K26318",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 215,
+        "y": 535,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    },
+    {
+      "entry_id": "124",
+      "name": "ko:K01659 ko:K27797",
+      "type": "ortholog",
+      "link": "https://www.kegg.jp/dbget-bin/www_bget?K01659+K27797",
+      "reaction": "rn:R00351",
+      "graphics": {
+        "name": "K01659...",
+        "fgcolor": "#000000",
+        "bgcolor": "#FFFFFF",
+        "type": "rectangle",
+        "x": 424,
+        "y": 360,
+        "width": 46,
+        "height": 17
+      },
+      "components": []
+    }
+  ],
+  "edges": [
+    {
+      "source_entry_id": "84",
+      "target_entry_id": "48",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "84",
+      "target_entry_id": "50",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "48",
+      "target_entry_id": "50",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "52",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "94",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "53",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "91",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "51",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "52",
+      "target_entry_id": "94",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "52",
+      "target_entry_id": "53",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "52",
+      "target_entry_id": "91",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "52",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "52",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "94",
+      "target_entry_id": "53",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "94",
+      "target_entry_id": "91",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "94",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "94",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "53",
+      "target_entry_id": "91",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "53",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "53",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "91",
+      "target_entry_id": "46",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "91",
+      "target_entry_id": "42",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "59",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "47",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "48",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "49",
+      "target_entry_id": "97",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "59",
+      "target_entry_id": "47",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "59",
+      "target_entry_id": "42",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "59",
+      "target_entry_id": "46",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "59",
+      "target_entry_id": "48",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "59",
+      "target_entry_id": "97",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "47",
+      "target_entry_id": "42",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "47",
+      "target_entry_id": "46",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "47",
+      "target_entry_id": "48",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "47",
+      "target_entry_id": "97",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "42",
+      "target_entry_id": "48",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "42",
+      "target_entry_id": "97",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "46",
+      "target_entry_id": "48",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "46",
+      "target_entry_id": "97",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "48",
+      "target_entry_id": "97",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "47",
+      "target_entry_id": "43",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "43",
+      "target_entry_id": "57",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "43",
+      "target_entry_id": "111",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "43",
+      "target_entry_id": "107",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "57",
+      "target_entry_id": "111",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "57",
+      "target_entry_id": "107",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "111",
+      "target_entry_id": "107",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "107",
+      "target_entry_id": "38",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "107",
+      "target_entry_id": "37",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "38",
+      "target_entry_id": "58",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "38",
+      "target_entry_id": "36",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "37",
+      "target_entry_id": "58",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "37",
+      "target_entry_id": "36",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "58",
+      "target_entry_id": "36",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "36",
+      "target_entry_id": "35",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "36",
+      "target_entry_id": "33",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "74"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "33",
+      "target_entry_id": "35",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "71"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "60",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "55",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "54",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "40",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "39",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "60",
+      "target_entry_id": "55",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "60",
+      "target_entry_id": "54",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "60",
+      "target_entry_id": "40",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "60",
+      "target_entry_id": "39",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "55",
+      "target_entry_id": "54",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "55",
+      "target_entry_id": "40",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "55",
+      "target_entry_id": "39",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "54",
+      "target_entry_id": "40",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "54",
+      "target_entry_id": "39",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "40",
+      "target_entry_id": "39",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "44",
+      "target_entry_id": "41",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "44",
+      "target_entry_id": "40",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "41",
+      "target_entry_id": "40",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "46",
+      "target_entry_id": "45",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "42",
+      "target_entry_id": "45",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "89",
+      "target_entry_id": "86",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "87"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "86",
+      "target_entry_id": "84",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "83"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "91",
+      "target_entry_id": "86",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "89",
+      "target_entry_id": "91",
+      "relation_type": "ECrel",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "101"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "97",
+      "target_entry_id": "50",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "102"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "34",
+      "target_entry_id": "113",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "60",
+      "target_entry_id": "113",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "55",
+      "target_entry_id": "113",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "54",
+      "target_entry_id": "113",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "113",
+      "target_entry_id": "40",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "113",
+      "target_entry_id": "39",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "122",
+      "target_entry_id": "107",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "122",
+      "target_entry_id": "38",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source_entry_id": "122",
+      "target_entry_id": "37",
+      "relation_type": "maplink",
+      "subtypes": [
+        {
+          "name": "compound",
+          "value": "69"
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "reaction_id": "33",
+      "name": "rn:R07618",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "74",
+          "name": "cpd:C15973"
+        }
+      ],
+      "products": [
+        {
+          "id": "71",
+          "name": "cpd:C15972"
+        }
+      ]
+    },
+    {
+      "reaction_id": "34",
+      "name": "rn:R00621",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "76",
+          "name": "cpd:C00026"
+        },
+        {
+          "id": "72",
+          "name": "cpd:C00068"
+        }
+      ],
+      "products": [
+        {
+          "id": "77",
+          "name": "cpd:C05381"
+        }
+      ]
+    },
+    {
+      "reaction_id": "35",
+      "name": "rn:R03316",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "77",
+          "name": "cpd:C05381"
+        },
+        {
+          "id": "71",
+          "name": "cpd:C15972"
+        }
+      ],
+      "products": [
+        {
+          "id": "73",
+          "name": "cpd:C16254"
+        },
+        {
+          "id": "72",
+          "name": "cpd:C00068"
+        }
+      ]
+    },
+    {
+      "reaction_id": "36",
+      "name": "rn:R02570",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "75",
+          "name": "cpd:C00091"
+        },
+        {
+          "id": "74",
+          "name": "cpd:C15973"
+        }
+      ],
+      "products": [
+        {
+          "id": "73",
+          "name": "cpd:C16254"
+        }
+      ]
+    },
+    {
+      "reaction_id": "37",
+      "name": "rn:R00405",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "69",
+          "name": "cpd:C00042"
+        }
+      ],
+      "products": [
+        {
+          "id": "75",
+          "name": "cpd:C00091"
+        }
+      ]
+    },
+    {
+      "reaction_id": "38",
+      "name": "rn:R00432 rn:R00727",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "69",
+          "name": "cpd:C00042"
+        }
+      ],
+      "products": [
+        {
+          "id": "75",
+          "name": "cpd:C00091"
+        }
+      ]
+    },
+    {
+      "reaction_id": "39",
+      "name": "rn:R00268",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "64",
+          "name": "cpd:C05379"
+        }
+      ],
+      "products": [
+        {
+          "id": "76",
+          "name": "cpd:C00026"
+        }
+      ]
+    },
+    {
+      "reaction_id": "40",
+      "name": "rn:R00709",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "67",
+          "name": "cpd:C00311"
+        }
+      ],
+      "products": [
+        {
+          "id": "76",
+          "name": "cpd:C00026"
+        }
+      ]
+    },
+    {
+      "reaction_id": "41",
+      "name": "rn:R01899",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "67",
+          "name": "cpd:C00311"
+        }
+      ],
+      "products": [
+        {
+          "id": "64",
+          "name": "cpd:C05379"
+        }
+      ]
+    },
+    {
+      "reaction_id": "42",
+      "name": "rn:R00352",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "65",
+          "name": "cpd:C00024"
+        },
+        {
+          "id": "63",
+          "name": "cpd:C00036"
+        }
+      ],
+      "products": [
+        {
+          "id": "70",
+          "name": "cpd:C00158"
+        }
+      ]
+    },
+    {
+      "reaction_id": "107",
+      "name": "rn:R02164",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "69",
+          "name": "cpd:C00042"
+        }
+      ],
+      "products": [
+        {
+          "id": "62",
+          "name": "cpd:C00122"
+        }
+      ]
+    },
+    {
+      "reaction_id": "43",
+      "name": "rn:R01082",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "66",
+          "name": "cpd:C00149"
+        }
+      ],
+      "products": [
+        {
+          "id": "62",
+          "name": "cpd:C00122"
+        }
+      ]
+    },
+    {
+      "reaction_id": "44",
+      "name": "rn:R01900",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "68",
+          "name": "cpd:C00417"
+        }
+      ],
+      "products": [
+        {
+          "id": "67",
+          "name": "cpd:C00311"
+        }
+      ]
+    },
+    {
+      "reaction_id": "45",
+      "name": "rn:R01325",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "70",
+          "name": "cpd:C00158"
+        }
+      ],
+      "products": [
+        {
+          "id": "68",
+          "name": "cpd:C00417"
+        }
+      ]
+    },
+    {
+      "reaction_id": "46",
+      "name": "rn:R00351",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "65",
+          "name": "cpd:C00024"
+        },
+        {
+          "id": "63",
+          "name": "cpd:C00036"
+        }
+      ],
+      "products": [
+        {
+          "id": "70",
+          "name": "cpd:C00158"
+        }
+      ]
+    },
+    {
+      "reaction_id": "47",
+      "name": "rn:R00342",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "66",
+          "name": "cpd:C00149"
+        }
+      ],
+      "products": [
+        {
+          "id": "63",
+          "name": "cpd:C00036"
+        }
+      ]
+    },
+    {
+      "reaction_id": "48",
+      "name": "rn:R00344",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "61",
+          "name": "cpd:C00022"
+        }
+      ],
+      "products": [
+        {
+          "id": "63",
+          "name": "cpd:C00036"
+        }
+      ]
+    },
+    {
+      "reaction_id": "84",
+      "name": "rn:R00014",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "85",
+          "name": "cpd:C00068"
+        },
+        {
+          "id": "61",
+          "name": "cpd:C00022"
+        }
+      ],
+      "products": [
+        {
+          "id": "83",
+          "name": "cpd:C05125"
+        }
+      ]
+    },
+    {
+      "reaction_id": "86",
+      "name": "rn:R03270",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "87",
+          "name": "cpd:C15972"
+        },
+        {
+          "id": "83",
+          "name": "cpd:C05125"
+        }
+      ],
+      "products": [
+        {
+          "id": "90",
+          "name": "cpd:C16255"
+        },
+        {
+          "id": "85",
+          "name": "cpd:C00068"
+        }
+      ]
+    },
+    {
+      "reaction_id": "89",
+      "name": "rn:R07618",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "101",
+          "name": "cpd:C15973"
+        }
+      ],
+      "products": [
+        {
+          "id": "87",
+          "name": "cpd:C15972"
+        }
+      ]
+    },
+    {
+      "reaction_id": "91",
+      "name": "rn:R02569",
+      "type": "reversible",
+      "substrates": [
+        {
+          "id": "101",
+          "name": "cpd:C15973"
+        },
+        {
+          "id": "65",
+          "name": "cpd:C00024"
+        }
+      ],
+      "products": [
+        {
+          "id": "90",
+          "name": "cpd:C16255"
+        }
+      ]
+    },
+    {
+      "reaction_id": "97",
+      "name": "rn:R00431 rn:R00726",
+      "type": "irreversible",
+      "substrates": [
+        {
+          "id": "63",
+          "name": "cpd:C00036"
+        }
+      ],
+      "products": [
+        {
+          "id": "102",
+          "name": "cpd:C00074"
+        }
+      ]
+    }
+  ]
+}

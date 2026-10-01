@@ -1,0 +1,129 @@
+{
+  "pathway_id": "dre04540",
+  "pathway_title": "Gap junction",
+  "source_pathway_json": "dre04540.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:378478",
+        "gene_symbol": "egfra",
+        "family": "EGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "59",
+        "49"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "59",
+          "target_entry_id": "49",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:386856",
+        "gene_symbol": "pdgfra",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "59",
+        "49"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "59",
+          "target_entry_id": "49",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:559529",
+        "gene_symbol": "pdgfrb",
+        "family": "PDGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "59",
+        "49"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "59",
+          "target_entry_id": "49",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    }
+  ],
+  "extract_file": "dre04540.json"
+}

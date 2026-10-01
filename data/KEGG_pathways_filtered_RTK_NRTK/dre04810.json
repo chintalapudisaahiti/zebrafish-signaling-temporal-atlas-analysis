@@ -1,0 +1,83 @@
+{
+  "pathway_id": "dre04810",
+  "pathway_title": "Regulation of actin cytoskeleton",
+  "source_pathway_json": "dre04810.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:100000160",
+      "gene_symbol": "fgfr4",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30705",
+      "gene_symbol": "fgfr1a",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:352940",
+      "gene_symbol": "fgfr2",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:567905",
+      "gene_symbol": "fgfr1b",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:569566",
+      "gene_symbol": "fgfr1bl",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:58129",
+      "gene_symbol": "fgfr3",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04810.json"
+}

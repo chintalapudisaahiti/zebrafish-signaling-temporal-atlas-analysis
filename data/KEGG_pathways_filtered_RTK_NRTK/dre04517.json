@@ -1,0 +1,107 @@
+{
+  "pathway_id": "dre04517",
+  "pathway_title": "IgSF CAM signaling",
+  "source_pathway_json": "dre04517.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:30705",
+      "gene_symbol": "fgfr1a",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:567905",
+      "gene_symbol": "fgfr1b",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:568668",
+      "gene_symbol": "ntrk3a",
+      "family": "TRK family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:569566",
+      "gene_symbol": "fgfr1bl",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:798577",
+      "gene_symbol": "ntrk3b",
+      "family": "TRK family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:100000720",
+      "gene_symbol": "abl1",
+      "family": "ABL family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:101887133",
+      "gene_symbol": "cskl",
+      "family": "CSK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:373872",
+      "gene_symbol": "fyna",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:414333",
+      "gene_symbol": "lck",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:447804",
+      "gene_symbol": "lyn",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:556454",
+      "gene_symbol": "csk",
+      "family": "CSK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:574422",
+      "gene_symbol": "fynb",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04517.json"
+}

@@ -1,0 +1,16 @@
+{
+  "pathway_id": "dre03272",
+  "pathway_title": "Virion - Hepatitis viruses",
+  "source_pathway_json": "dre03272.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre03272.json"
+}

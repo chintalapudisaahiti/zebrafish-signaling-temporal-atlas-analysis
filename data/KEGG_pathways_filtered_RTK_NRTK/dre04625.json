@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04625",
+  "pathway_title": "C-type lectin receptor signaling pathway",
+  "source_pathway_json": "dre04625.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:405769",
+      "gene_symbol": "syk",
+      "family": "SYK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04625.json"
+}

@@ -1,0 +1,35 @@
+{
+  "pathway_id": "dre04912",
+  "pathway_title": "GnRH signaling pathway",
+  "source_pathway_json": "dre04912.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:245950",
+      "gene_symbol": "ptk2bb",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:557258",
+      "gene_symbol": "ptk2ba",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04912.json"
+}

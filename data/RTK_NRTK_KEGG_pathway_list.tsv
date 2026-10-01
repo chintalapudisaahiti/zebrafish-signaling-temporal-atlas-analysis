@@ -1,0 +1,38 @@
+pathway_id	filename	pathway_title	n_rtk	n_nrtk	rtk_kegg_ids	nrtk_kegg_ids	rtk_symbols	nrtk_symbols
+dre03264	dre03264.json	Virion - Flavivirus and Alphavirus	1	0	dre:30709		tyro3	
+dre03272	dre03272.json	Virion - Hepatitis viruses	1	0	dre:378478		egfra	
+dre04010	dre04010.json	MAPK signaling pathway	33	0	dre:100000160;dre:100007677;dre:100150664;dre:245699;dre:245700;dre:245701;dre:245702;dre:30121;dre:30256;dre:30512;dre:30546;dre:30689;dre:30705;dre:30747;dre:352940;dre:378478;dre:386635;dre:386856;dre:386966;dre:497629;dre:544664;dre:554230;dre:559529;dre:567905;dre:568405;dre:568718;dre:569566;dre:569836;dre:570240;dre:58129;dre:64274;dre:65090;dre:796537		csf1ra;csf1rb;egfra;epha2a;epha2b;erbb2;erbb3a;erbb3b;erbb4a;erbb4b;fgfr1a;fgfr1b;fgfr1bl;fgfr2;fgfr3;fgfr4;flt4;igf1ra;igf1rb;insra;insrb;kdr;kdrl;kita;kitb;met;ntrk1;ntrk2a;ntrk2b;pdgfra;pdgfrb;ret;tek	
+dre04012	dre04012.json	ErbB signaling pathway	6	5	dre:100007677;dre:378478;dre:386635;dre:386966;dre:544664;dre:569836	dre:100000720;dre:142986;dre:325084;dre:386705;dre:570636	egfra;erbb2;erbb3a;erbb3b;erbb4a;erbb4b	abl1;abl2;ptk2aa;ptk2ab;src
+dre04020	dre04020.json	Calcium signaling pathway	26	2	dre:100000160;dre:100002448;dre:100007677;dre:100134855;dre:100150664;dre:30121;dre:30512;dre:30546;dre:30705;dre:352940;dre:378478;dre:386635;dre:386856;dre:386966;dre:544664;dre:554230;dre:559529;dre:567905;dre:568668;dre:569566;dre:569836;dre:570240;dre:58129;dre:65090;dre:796537;dre:798577	dre:245950;dre:557258	egfra;erbb2;erbb3a;erbb3b;erbb4a;erbb4b;fgfr1a;fgfr1b;fgfr1bl;fgfr2;fgfr3;fgfr4;flt4;kdr;kdrl;met;mst1ra;mst1rb;ntrk1;ntrk2a;ntrk2b;ntrk3a;ntrk3b;pdgfra;pdgfrb;ret	ptk2ba;ptk2bb
+dre04060	dre04060.json	Cytokine-cytokine receptor interaction	2	0	dre:568405;dre:64274		csf1ra;csf1rb	
+dre04068	dre04068.json	FoxO signaling pathway	5	0	dre:245699;dre:245700;dre:245701;dre:245702;dre:378478		egfra;igf1ra;igf1rb;insra;insrb	
+dre04081	dre04081.json	Hormone signaling	4	3	dre:245699;dre:245700;dre:245701;dre:245702	dre:30298;dre:30307;dre:325084	igf1ra;igf1rb;insra;insrb	jak2a;jak2b;src
+dre04110	dre04110.json	Cell cycle	0	1		dre:100000720		abl1
+dre04114	dre04114.json	Oocyte meiosis	2	0	dre:245701;dre:245702		igf1ra;igf1rb	
+dre04137	dre04137.json	Mitophagy - animal	0	1		dre:325084		src
+dre04140	dre04140.json	Autophagy - animal	2	0	dre:245701;dre:245702		igf1ra;igf1rb	
+dre04144	dre04144.json	Endocytosis	7	1	dre:100000160;dre:245701;dre:245702;dre:352940;dre:378478;dre:386856;dre:58129	dre:325084	egfra;fgfr2;fgfr3;fgfr4;igf1ra;igf1rb;pdgfra	src
+dre04148	dre04148.json	Efferocytosis	3	4	dre:100322133;dre:100330721;dre:30709	dre:142986;dre:30298;dre:30307;dre:386705	axl;mertka;tyro3	jak2a;jak2b;ptk2aa;ptk2ab
+dre04150	dre04150.json	mTOR signaling pathway	4	0	dre:245699;dre:245700;dre:245701;dre:245702		igf1ra;igf1rb;insra;insrb	
+dre04210	dre04210.json	Apoptosis	1	0	dre:30546		ntrk1	
+dre04217	dre04217.json	Necroptosis	0	5		dre:100536675;dre:30280;dre:30298;dre:30307;dre:561370		jak1;jak2a;jak2b;jak3;tyk2
+dre04310	dre04310.json	Wnt signaling pathway	3	0	dre:558502;dre:561183;dre:568282		ror1;ror2;ryk	
+dre04370	dre04370.json	VEGF signaling pathway	1	3	dre:554230	dre:142986;dre:325084;dre:386705	kdr	ptk2aa;ptk2ab;src
+dre04510	dre04510.json	Focal adhesion	10	5	dre:100150664;dre:245701;dre:245702;dre:30121;dre:378478;dre:386856;dre:386966;dre:554230;dre:559529;dre:796537	dre:142986;dre:325084;dre:373872;dre:386705;dre:574422	egfra;erbb2;flt4;igf1ra;igf1rb;kdr;kdrl;met;pdgfra;pdgfrb	fyna;fynb;ptk2aa;ptk2ab;src
+dre04517	dre04517.json	IgSF CAM signaling	6	10	dre:30705;dre:554230;dre:567905;dre:568668;dre:569566;dre:798577	dre:100000720;dre:101887133;dre:142986;dre:325084;dre:373872;dre:386705;dre:414333;dre:447804;dre:556454;dre:574422	fgfr1a;fgfr1b;fgfr1bl;kdr;ntrk3a;ntrk3b	abl1;csk;cskl;fyna;fynb;lck;lyn;ptk2aa;ptk2ab;src
+dre04518	dre04518.json	Integrin signaling	10	3	dre:100150664;dre:245701;dre:245702;dre:30121;dre:378478;dre:386856;dre:386966;dre:554230;dre:559529;dre:796537	dre:142986;dre:325084;dre:386705	egfra;erbb2;flt4;igf1ra;igf1rb;kdr;kdrl;met;pdgfra;pdgfrb	ptk2aa;ptk2ab;src
+dre04519	dre04519.json	Cadherin signaling	13	4	dre:100150664;dre:245701;dre:245702;dre:30121;dre:30705;dre:378478;dre:386856;dre:386966;dre:554230;dre:558502;dre:559529;dre:567905;dre:569566	dre:142986;dre:245950;dre:386705;dre:557258	egfra;erbb2;fgfr1a;fgfr1b;fgfr1bl;flt4;igf1ra;igf1rb;kdr;met;pdgfra;pdgfrb;ryk	ptk2aa;ptk2ab;ptk2ba;ptk2bb
+dre04520	dre04520.json	Adherens junction	10	5	dre:100150664;dre:245699;dre:245700;dre:245701;dre:245702;dre:30705;dre:378478;dre:386966;dre:567905;dre:569566	dre:325084;dre:373872;dre:407620;dre:565199;dre:574422	egfra;erbb2;fgfr1a;fgfr1b;fgfr1bl;igf1ra;igf1rb;insra;insrb;met	fer;fyna;fynb;src;yes1
+dre04530	dre04530.json	Tight junction	1	1	dre:386966	dre:325084	erbb2	src
+dre04540	dre04540.json	Gap junction	3	1	dre:378478;dre:386856;dre:559529	dre:325084	egfra;pdgfra;pdgfrb	src
+dre04620	dre04620.json	Toll-like receptor signaling pathway	0	2		dre:100536675;dre:30280		jak1;tyk2
+dre04621	dre04621.json	NOD-like receptor signaling pathway	0	2		dre:100536675;dre:30280		jak1;tyk2
+dre04625	dre04625.json	C-type lectin receptor signaling pathway	0	2		dre:325084;dre:405769		src;syk
+dre04810	dre04810.json	Regulation of actin cytoskeleton	9	3	dre:100000160;dre:30705;dre:352940;dre:378478;dre:386856;dre:559529;dre:567905;dre:569566;dre:58129	dre:142986;dre:325084;dre:386705	egfra;fgfr1a;fgfr1b;fgfr1bl;fgfr2;fgfr3;fgfr4;pdgfra;pdgfrb	ptk2aa;ptk2ab;src
+dre04910	dre04910.json	Insulin signaling pathway	2	0	dre:245699;dre:245700		insra;insrb	
+dre04912	dre04912.json	GnRH signaling pathway	1	3	dre:378478	dre:245950;dre:325084;dre:557258	egfra	ptk2ba;ptk2bb;src
+dre04914	dre04914.json	Progesterone-mediated oocyte maturation	2	0	dre:245701;dre:245702		igf1ra;igf1rb	
+dre04916	dre04916.json	Melanogenesis	2	0	dre:30256;dre:497629		kita;kitb	
+dre04920	dre04920.json	Adipocytokine signaling pathway	0	2		dre:30298;dre:30307		jak2a;jak2b
+dre05100	dre05100.json	Bacterial invasion of epithelial cells	1	3	dre:100150664	dre:142986;dre:325084;dre:386705	met	ptk2aa;ptk2ab;src
+dre05168	dre05168.json	Herpes simplex virus 1 infection	0	6		dre:100536675;dre:30280;dre:30298;dre:30307;dre:325084;dre:405769		jak1;jak2a;jak2b;src;syk;tyk2

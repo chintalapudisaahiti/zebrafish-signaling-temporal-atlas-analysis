@@ -1,0 +1,101 @@
+{
+  "pathway_id": "dre04520",
+  "pathway_title": "Adherens junction",
+  "source_pathway_json": "dre04520.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245699",
+      "gene_symbol": "insra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245700",
+      "gene_symbol": "insrb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30705",
+      "gene_symbol": "fgfr1a",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:567905",
+      "gene_symbol": "fgfr1b",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:569566",
+      "gene_symbol": "fgfr1bl",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:373872",
+      "gene_symbol": "fyna",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:407620",
+      "gene_symbol": "yes1",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:565199",
+      "gene_symbol": "fer",
+      "family": "FES family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:574422",
+      "gene_symbol": "fynb",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04520.json"
+}

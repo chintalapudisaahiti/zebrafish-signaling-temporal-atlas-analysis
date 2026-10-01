@@ -1,0 +1,28 @@
+{
+  "pathway_id": "dre04310",
+  "pathway_title": "Wnt signaling pathway",
+  "source_pathway_json": "dre04310.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:558502",
+      "gene_symbol": "ryk",
+      "family": "RYK family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:561183",
+      "gene_symbol": "ror2",
+      "family": "ROR family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:568282",
+      "gene_symbol": "ror1",
+      "family": "ROR family",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04310.json"
+}

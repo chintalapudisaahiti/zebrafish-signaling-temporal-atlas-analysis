@@ -1,0 +1,40 @@
+{
+  "pathway_id": "dre04068",
+  "pathway_title": "FoxO signaling pathway",
+  "source_pathway_json": "dre04068.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:245699",
+      "gene_symbol": "insra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245700",
+      "gene_symbol": "insrb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04068.json"
+}

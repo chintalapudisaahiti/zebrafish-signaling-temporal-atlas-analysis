@@ -1,0 +1,2587 @@
+<?xml version="1.0"?>
+<!DOCTYPE pathway SYSTEM "https://www.kegg.jp/kegg/xml/KGML_v0.7.2_.dtd">
+<!-- Creation date: Nov 12, 2025 11:53:47 +0900 (GMT+9) -->
+<pathway name="path:dre04517" org="dre" number="04517"
+         title="IgSF CAM signaling"
+         image="https://www.kegg.jp/kegg/pathway/dre/dre04517.png"
+         link="https://www.kegg.jp/kegg-bin/show_pathway?dre04517">
+    <entry id="160" name="dre:393466 dre:556537" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393466+dre:556537">
+        <graphics name="nrcamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="139" width="46" height="17"/>
+    </entry>
+    <entry id="161" name="dre:393466 dre:556537" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393466+dre:556537">
+        <graphics name="nrcamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="164" width="46" height="17"/>
+    </entry>
+    <entry id="162" name="dre:100126016 dre:103909035 dre:450043" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100126016+dre:103909035+dre:450043">
+        <graphics name="ank3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="294" y="138" width="46" height="17"/>
+    </entry>
+    <entry id="163" name="dre:100003123 dre:553383 dre:553451 dre:558044 dre:569585" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003123+dre:553383+dre:553451+dre:558044+dre:569585">
+        <graphics name="sptbn4a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="370" y="138" width="46" height="17"/>
+    </entry>
+    <entry id="164" name="dre:403009 dre:561589" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:403009+dre:561589">
+        <graphics name="ezrA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="294" y="163" width="46" height="17"/>
+    </entry>
+    <entry id="165" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="370" y="163" width="46" height="17"/>
+    </entry>
+    <entry id="166" name="dre:100537363 dre:799747" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100537363+dre:799747">
+        <graphics name="kcnq2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="294" y="188" width="46" height="17"/>
+    </entry>
+    <entry id="167" name="dre:405901 dre:405902" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:405901+dre:405902">
+        <graphics name="nrp2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="210" width="46" height="17"/>
+    </entry>
+    <entry id="168" name="dre:325938 dre:558065 dre:561285 dre:567422 dre:795761" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:325938+dre:558065+dre:561285+dre:567422+dre:795761">
+        <graphics name="plxna4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="227" width="46" height="17"/>
+    </entry>
+    <entry id="175" name="dre:100141490 dre:559590" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141490+dre:559590">
+        <graphics name="nfasca..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="163" width="46" height="17"/>
+    </entry>
+    <entry id="176" name="dre:30726 dre:353150 dre:541474" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30726+dre:353150+dre:541474">
+        <graphics name="cntn2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="189" width="46" height="17"/>
+    </entry>
+    <entry id="180" name="dre:30634" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30634">
+        <graphics name="l1cama" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="330" width="46" height="17"/>
+    </entry>
+    <entry id="181" name="dre:30634" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30634">
+        <graphics name="l1cama" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="318" width="46" height="17"/>
+    </entry>
+    <entry id="183" name="dre:30726 dre:353150 dre:541474" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30726+dre:353150+dre:541474">
+        <graphics name="cntn2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="344" width="46" height="17"/>
+    </entry>
+    <entry id="187" name="dre:100126016 dre:103909035 dre:450043" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100126016+dre:103909035+dre:450043">
+        <graphics name="ank3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="306" width="46" height="17"/>
+    </entry>
+    <entry id="188" name="dre:100003123 dre:553383 dre:553451 dre:558044 dre:569585" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003123+dre:553383+dre:553451+dre:558044+dre:569585">
+        <graphics name="sptbn4a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="371" y="306" width="46" height="17"/>
+    </entry>
+    <entry id="189" name="dre:403009 dre:561589" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:403009+dre:561589">
+        <graphics name="ezrA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="331" width="46" height="17"/>
+    </entry>
+    <entry id="190" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="371" y="331" width="46" height="17"/>
+    </entry>
+    <entry id="191" name="dre:450004" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:450004">
+        <graphics name="map2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="356" width="46" height="17"/>
+    </entry>
+    <entry id="197" name="dre:353246 dre:402973" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:353246+dre:402973">
+        <graphics name="nrp1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="376" width="46" height="17"/>
+    </entry>
+    <entry id="198" name="dre:325938 dre:558065 dre:561285 dre:567422 dre:795761" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:325938+dre:558065+dre:561285+dre:567422+dre:795761">
+        <graphics name="plxna4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="393" width="46" height="17"/>
+    </entry>
+    <entry id="200" name="dre:327377 dre:335798 dre:336681 dre:337223 dre:373080 dre:386701 dre:393154 dre:393664 dre:406303 dre:406811 dre:431777 dre:445164 dre:550458 dre:554127 dre:558552 dre:573122 dre:573216 dre:641421 dre:767746 dre:792024 dre:795591" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:327377+dre:335798+dre:336681+dre:337223+dre:373080+dre:386701+dre:393154+dre:393664+dre:406303+dre:406811+dre:431777+dre:445164+dre:550458+dre:554127+dre:558552+dre:573122+dre:573216+dre:641421+dre:767746+dre:792024+dre:795591">
+        <graphics name="tuba4l..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="371" y="356" width="46" height="17"/>
+    </entry>
+    <entry id="202" name="dre:30705 dre:567905 dre:569566" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30705+dre:567905+dre:569566">
+        <graphics name="fgfr1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="268" width="46" height="17"/>
+    </entry>
+    <entry id="203" name="dre:554230" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:554230">
+        <graphics name="kdr" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="289" width="46" height="17"/>
+    </entry>
+    <entry id="205" name="dre:100141490 dre:559590" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141490+dre:559590">
+        <graphics name="nfasca..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="457" width="46" height="17"/>
+    </entry>
+    <entry id="206" name="dre:566220" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:566220">
+        <graphics name="cntnap1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="505" width="46" height="17"/>
+    </entry>
+    <entry id="207" name="dre:353150 dre:541474" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:353150+dre:541474">
+        <graphics name="cntn1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="488" width="46" height="17"/>
+    </entry>
+    <entry id="208" name="dre:393466 dre:556537" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393466+dre:556537">
+        <graphics name="nrcamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="462" width="46" height="17"/>
+    </entry>
+    <entry id="209" name="dre:100141490 dre:559590" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141490+dre:559590">
+        <graphics name="nfasca..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="480" width="46" height="17"/>
+    </entry>
+    <entry id="210" name="dre:572018" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:572018">
+        <graphics name="gldN" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="436" width="46" height="17"/>
+    </entry>
+    <entry id="211" name="dre:572018" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:572018">
+        <graphics name="gldN" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="214" width="46" height="17"/>
+    </entry>
+    <entry id="216" name="dre:100126016 dre:103909035 dre:450043" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100126016+dre:103909035+dre:450043">
+        <graphics name="ank3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="444" width="46" height="17"/>
+    </entry>
+    <entry id="217" name="dre:100003123 dre:553383 dre:553451 dre:558044 dre:569585" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003123+dre:553383+dre:553451+dre:558044+dre:569585">
+        <graphics name="sptbn4a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="371" y="444" width="46" height="17"/>
+    </entry>
+    <entry id="220" name="dre:403009 dre:561589" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:403009+dre:561589">
+        <graphics name="ezrA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="469" width="46" height="17"/>
+    </entry>
+    <entry id="221" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="371" y="469" width="46" height="17"/>
+    </entry>
+    <entry id="224" name="dre:58152 dre:793996" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:58152+dre:793996">
+        <graphics name="scn8aa..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="494" width="46" height="17"/>
+    </entry>
+    <entry id="226" name="dre:353150 dre:541474" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:353150+dre:541474">
+        <graphics name="cntn1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="645" width="46" height="17"/>
+    </entry>
+    <entry id="227" name="dre:353150 dre:541474" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:353150+dre:541474">
+        <graphics name="cntn1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="605" width="46" height="17"/>
+    </entry>
+    <entry id="228" name="dre:100141490 dre:559590" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141490+dre:559590">
+        <graphics name="nfasca..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="625" width="46" height="17"/>
+    </entry>
+    <entry id="229" name="dre:393466 dre:556537" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393466+dre:556537">
+        <graphics name="nrcamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="665" width="46" height="17"/>
+    </entry>
+    <entry id="230" name="dre:30634" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30634">
+        <graphics name="l1cama" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="645" width="46" height="17"/>
+    </entry>
+    <entry id="231" name="dre:497461 dre:553019" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:497461+dre:553019">
+        <graphics name="ptprz1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="237" name="dre:566220" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:566220">
+        <graphics name="cntnap1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="239" name="dre:100329282 dre:407981 dre:445478 dre:569390" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100329282+dre:407981+dre:445478+dre:569390">
+        <graphics name="wu:fi46h04..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="630" width="46" height="17"/>
+    </entry>
+    <entry id="240" name="dre:553383 dre:558044" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:553383+dre:558044">
+        <graphics name="sptan1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="372" y="630" width="46" height="17"/>
+    </entry>
+    <entry id="243" name="dre:373872 dre:574422" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373872+dre:574422">
+        <graphics name="fynA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="660" width="46" height="17"/>
+    </entry>
+    <entry id="245" name="dre:30726" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30726">
+        <graphics name="cntn2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="784" width="46" height="17"/>
+    </entry>
+    <entry id="246" name="dre:30726" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30726">
+        <graphics name="cntn2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="734" width="46" height="17"/>
+    </entry>
+    <entry id="247" name="dre:114441 dre:114442 dre:30447 dre:767777" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:114441+dre:114442+dre:30447+dre:767777">
+        <graphics name="ncam2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="754" width="46" height="17"/>
+    </entry>
+    <entry id="248" name="dre:393466 dre:556537" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393466+dre:556537">
+        <graphics name="nrcamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="794" width="46" height="17"/>
+    </entry>
+    <entry id="249" name="dre:30634" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30634">
+        <graphics name="l1cama" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="774" width="46" height="17"/>
+    </entry>
+    <entry id="250" name="dre:170846 dre:58083" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:170846+dre:58083">
+        <graphics name="appB..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="814" width="46" height="17"/>
+    </entry>
+    <entry id="256" name="dre:559157 dre:563345" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:559157+dre:563345">
+        <graphics name="cntnap2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="824" width="46" height="17"/>
+    </entry>
+    <entry id="258" name="dre:100329282 dre:407981 dre:445478 dre:569390" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100329282+dre:407981+dre:445478+dre:569390">
+        <graphics name="wu:fi46h04..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="759" width="46" height="17"/>
+    </entry>
+    <entry id="259" name="dre:553383 dre:558044" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:553383+dre:558044">
+        <graphics name="sptan1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="372" y="759" width="46" height="17"/>
+    </entry>
+    <entry id="261" name="dre:100536252 dre:100537815 dre:559036 dre:562853 dre:571208 dre:795490 dre:795942" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100536252+dre:100537815+dre:559036+dre:562853+dre:571208+dre:795490+dre:795942">
+        <graphics name="100536252..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="784" width="46" height="17"/>
+    </entry>
+    <entry id="262" name="dre:447804" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:447804">
+        <graphics name="lyn" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="809" width="46" height="17"/>
+    </entry>
+    <entry id="266" name="dre:497461 dre:553019" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:497461+dre:553019">
+        <graphics name="ptprz1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="834" width="46" height="17"/>
+    </entry>
+    <entry id="268" name="dre:114417" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:114417">
+        <graphics name="mpz" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="941" width="46" height="17"/>
+    </entry>
+    <entry id="269" name="dre:114417" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:114417">
+        <graphics name="mpz" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="100" y="941" width="46" height="17"/>
+    </entry>
+    <entry id="271" name="ko:K24977" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K24977">
+        <graphics name="K24977" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="295" y="916" width="46" height="17"/>
+    </entry>
+    <entry id="272" name="dre:334817 dre:678607" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:334817+dre:678607">
+        <graphics name="pmp22a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="941" width="46" height="17"/>
+    </entry>
+    <entry id="273" name="dre:326281 dre:368319" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:326281+dre:368319">
+        <graphics name="mbpA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="966" width="46" height="17"/>
+    </entry>
+    <entry id="277" name="dre:474346" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:474346">
+        <graphics name="mag" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="196" y="1053" width="46" height="17"/>
+    </entry>
+    <entry id="279" name="cpd:C04911 cpd:C04927 cpd:C06141 cpd:C06140" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C04911+C04927+C06141+C06140">
+        <graphics name="C04911..." fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="101" y="1052" width="8" height="8"/>
+    </entry>
+    <entry id="280" name="dre:327377 dre:335798 dre:336681 dre:337223 dre:373080 dre:386701 dre:393154 dre:393664 dre:406303 dre:406811 dre:431777 dre:445164 dre:550458 dre:554127 dre:558552 dre:573122 dre:573216 dre:641421 dre:767746 dre:792024 dre:795591" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:327377+dre:335798+dre:336681+dre:337223+dre:373080+dre:386701+dre:393154+dre:393664+dre:406303+dre:406811+dre:431777+dre:445164+dre:550458+dre:554127+dre:558552+dre:573122+dre:573216+dre:641421+dre:767746+dre:792024+dre:795591">
+        <graphics name="tuba4l..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="1038" width="46" height="17"/>
+    </entry>
+    <entry id="281" name="dre:373083 dre:406297 dre:572690" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373083+dre:406297+dre:572690">
+        <graphics name="dynll2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="295" y="1068" width="46" height="17"/>
+    </entry>
+    <entry id="284" name="dre:100136836 dre:557665" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:557665">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1020" width="46" height="17"/>
+    </entry>
+    <entry id="285" name="dre:100136836 dre:100141493 dre:541491 dre:557665 dre:560512 dre:793240 dre:794920" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:100141493+dre:541491+dre:557665+dre:560512+dre:793240+dre:794920">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="976" width="46" height="17"/>
+    </entry>
+    <entry id="286" name="ko:K06517" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06517">
+        <graphics name="K06517" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1067" y="996" width="46" height="17"/>
+    </entry>
+    <entry id="287" name="dre:100141493 dre:541491 dre:560816 dre:560933 dre:793240" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141493+dre:541491+dre:560816+dre:560933+dre:793240">
+        <graphics name="100141493..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1019" width="46" height="17"/>
+    </entry>
+    <entry id="288" name="dre:560816 dre:560933" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:560816+dre:560933">
+        <graphics name="si:ch73-22o12.1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1043" width="46" height="17"/>
+    </entry>
+    <entry id="289" name="dre:100141493 dre:541491 dre:793240" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141493+dre:541491+dre:793240">
+        <graphics name="100141493..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1066" width="46" height="17"/>
+    </entry>
+    <entry id="290" name="ko:K16350" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K16350">
+        <graphics name="K16350" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1067" y="1039" width="46" height="17"/>
+    </entry>
+    <entry id="291" name="dre:791164" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:791164">
+        <graphics name="cd226" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1059" width="46" height="17"/>
+    </entry>
+    <entry id="292" name="dre:100136836 dre:100141493 dre:541491 dre:557665 dre:560512 dre:560816 dre:560933 dre:793240 dre:794920" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:100141493+dre:541491+dre:557665+dre:560512+dre:560816+dre:560933+dre:793240+dre:794920">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1082" width="46" height="17"/>
+    </entry>
+    <entry id="293" name="ko:K16350" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K16350">
+        <graphics name="K16350" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1067" y="1102" width="46" height="17"/>
+    </entry>
+    <entry id="294" name="dre:560512 dre:794920" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:560512+dre:794920">
+        <graphics name="nectin4a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1089" width="46" height="17"/>
+    </entry>
+    <entry id="295" name="dre:100136836 dre:557665 dre:560512 dre:794920" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:557665+dre:560512+dre:794920">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1125" width="46" height="17"/>
+    </entry>
+    <entry id="304" name="dre:100002756" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002756">
+        <graphics name="sorbs1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1360" y="1058" width="46" height="17"/>
+    </entry>
+    <entry id="305" name="dre:100334859 dre:552980" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100334859+dre:552980">
+        <graphics name="vclB..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1409" y="1058" width="46" height="17"/>
+    </entry>
+    <entry id="307" name="dre:321107 dre:406714 dre:415242" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:321107+dre:406714+dre:415242">
+        <graphics name="rap1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1360" y="1086" width="46" height="17"/>
+    </entry>
+    <entry id="309" name="dre:558359" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:558359">
+        <graphics name="afdna" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1055" width="46" height="17"/>
+    </entry>
+    <entry id="310" name="dre:393808 dre:556026" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:393808+dre:556026">
+        <graphics name="ssx2ipa..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1360" y="1034" width="46" height="17"/>
+    </entry>
+    <entry id="311" name="dre:553341" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:553341">
+        <graphics name="lmo7a" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1360" y="1014" width="46" height="17"/>
+    </entry>
+    <entry id="312" name="dre:322221 dre:560400" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:322221+dre:560400">
+        <graphics name="actn4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1409" y="1024" width="46" height="17"/>
+    </entry>
+    <entry id="313" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1497" y="1041" width="46" height="17"/>
+    </entry>
+    <entry id="318" name="dre:562183 dre:569931" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:562183+dre:569931">
+        <graphics name="cadm1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1198" width="46" height="17"/>
+    </entry>
+    <entry id="319" name="dre:100141493 dre:541491 dre:562183 dre:569931 dre:571698 dre:692273 dre:793240 dre:793954" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141493+dre:541491+dre:562183+dre:569931+dre:571698+dre:692273+dre:793240+dre:793954">
+        <graphics name="100141493..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1193" width="46" height="17"/>
+    </entry>
+    <entry id="320" name="dre:101884219" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101884219">
+        <graphics name="crtam" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1213" width="46" height="17"/>
+    </entry>
+    <entry id="321" name="dre:692273" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:692273">
+        <graphics name="cadm3" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1176" width="46" height="17"/>
+    </entry>
+    <entry id="322" name="dre:100136836 dre:492787 dre:557665 dre:562183 dre:569931 dre:571698 dre:692273 dre:793954" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:492787+dre:557665+dre:562183+dre:569931+dre:571698+dre:692273+dre:793954">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1171" width="46" height="17"/>
+    </entry>
+    <entry id="325" name="dre:100148073 dre:259195" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100148073+dre:259195">
+        <graphics name="caskb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1167" width="46" height="17"/>
+    </entry>
+    <entry id="326" name="dre:394134 dre:402878 dre:572079 dre:799884" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:394134+dre:402878+dre:572079+dre:799884">
+        <graphics name="pals2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1188" width="46" height="17"/>
+    </entry>
+    <entry id="327" name="dre:100329282 dre:407981 dre:445478 dre:569390" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100329282+dre:407981+dre:445478+dre:569390">
+        <graphics name="wu:fi46h04..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1209" width="46" height="17"/>
+    </entry>
+    <entry id="328" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="1188" width="46" height="17"/>
+    </entry>
+    <entry id="332" name="ko:K06517" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06517">
+        <graphics name="K06517" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1163" y="1412" width="46" height="17"/>
+    </entry>
+    <entry id="333" name="dre:100136836 dre:557665" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100136836+dre:557665">
+        <graphics name="nectin1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1412" width="46" height="17"/>
+    </entry>
+    <entry id="335" name="dre:406308 dre:493609" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:406308+dre:493609">
+        <graphics name="grb2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1412" width="46" height="17"/>
+    </entry>
+    <entry id="337" name="dre:791164" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:791164">
+        <graphics name="cd226" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="1261" width="46" height="17"/>
+    </entry>
+    <entry id="338" name="dre:560816 dre:560933" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:560816+dre:560933">
+        <graphics name="si:ch73-22o12.1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1261" width="46" height="17"/>
+    </entry>
+    <entry id="340" name="dre:557797 dre:557935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:557797+dre:557935">
+        <graphics name="itgb2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1164" y="1306" width="46" height="17"/>
+    </entry>
+    <entry id="342" name="dre:406308 dre:493609" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:406308+dre:493609">
+        <graphics name="grb2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1260" width="46" height="17"/>
+    </entry>
+    <entry id="344" name="dre:100000252 dre:100002263 dre:394174 dre:404211 dre:557176 dre:561737 dre:791141" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000252+dre:100002263+dre:394174+dre:404211+dre:557176+dre:561737+dre:791141">
+        <graphics name="pik3r3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1357" y="1248" width="46" height="17"/>
+    </entry>
+    <entry id="345" name="dre:373872 dre:574422" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373872+dre:574422">
+        <graphics name="fynA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1210" y="1306" width="46" height="17"/>
+    </entry>
+    <entry id="347" name="dre:100149794 dre:101910198 dre:378972 dre:403146 dre:560549" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149794+dre:101910198+dre:378972+dre:403146+dre:560549">
+        <graphics name="akt3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1406" y="1248" width="46" height="17"/>
+    </entry>
+    <entry id="348" name="dre:567969 dre:768121" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:567969+dre:768121">
+        <graphics name="foxo1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1502" y="1248" width="46" height="17"/>
+    </entry>
+    <entry id="349" name="dre:100004351 dre:336073" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100004351+dre:336073">
+        <graphics name="lcp2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1357" y="1272" width="46" height="17"/>
+    </entry>
+    <entry id="350" name="dre:100333179 dre:137494316 dre:556413 dre:559145" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100333179+dre:137494316+dre:556413+dre:559145">
+        <graphics name="vav3..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1406" y="1272" width="46" height="17"/>
+    </entry>
+    <entry id="351" name="dre:373867 dre:561747" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373867+dre:561747">
+        <graphics name="plcg1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1455" y="1272" width="46" height="17"/>
+    </entry>
+    <entry id="355" name="ko:K16350" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K16350">
+        <graphics name="K16350" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1163" y="1359" width="46" height="17"/>
+    </entry>
+    <entry id="356" name="dre:100141493 dre:541491 dre:560816 dre:560933 dre:793240" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100141493+dre:541491+dre:560816+dre:560933+dre:793240">
+        <graphics name="100141493..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="1359" width="46" height="17"/>
+    </entry>
+    <entry id="358" name="dre:406308 dre:493609" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:406308+dre:493609">
+        <graphics name="grb2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="1348" width="46" height="17"/>
+    </entry>
+    <entry id="360" name="dre:559103" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:559103">
+        <graphics name="inpp5d" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="1359" width="46" height="17"/>
+    </entry>
+    <entry id="363" name="dre:100000252 dre:100002263 dre:394174 dre:404211 dre:557176 dre:561737 dre:791141" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000252+dre:100002263+dre:394174+dre:404211+dre:557176+dre:561737+dre:791141">
+        <graphics name="pik3r3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1456" y="1359" width="46" height="17"/>
+    </entry>
+    <entry id="364" name="ko:K13805" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K13805">
+        <graphics name="K13805" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1261" y="1370" width="46" height="17"/>
+    </entry>
+    <entry id="366" name="dre:554561" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:554561">
+        <graphics name="traf6" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1456" y="1379" width="46" height="17"/>
+    </entry>
+    <entry id="367" name="dre:100002225 dre:406728 dre:563181" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002225+dre:406728+dre:563181">
+        <graphics name="map2k2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1456" y="1339" width="46" height="17"/>
+    </entry>
+    <entry id="368" name="dre:569360" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:569360">
+        <graphics name="dcc" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="180" width="46" height="17"/>
+    </entry>
+    <entry id="369" name="dre:30192 dre:30227 dre:641469" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30192+dre:30227+dre:641469">
+        <graphics name="ntn1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="180" width="46" height="17"/>
+    </entry>
+    <entry id="371" name="dre:142986 dre:386705" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:142986+dre:386705">
+        <graphics name="ptk2ab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="145" width="46" height="17"/>
+    </entry>
+    <entry id="372" name="dre:373867 dre:561747" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373867+dre:561747">
+        <graphics name="plcg1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="219" width="46" height="17"/>
+    </entry>
+    <entry id="373" name="dre:325084 dre:373872 dre:574422" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:325084+dre:373872+dre:574422">
+        <graphics name="src..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="145" width="46" height="17"/>
+    </entry>
+    <entry id="374" name="dre:100006041 dre:394125 dre:406411 dre:406659 dre:436718 dre:751630" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100006041+dre:394125+dre:406411+dre:406659+dre:436718+dre:751630">
+        <graphics name="rhoab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="835" y="145" width="46" height="17"/>
+    </entry>
+    <entry id="376" name="cpd:C01245" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C01245">
+        <graphics name="C01245" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="728" y="218" width="8" height="8"/>
+    </entry>
+    <entry id="377" name="cpd:C00076" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00076">
+        <graphics name="C00076" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="778" y="218" width="8" height="8"/>
+    </entry>
+    <entry id="380" name="dre:100334953 dre:564584" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100334953+dre:564584">
+        <graphics name="nck1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="171" width="46" height="17"/>
+    </entry>
+    <entry id="381" name="dre:373103" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373103">
+        <graphics name="pak1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="192" width="46" height="17"/>
+    </entry>
+    <entry id="382" name="dre:336839 dre:556226 dre:793158" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:336839+dre:556226+dre:793158">
+        <graphics name="cdc42..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="171" width="46" height="17"/>
+    </entry>
+    <entry id="383" name="dre:100537765 dre:327204 dre:562838 dre:792699" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100537765+dre:327204+dre:562838+dre:792699">
+        <graphics name="100537765..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="192" width="46" height="17"/>
+    </entry>
+    <entry id="389" name="dre:100002445 dre:101882194 dre:494130 dre:557316 dre:566274 dre:799734" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002445+dre:101882194+dre:494130+dre:557316+dre:566274+dre:799734">
+        <graphics name="unc5db..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="302" width="46" height="17"/>
+    </entry>
+    <entry id="390" name="dre:30192 dre:30227 dre:641469" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30192+dre:30227+dre:641469">
+        <graphics name="ntn1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="294" width="46" height="17"/>
+    </entry>
+    <entry id="392" name="dre:569360" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:569360">
+        <graphics name="dcc" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="285" width="46" height="17"/>
+    </entry>
+    <entry id="393" name="dre:333979 dre:393426" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:333979+dre:393426">
+        <graphics name="ptpn11a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="302" width="46" height="17"/>
+    </entry>
+    <entry id="395" name="dre:30769 dre:60309" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30769+dre:60309">
+        <graphics name="robo1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="428" width="46" height="17"/>
+    </entry>
+    <entry id="396" name="dre:556123 dre:561685 dre:80353" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:556123+dre:561685+dre:80353">
+        <graphics name="slit1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="428" width="46" height="17"/>
+    </entry>
+    <entry id="398" name="dre:60309" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:60309">
+        <graphics name="robo2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="565" width="46" height="17"/>
+    </entry>
+    <entry id="399" name="dre:555788 dre:556198 dre:561231 dre:561567 dre:570262" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:555788+dre:556198+dre:561231+dre:561567+dre:570262">
+        <graphics name="srgap1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="395" width="46" height="17"/>
+    </entry>
+    <entry id="400" name="dre:336839 dre:556226 dre:793158" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:336839+dre:556226+dre:793158">
+        <graphics name="cdc42..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="384" width="46" height="17"/>
+    </entry>
+    <entry id="401" name="dre:100006041 dre:394125 dre:406411 dre:406659 dre:436718 dre:751630" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100006041+dre:394125+dre:406411+dre:406659+dre:436718+dre:751630">
+        <graphics name="rhoab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="405" width="46" height="17"/>
+    </entry>
+    <entry id="404" name="dre:100000720" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000720">
+        <graphics name="abl1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="439" width="46" height="17"/>
+    </entry>
+    <entry id="406" name="dre:30291" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30291">
+        <graphics name="cdh2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="884" y="450" width="46" height="17"/>
+    </entry>
+    <entry id="407" name="dre:30265 dre:324004" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30265+dre:324004">
+        <graphics name="ctnnb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="817" y="450" width="46" height="17"/>
+    </entry>
+    <entry id="410" name="dre:100149794 dre:101910198 dre:378972 dre:403146 dre:560549" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149794+dre:101910198+dre:378972+dre:403146+dre:560549">
+        <graphics name="akt3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="464" width="46" height="17"/>
+    </entry>
+    <entry id="412" name="dre:30654 dre:557882" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30654+dre:557882">
+        <graphics name="gsk3ba..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="735" y="464" width="46" height="17"/>
+    </entry>
+    <entry id="419" name="dre:692352" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:692352">
+        <graphics name="nphs1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="420" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="835" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="421" name="dre:100334953 dre:564584" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100334953+dre:564584">
+        <graphics name="nck1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="422" name="dre:100009637 dre:394034" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100009637+dre:394034">
+        <graphics name="wasla..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="522" width="46" height="17"/>
+    </entry>
+    <entry id="423" name="dre:100536197 dre:266749 dre:325034 dre:373103 dre:405898 dre:431769 dre:567874" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100536197+dre:266749+dre:325034+dre:373103+dre:405898+dre:431769+dre:567874">
+        <graphics name="pak6..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="539" width="46" height="17"/>
+    </entry>
+    <entry id="429" name="dre:555788 dre:556198 dre:561231 dre:561567 dre:570262" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:555788+dre:556198+dre:561231+dre:561567+dre:570262">
+        <graphics name="srgap1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="587" width="46" height="17"/>
+    </entry>
+    <entry id="430" name="dre:333938 dre:554168 dre:555454 dre:561431" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:333938+dre:554168+dre:555454+dre:561431">
+        <graphics name="myh9a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="570" width="46" height="17"/>
+    </entry>
+    <entry id="431" name="dre:326719 dre:337084 dre:337226 dre:406493 dre:450006 dre:798632" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:326719+dre:337084+dre:337226+dre:406493+dre:450006+dre:798632">
+        <graphics name="myl12.1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="587" width="46" height="17"/>
+    </entry>
+    <entry id="435" name="dre:30769" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30769">
+        <graphics name="robo1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="654" width="46" height="17"/>
+    </entry>
+    <entry id="436" name="dre:560765" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:560765">
+        <graphics name="robo4" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="671" width="46" height="17"/>
+    </entry>
+    <entry id="437" name="dre:336839 dre:556226 dre:793158" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:336839+dre:556226+dre:793158">
+        <graphics name="cdc42..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="645" width="46" height="17"/>
+    </entry>
+    <entry id="439" name="dre:100537012 dre:678518 dre:791177" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100537012+dre:678518+dre:791177">
+        <graphics name="baiap2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="645" width="46" height="17"/>
+    </entry>
+    <entry id="442" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="835" y="645" width="46" height="17"/>
+    </entry>
+    <entry id="443" name="dre:80353" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:80353">
+        <graphics name="slit2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="652" width="46" height="17"/>
+    </entry>
+    <entry id="445" name="dre:80353" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:80353">
+        <graphics name="slit2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="565" width="46" height="17"/>
+    </entry>
+    <entry id="448" name="dre:100002445 dre:101882194 dre:494130 dre:557316 dre:566274 dre:799734" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002445+dre:101882194+dre:494130+dre:557316+dre:566274+dre:799734">
+        <graphics name="unc5db..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="718" width="46" height="17"/>
+    </entry>
+    <entry id="449" name="dre:554230" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:554230">
+        <graphics name="kdr" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="718" width="46" height="17"/>
+    </entry>
+    <entry id="452" name="dre:80354" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:80354">
+        <graphics name="slit3" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="673" width="46" height="17"/>
+    </entry>
+    <entry id="454" name="dre:399546 dre:565130" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:399546+dre:565130">
+        <graphics name="pxnA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="671" width="46" height="17"/>
+    </entry>
+    <entry id="455" name="dre:568935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:568935">
+        <graphics name="git1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="659" y="692" width="46" height="17"/>
+    </entry>
+    <entry id="456" name="dre:100003206 dre:336063" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003206+dre:336063">
+        <graphics name="arf6b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="747" y="682" width="46" height="17"/>
+    </entry>
+    <entry id="459" name="dre:100537765 dre:327204 dre:562838 dre:792699" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100537765+dre:327204+dre:562838+dre:792699">
+        <graphics name="100537765..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="835" y="682" width="46" height="17"/>
+    </entry>
+    <entry id="461" name="dre:30770" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30770">
+        <graphics name="robo3" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="559" y="367" width="46" height="17"/>
+    </entry>
+    <entry id="465" name="dre:100005566 dre:323696" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100005566+dre:323696">
+        <graphics name="f11r.2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="208" width="46" height="17"/>
+    </entry>
+    <entry id="466" name="dre:100005261 dre:100005301" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100005261+dre:100005301">
+        <graphics name="jam2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="231" width="46" height="17"/>
+    </entry>
+    <entry id="467" name="dre:569217 dre:797651" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:569217+dre:797651">
+        <graphics name="jam3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="253" width="46" height="17"/>
+    </entry>
+    <entry id="468" name="dre:561211" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:561211">
+        <graphics name="igsf5a" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="356" width="46" height="17"/>
+    </entry>
+    <entry id="469" name="ko:K28137" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K28137">
+        <graphics name="K28137" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1163" y="592" width="46" height="17"/>
+    </entry>
+    <entry id="470" name="dre:100005566 dre:323696" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100005566+dre:323696">
+        <graphics name="f11r.2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="139" width="46" height="17"/>
+    </entry>
+    <entry id="471" name="dre:100001836 dre:386787 dre:564266" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100001836+dre:386787+dre:564266">
+        <graphics name="itgb3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="159" width="46" height="17"/>
+    </entry>
+    <entry id="472" name="dre:557797 dre:557935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:557797+dre:557935">
+        <graphics name="itgb2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="179" width="46" height="17"/>
+    </entry>
+    <entry id="473" name="dre:100005261 dre:100005301 dre:569217 dre:797651" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100005261+dre:100005301+dre:569217+dre:797651">
+        <graphics name="jam2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="202" width="46" height="17"/>
+    </entry>
+    <entry id="474" name="dre:100331333 dre:556734 dre:570216" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331333+dre:556734+dre:570216">
+        <graphics name="itga4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="222" width="46" height="17"/>
+    </entry>
+    <entry id="475" name="dre:100005261 dre:100005301 dre:569217 dre:797651" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100005261+dre:100005301+dre:569217+dre:797651">
+        <graphics name="jam2a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="247" width="46" height="17"/>
+    </entry>
+    <entry id="476" name="dre:557797" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:557797">
+        <graphics name="itgb2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="307" width="46" height="17"/>
+    </entry>
+    <entry id="477" name="dre:550503 dre:564423 dre:791793" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:550503+dre:564423+dre:791793">
+        <graphics name="vsig8a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="267" width="46" height="17"/>
+    </entry>
+    <entry id="478" name="dre:101882585 dre:141376742 dre:557797" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101882585+dre:141376742+dre:557797">
+        <graphics name="itgam.1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="287" width="46" height="17"/>
+    </entry>
+    <entry id="479" name="dre:100001836 dre:386787 dre:564266" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100001836+dre:386787+dre:564266">
+        <graphics name="itgb3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="327" width="46" height="17"/>
+    </entry>
+    <entry id="480" name="dre:561211" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:561211">
+        <graphics name="igsf5a" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="356" width="46" height="17"/>
+    </entry>
+    <entry id="481" name="ko:K28137" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K28137">
+        <graphics name="K28137" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1067" y="572" width="46" height="17"/>
+    </entry>
+    <entry id="482" name="dre:550503 dre:564423 dre:791793" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:550503+dre:564423+dre:791793">
+        <graphics name="vsig8a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="592" width="46" height="17"/>
+    </entry>
+    <entry id="483" name="dre:100331333 dre:556734 dre:570216" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331333+dre:556734+dre:570216">
+        <graphics name="itga4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="612" width="46" height="17"/>
+    </entry>
+    <entry id="484" name="dre:550503 dre:564423 dre:791793" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:550503+dre:564423+dre:791793">
+        <graphics name="vsig8a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="418" width="46" height="17"/>
+    </entry>
+    <entry id="485" name="dre:550503 dre:564423 dre:791793" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:550503+dre:564423+dre:791793">
+        <graphics name="vsig8a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="429" width="46" height="17"/>
+    </entry>
+    <entry id="486" name="dre:569217 dre:797651" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:569217+dre:797651">
+        <graphics name="jam3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="409" width="46" height="17"/>
+    </entry>
+    <entry id="487" name="dre:562934 dre:799432" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:562934+dre:799432">
+        <graphics name="esamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="487" width="46" height="17"/>
+    </entry>
+    <entry id="488" name="dre:562934 dre:799432" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:562934+dre:799432">
+        <graphics name="esamb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="487" width="46" height="17"/>
+    </entry>
+    <entry id="489" name="dre:100330877 dre:567179" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100330877+dre:567179">
+        <graphics name="clmpb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="490" name="dre:100330877 dre:567179" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100330877+dre:567179">
+        <graphics name="clmpb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="491" name="dre:101885491 dre:560912" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101885491+dre:560912">
+        <graphics name="mpdZ..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="405" width="46" height="17"/>
+    </entry>
+    <entry id="494" name="dre:474349" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:474349">
+        <graphics name="magi1b" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="430" width="46" height="17"/>
+    </entry>
+    <entry id="495" name="dre:558359" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:558359">
+        <graphics name="afdna" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="166" width="46" height="17"/>
+    </entry>
+    <entry id="496" name="dre:335032 dre:557693 dre:793952" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:335032+dre:557693+dre:793952">
+        <graphics name="rapgef6..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="187" width="46" height="17"/>
+    </entry>
+    <entry id="497" name="dre:321107 dre:406714 dre:415242" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:321107+dre:406714+dre:415242">
+        <graphics name="rap1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="177" width="46" height="17"/>
+    </entry>
+    <entry id="499" name="dre:101882925 dre:403050" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101882925+dre:403050">
+        <graphics name="pard3aa..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="214" width="46" height="17"/>
+    </entry>
+    <entry id="500" name="dre:100124652 dre:100170824 dre:792828 dre:80959" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100124652+dre:100170824+dre:792828+dre:80959">
+        <graphics name="pard6b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1307" y="214" width="46" height="17"/>
+    </entry>
+    <entry id="501" name="dre:117507" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:117507">
+        <graphics name="prkci" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1285" y="231" width="46" height="17"/>
+    </entry>
+    <entry id="502" name="dre:378845 dre:436639 dre:565446 dre:565459" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:378845+dre:436639+dre:565446+dre:565459">
+        <graphics name="tjp1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="256" width="46" height="17"/>
+    </entry>
+    <entry id="504" name="dre:378845 dre:565459" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:378845+dre:565459">
+        <graphics name="tjp1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="384" width="46" height="17"/>
+    </entry>
+    <entry id="506" name="dre:335032" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:335032">
+        <graphics name="rapgef6" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="451" width="46" height="17"/>
+    </entry>
+    <entry id="507" name="dre:321107 dre:406714 dre:415242" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:321107+dre:406714+dre:415242">
+        <graphics name="rap1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="441" width="46" height="17"/>
+    </entry>
+    <entry id="510" name="dre:474349" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:474349">
+        <graphics name="magi1b" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="488" width="46" height="17"/>
+    </entry>
+    <entry id="511" name="dre:378845 dre:565459" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:378845+dre:565459">
+        <graphics name="tjp1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="531" width="46" height="17"/>
+    </entry>
+    <entry id="514" name="dre:474349" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:474349">
+        <graphics name="magi1b" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="356" width="46" height="17"/>
+    </entry>
+    <entry id="530" name="dre:692352" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:692352">
+        <graphics name="nphs1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="827" width="46" height="17"/>
+    </entry>
+    <entry id="531" name="dre:692352" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:692352">
+        <graphics name="nphs1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="827" width="46" height="17"/>
+    </entry>
+    <entry id="532" name="dre:100170816 dre:405804 dre:557315 dre:571887 dre:572369" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100170816+dre:405804+dre:557315+dre:571887+dre:572369">
+        <graphics name="kirrel1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="848" width="46" height="17"/>
+    </entry>
+    <entry id="533" name="dre:100170816 dre:405804 dre:557315 dre:571887 dre:572369" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100170816+dre:405804+dre:557315+dre:571887+dre:572369">
+        <graphics name="kirrel1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="848" width="46" height="17"/>
+    </entry>
+    <entry id="535" name="dre:378845 dre:565459" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:378845+dre:565459">
+        <graphics name="tjp1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="805" width="46" height="17"/>
+    </entry>
+    <entry id="536" name="dre:100001810 dre:474349 dre:564112" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100001810+dre:474349+dre:564112">
+        <graphics name="magi2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="706" y="805" width="46" height="17"/>
+    </entry>
+    <entry id="537" name="dre:557914" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:557914">
+        <graphics name="nphs2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="706" y="783" width="46" height="17"/>
+    </entry>
+    <entry id="538" name="dre:494040" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:494040">
+        <graphics name="cd2ap" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="783" width="46" height="17"/>
+    </entry>
+    <entry id="540" name="dre:100334953 dre:393972 dre:445098 dre:564584" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100334953+dre:393972+dre:445098+dre:564584">
+        <graphics name="nck1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="827" width="46" height="17"/>
+    </entry>
+    <entry id="541" name="dre:100009637 dre:394034" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100009637+dre:394034">
+        <graphics name="wasla..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="707" y="827" width="46" height="17"/>
+    </entry>
+    <entry id="542" name="dre:100038776 dre:114456 dre:327068 dre:335474 dre:336504 dre:393550 dre:394243 dre:399482 dre:406250 dre:406820 dre:415190 dre:415204 dre:445305 dre:493612 dre:554861 dre:556104" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100038776+dre:114456+dre:327068+dre:335474+dre:336504+dre:393550+dre:394243+dre:399482+dre:406250+dre:406820+dre:415190+dre:415204+dre:445305+dre:493612+dre:554861+dre:556104">
+        <graphics name="actr3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="755" y="827" width="46" height="17"/>
+    </entry>
+    <entry id="543" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="834" y="805" width="46" height="17"/>
+    </entry>
+    <entry id="546" name="dre:101882925 dre:403050" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101882925+dre:403050">
+        <graphics name="pard3aa..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="853" width="46" height="17"/>
+    </entry>
+    <entry id="547" name="dre:100124652 dre:100170824 dre:792828 dre:80959" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100124652+dre:100170824+dre:792828+dre:80959">
+        <graphics name="pard6b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="704" y="853" width="46" height="17"/>
+    </entry>
+    <entry id="548" name="dre:117507" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:117507">
+        <graphics name="prkci" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="682" y="870" width="46" height="17"/>
+    </entry>
+    <entry id="551" name="dre:102725535 dre:563989" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:102725535+dre:563989">
+        <graphics name="trpc6b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="834" y="766" width="46" height="17"/>
+    </entry>
+    <entry id="553" name="dre:100148073 dre:259195" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100148073+dre:259195">
+        <graphics name="caskb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="898" width="46" height="17"/>
+    </entry>
+    <entry id="555" name="ko:K06490" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06490">
+        <graphics name="K06490" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1001" width="46" height="17"/>
+    </entry>
+    <entry id="556" name="ko:K06523" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06523">
+        <graphics name="K06523" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1023" width="46" height="17"/>
+    </entry>
+    <entry id="558" name="ko:K06486" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06486">
+        <graphics name="K06486" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1045" width="46" height="17"/>
+    </entry>
+    <entry id="560" name="dre:100006041 dre:100537765 dre:327204 dre:394125 dre:406411 dre:406659 dre:436718 dre:562838 dre:751630 dre:792699" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100006041+dre:100537765+dre:327204+dre:394125+dre:406411+dre:406659+dre:436718+dre:562838+dre:751630+dre:792699">
+        <graphics name="rhoab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1018" width="46" height="17"/>
+    </entry>
+    <entry id="562" name="dre:286739 dre:403009 dre:553434 dre:561589" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:286739+dre:403009+dre:553434+dre:561589">
+        <graphics name="msnA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1060" width="46" height="17"/>
+    </entry>
+    <entry id="563" name="dre:57934 dre:57935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:57934+dre:57935">
+        <graphics name="actb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="1069" width="46" height="17"/>
+    </entry>
+    <entry id="565" name="dre:322221 dre:560400" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:322221+dre:560400">
+        <graphics name="actn4..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1080" width="46" height="17"/>
+    </entry>
+    <entry id="567" name="dre:100003770 dre:449707 dre:492576 dre:558685 dre:561635 dre:566845 dre:569510" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003770+dre:449707+dre:492576+dre:558685+dre:561635+dre:566845+dre:569510">
+        <graphics name="mylk5..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1030" width="46" height="17"/>
+    </entry>
+    <entry id="569" name="dre:142986 dre:386705" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:142986+dre:386705">
+        <graphics name="ptk2ab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1005" width="46" height="17"/>
+    </entry>
+    <entry id="570" name="dre:568309" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:568309">
+        <graphics name="bcar1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="804" y="1005" width="46" height="17"/>
+    </entry>
+    <entry id="571" name="dre:399546 dre:565130" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:399546+dre:565130">
+        <graphics name="pxnA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="852" y="1005" width="46" height="17"/>
+    </entry>
+    <entry id="572" name="dre:100149273 dre:562720 dre:569698 dre:65236" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149273+dre:562720+dre:569698+dre:65236">
+        <graphics name="mapk9..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="960" width="46" height="17"/>
+    </entry>
+    <entry id="573" name="dre:100002318 dre:266756 dre:30681 dre:415185 dre:557810 dre:562552 dre:65237" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002318+dre:266756+dre:30681+dre:415185+dre:557810+dre:562552+dre:65237">
+        <graphics name="mapk13..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="941" width="46" height="17"/>
+    </entry>
+    <entry id="574" name="dre:360144 dre:399480" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:360144+dre:399480">
+        <graphics name="mapk1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="979" width="46" height="17"/>
+    </entry>
+    <entry id="577" name="cpd:C00076" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00076">
+        <graphics name="C00076" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="657" y="959" width="8" height="8"/>
+    </entry>
+    <entry id="578" name="dre:100003514 dre:100006675 dre:100333967 dre:393953 dre:497384" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003514+dre:100006675+dre:100333967+dre:393953+dre:497384">
+        <graphics name="prkcg..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="960" width="46" height="17"/>
+    </entry>
+    <entry id="581" name="dre:557797 dre:557935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:557797+dre:557935">
+        <graphics name="itgb2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="1033" width="46" height="17"/>
+    </entry>
+    <entry id="582" name="dre:101882585 dre:141376742 dre:557797" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101882585+dre:141376742+dre:557797">
+        <graphics name="itgam.1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="1013" width="46" height="17"/>
+    </entry>
+    <entry id="583" name="dre:337315 dre:378986 dre:406327" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:337315+dre:378986+dre:406327">
+        <graphics name="fgb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="983" width="46" height="17"/>
+    </entry>
+    <entry id="584" name="ko:K06563" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06563">
+        <graphics name="K06563" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1063" width="46" height="17"/>
+    </entry>
+    <entry id="595" name="ko:K06536" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06536">
+        <graphics name="K06536" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1166" width="46" height="17"/>
+    </entry>
+    <entry id="596" name="ko:K06536" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06536">
+        <graphics name="K06536" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1156" width="46" height="17"/>
+    </entry>
+    <entry id="598" name="ko:K19378" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K19378">
+        <graphics name="K19378" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1176" width="46" height="17"/>
+    </entry>
+    <entry id="599" name="ko:K06479" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06479">
+        <graphics name="K06479" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1208" width="46" height="17"/>
+    </entry>
+    <entry id="600" name="ko:K06582" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06582">
+        <graphics name="K06582" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1198" width="46" height="17"/>
+    </entry>
+    <entry id="601" name="dre:100322456 dre:101884448" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100322456+dre:101884448">
+        <graphics name="si:dkey-11f4.20..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="1218" width="46" height="17"/>
+    </entry>
+    <entry id="602" name="ko:K06570" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06570">
+        <graphics name="K06570" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1240" width="46" height="17"/>
+    </entry>
+    <entry id="604" name="ko:K06570" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06570">
+        <graphics name="K06570" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1240" width="46" height="17"/>
+    </entry>
+    <entry id="605" name="ko:K06479" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06479">
+        <graphics name="K06479" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1262" width="46" height="17"/>
+    </entry>
+    <entry id="606" name="ko:K06582" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06582">
+        <graphics name="K06582" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1262" width="46" height="17"/>
+    </entry>
+    <entry id="608" name="dre:100331505" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331505">
+        <graphics name="si:cabz01074946.1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="1284" width="46" height="17"/>
+    </entry>
+    <entry id="609" name="dre:100331505" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331505">
+        <graphics name="si:cabz01074946.1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="1284" width="46" height="17"/>
+    </entry>
+    <entry id="612" name="ko:K16852" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K16852">
+        <graphics name="K16852" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1306" width="46" height="17"/>
+    </entry>
+    <entry id="613" name="ko:K16852" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K16852">
+        <graphics name="K16852" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1306" width="46" height="17"/>
+    </entry>
+    <entry id="616" name="ko:K06733" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06733">
+        <graphics name="K06733" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1328" width="46" height="17"/>
+    </entry>
+    <entry id="617" name="ko:K06733" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K06733">
+        <graphics name="K06733" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="1328" width="46" height="17"/>
+    </entry>
+    <entry id="619" name="dre:100148259 dre:797046" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100148259+dre:797046">
+        <graphics name="sh2d1ab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1167" width="46" height="17"/>
+    </entry>
+    <entry id="620" name="dre:100000923" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000923">
+        <graphics name="100000923" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1245" width="46" height="17"/>
+    </entry>
+    <entry id="621" name="dre:373867 dre:561747" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373867+dre:561747">
+        <graphics name="plcg1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="1245" width="46" height="17"/>
+    </entry>
+    <entry id="622" name="dre:373872 dre:414333 dre:574422" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373872+dre:414333+dre:574422">
+        <graphics name="fynA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1167" width="46" height="17"/>
+    </entry>
+    <entry id="623" name="dre:333979 dre:335573 dre:393426" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:333979+dre:335573+dre:393426">
+        <graphics name="ptpn11a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1287" width="46" height="17"/>
+    </entry>
+    <entry id="624" name="dre:559103" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:559103">
+        <graphics name="inpp5d" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1307" width="46" height="17"/>
+    </entry>
+    <entry id="625" name="dre:101887133 dre:556454" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:101887133+dre:556454">
+        <graphics name="cskL..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1327" width="46" height="17"/>
+    </entry>
+    <entry id="626" name="dre:559103" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:559103">
+        <graphics name="inpp5d" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="853" y="1184" width="46" height="17"/>
+    </entry>
+    <entry id="627" name="dre:100001537 dre:406361 dre:559168" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100001537+dre:406361+dre:559168">
+        <graphics name="dok2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="901" y="1184" width="46" height="17"/>
+    </entry>
+    <entry id="628" name="dre:100002155 dre:564822" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002155+dre:564822">
+        <graphics name="rasa1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="949" y="1184" width="46" height="17"/>
+    </entry>
+    <entry id="632" name="dre:360144 dre:399480" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:360144+dre:399480">
+        <graphics name="mapk1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="952" y="1256" width="46" height="17"/>
+    </entry>
+    <entry id="633" name="cpd:C00076" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00076">
+        <graphics name="C00076" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="933" y="1237" width="8" height="8"/>
+    </entry>
+    <entry id="638" name="dre:100151365" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100151365">
+        <graphics name="si:dkey-1h24.6" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="560" y="1401" width="46" height="17"/>
+    </entry>
+    <entry id="639" name="dre:100000252 dre:100002263 dre:394174 dre:404211 dre:557176 dre:561737 dre:791141" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000252+dre:100002263+dre:394174+dre:404211+dre:557176+dre:561737+dre:791141">
+        <graphics name="pik3r3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1390" width="46" height="17"/>
+    </entry>
+    <entry id="640" name="dre:406308 dre:493609" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:406308+dre:493609">
+        <graphics name="grb2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="658" y="1411" width="46" height="17"/>
+    </entry>
+    <entry id="641" name="dre:403000 dre:768202" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:403000+dre:768202">
+        <graphics name="pdpk1b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1390" width="46" height="17"/>
+    </entry>
+    <entry id="642" name="dre:100149794 dre:101910198 dre:378972 dre:403146 dre:560549" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149794+dre:101910198+dre:378972+dre:403146+dre:560549">
+        <graphics name="akt3b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="804" y="1390" width="46" height="17"/>
+    </entry>
+    <entry id="643" name="dre:103908881" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:103908881">
+        <graphics name="103908881" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="464" y="1390" width="46" height="17"/>
+    </entry>
+    <entry id="644" name="ko:K05413" type="ortholog"
+        link="https://www.kegg.jp/dbget-bin/www_bget?K05413">
+        <graphics name="K05413" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="464" y="1411" width="46" height="17"/>
+    </entry>
+    <entry id="648" name="dre:373872 dre:574422" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:373872+dre:574422">
+        <graphics name="fynA..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="756" y="1245" width="46" height="17"/>
+    </entry>
+    <entry id="652" name="dre:555521" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:555521">
+        <graphics name="prkcq" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="854" y="1141" width="46" height="17"/>
+    </entry>
+    <entry id="653" name="dre:140819 dre:799867" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:140819+dre:799867">
+        <graphics name="ptprfa..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="774" width="46" height="17"/>
+    </entry>
+    <entry id="654" name="dre:100330629" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100330629">
+        <graphics name="100330629" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="819" width="46" height="17"/>
+    </entry>
+    <entry id="655" name="dre:100526672 dre:140820" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100526672+dre:140820">
+        <graphics name="ptprsb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="797" width="46" height="17"/>
+    </entry>
+    <entry id="656" name="dre:553785 dre:564462" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:553785+dre:564462">
+        <graphics name="lrrc4ca..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="746" width="46" height="17"/>
+    </entry>
+    <entry id="657" name="dre:100535350 dre:556747" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100535350+dre:556747">
+        <graphics name="lrrc4bb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="726" width="46" height="17"/>
+    </entry>
+    <entry id="658" name="dre:100144400 dre:555839" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100144400+dre:555839">
+        <graphics name="lrfn5a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="701" width="46" height="17"/>
+    </entry>
+    <entry id="659" name="dre:568668 dre:798577" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:568668+dre:798577">
+        <graphics name="ntrk3a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="772" width="46" height="17"/>
+    </entry>
+    <entry id="660" name="dre:100000724 dre:100333709 dre:563710 dre:568695" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100000724+dre:100333709+dre:563710+dre:568695">
+        <graphics name="lrrtm4l1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="795" width="46" height="17"/>
+    </entry>
+    <entry id="661" name="dre:100331252 dre:101882841 dre:324096 dre:558123 dre:558743 dre:794165" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331252+dre:101882841+dre:324096+dre:558123+dre:558743+dre:794165">
+        <graphics name="slitrk5b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="818" width="46" height="17"/>
+    </entry>
+    <entry id="662" name="dre:100149452 dre:557801 dre:568868" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149452+dre:557801+dre:568868">
+        <graphics name="il1rapl2..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="843" width="46" height="17"/>
+    </entry>
+    <entry id="663" name="dre:100331351" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100331351">
+        <graphics name="il1rap" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="863" width="46" height="17"/>
+    </entry>
+    <entry id="664" name="dre:100002407 dre:100002610 dre:100147967 dre:556158 dre:561122 dre:562702 dre:567415" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002407+dre:100002610+dre:100147967+dre:556158+dre:561122+dre:562702+dre:567415">
+        <graphics name="nlgn2b..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="886" width="46" height="17"/>
+    </entry>
+    <entry id="668" name="dre:100334261 dre:137488017 dre:558743 dre:794165" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100334261+dre:137488017+dre:558743+dre:794165">
+        <graphics name="slitrk3a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="909" width="46" height="17"/>
+    </entry>
+    <entry id="670" name="dre:100003520 dre:100005543 dre:566597 dre:567230" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100003520+dre:100005543+dre:566597+dre:567230">
+        <graphics name="ppfia1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="717" width="46" height="17"/>
+    </entry>
+    <entry id="671" name="dre:548606 dre:560003" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:548606+dre:560003">
+        <graphics name="erc1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="706" width="46" height="17"/>
+    </entry>
+    <entry id="672" name="dre:100149357 dre:568486" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100149357+dre:568486">
+        <graphics name="rims1a..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1409" y="706" width="46" height="17"/>
+    </entry>
+    <entry id="673" name="dre:568935" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:568935">
+        <graphics name="git1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="728" width="46" height="17"/>
+    </entry>
+    <entry id="674" name="dre:558006 dre:562290 dre:568084" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:558006+dre:562290+dre:568084">
+        <graphics name="grip1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1409" y="728" width="46" height="17"/>
+    </entry>
+    <entry id="675" name="dre:368847 dre:557667" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:368847+dre:557667">
+        <graphics name="triob..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="785" width="46" height="17"/>
+    </entry>
+    <entry id="676" name="dre:100006041 dre:394125 dre:406411 dre:406659 dre:436718 dre:751630" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100006041+dre:394125+dre:406411+dre:406659+dre:436718+dre:751630">
+        <graphics name="rhoab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="774" width="46" height="17"/>
+    </entry>
+    <entry id="677" name="dre:100537765 dre:327204 dre:562838 dre:792699" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100537765+dre:327204+dre:562838+dre:792699">
+        <graphics name="100537765..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="794" width="46" height="17"/>
+    </entry>
+    <entry id="679" name="dre:100148061 dre:100334642 dre:563678 dre:564253" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100148061+dre:100334642+dre:563678+dre:564253">
+        <graphics name="si:dkeyp-9d4.3..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="751" width="46" height="17"/>
+    </entry>
+    <entry id="680" name="dre:100148073 dre:259195" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100148073+dre:259195">
+        <graphics name="caskb..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1307" y="751" width="46" height="17"/>
+    </entry>
+    <entry id="681" name="dre:560131 dre:560413 dre:564555" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:560131+dre:560413+dre:564555">
+        <graphics name="mtss1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="863" width="46" height="17"/>
+    </entry>
+    <entry id="682" name="dre:30265 dre:324004" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30265+dre:324004">
+        <graphics name="ctnnb1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1261" y="829" width="46" height="17"/>
+    </entry>
+    <entry id="684" name="dre:30291" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:30291">
+        <graphics name="cdh2" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="838" width="46" height="17"/>
+    </entry>
+    <entry id="686" name="dre:114424 dre:567602" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:114424+dre:567602">
+        <graphics name="cdh1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1359" y="818" width="46" height="17"/>
+    </entry>
+    <entry id="692" name="dre:100330629 dre:100526672 dre:140819 dre:140820 dre:799867" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100330629+dre:100526672+dre:140819+dre:140820+dre:799867">
+        <graphics name="100330629..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1163" y="752" width="46" height="17"/>
+    </entry>
+    <entry id="693" name="dre:100330629 dre:100526672 dre:140819 dre:140820 dre:799867" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100330629+dre:100526672+dre:140819+dre:140820+dre:799867">
+        <graphics name="100330629..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1067" y="677" width="46" height="17"/>
+    </entry>
+    <entry id="713" name="path:map04360" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04360">
+        <graphics name="Axon guidance" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="315" y="219" width="98" height="25"/>
+    </entry>
+    <entry id="715" name="path:map04360" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04360">
+        <graphics name="Axon guidance" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="315" y="385" width="98" height="25"/>
+    </entry>
+    <entry id="716" name="path:dre04810" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04810">
+        <graphics name="Regulation of actin cytoskeleton" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="897" y="182" width="108" height="37"/>
+    </entry>
+    <entry id="719" name="path:map04360" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04360">
+        <graphics name="Axon guidance" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="790" y="315" width="98" height="25"/>
+    </entry>
+    <entry id="720" name="dre:142986 dre:386705" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:142986+dre:386705">
+        <graphics name="ptk2ab..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="654" y="279" width="46" height="17"/>
+    </entry>
+    <entry id="721" name="dre:325084" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:325084">
+        <graphics name="src" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="654" y="259" width="46" height="17"/>
+    </entry>
+    <entry id="724" name="dre:100126070 dre:100148748 dre:564291" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100126070+dre:100148748+dre:564291">
+        <graphics name="cables1..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="708" y="428" width="46" height="17"/>
+    </entry>
+    <entry id="725" name="path:dre04510" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04510">
+        <graphics name="Focal adhesion" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="747" y="613" width="98" height="25"/>
+    </entry>
+    <entry id="727" name="path:dre04520" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04520">
+        <graphics name="Adherens junction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="1370" y="1136" width="117" height="25"/>
+    </entry>
+    <entry id="728" name="dre:336839 dre:556226 dre:793158" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:336839+dre:556226+dre:793158">
+        <graphics name="cdc42..." fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1360" y="1106" width="46" height="17"/>
+    </entry>
+    <entry id="729" name="dre:100002928" type="gene"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre:100002928">
+        <graphics name="iqgap1" fgcolor="#000000" bgcolor="#BFFFBF"
+             type="rectangle" x="1409" y="1096" width="46" height="17"/>
+    </entry>
+    <entry id="730" name="path:dre04530" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04530">
+        <graphics name="Tight junction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="1352" y="302" width="98" height="25"/>
+    </entry>
+    <entry id="731" name="path:dre04520" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04520">
+        <graphics name="Adherens junction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="1367" y="892" width="117" height="25"/>
+    </entry>
+    <entry id="732" name="path:dre04514" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04514">
+        <graphics name="Cell adhesion molecule (CAM) interaction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="170" y="1208" width="143" height="37"/>
+    </entry>
+    <entry id="733" name="path:dre04810" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04810">
+        <graphics name="Regulation of actin cytoskeleton" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="173" y="1361" width="108" height="37"/>
+    </entry>
+    <entry id="734" name="path:dre04530" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04530">
+        <graphics name="Tight junction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="172" y="1288" width="98" height="25"/>
+    </entry>
+    <entry id="735" name="path:dre04520" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04520">
+        <graphics name="Adherens junction" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="174" y="1322" width="117" height="25"/>
+    </entry>
+    <entry id="736" name="path:dre04517" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04517">
+        <graphics name="TITLE:IgSF CAM signaling" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="138" y="58" width="196" height="25"/>
+    </entry>
+    <entry id="737" name="path:map04360" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04360">
+        <graphics name="Axon guidance" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="172" y="1252" width="98" height="25"/>
+    </entry>
+    <entry id="738" name="path:map04670" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04670">
+        <graphics name="Leukocyte transendothelial migration" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="951" y="1005" width="138" height="37"/>
+    </entry>
+    <entry id="739" name="path:map04064" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04064">
+        <graphics name="NF-kappa B signaling pathway" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="965" y="1141" width="111" height="37"/>
+    </entry>
+    <entry id="740" name="path:map04014" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04014">
+        <graphics name="Ras signaling pathway" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="954" y="1213" width="133" height="25"/>
+    </entry>
+    <entry id="742" name="path:map04064" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04064">
+        <graphics name="NF-kappa B signaling pathway" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="915" y="1390" width="111" height="37"/>
+    </entry>
+    <entry id="743" name="path:map04660" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?map04660">
+        <graphics name="T cell receptor signaling pathway" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="697" y="1444" width="191" height="25"/>
+    </entry>
+    <entry id="744" name="path:dre04810" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?dre04810">
+        <graphics name="Regulation of actin cytoskeleton" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="897" y="395" width="108" height="37"/>
+    </entry>
+    <entry id="745" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="196" y="218" width="46" height="34"/>
+        <component id="167"/>
+        <component id="168"/>
+    </entry>
+    <entry id="746" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="196" y="384" width="46" height="34"/>
+        <component id="197"/>
+        <component id="198"/>
+    </entry>
+    <entry id="747" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="100" y="496" width="46" height="34"/>
+        <component id="206"/>
+        <component id="207"/>
+    </entry>
+    <entry id="748" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="293" width="46" height="34"/>
+        <component id="389"/>
+        <component id="392"/>
+    </entry>
+    <entry id="749" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="747" y="530" width="46" height="34"/>
+        <component id="422"/>
+        <component id="423"/>
+    </entry>
+    <entry id="750" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="747" y="578" width="46" height="34"/>
+        <component id="430"/>
+        <component id="431"/>
+    </entry>
+    <entry id="751" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="560" y="662" width="46" height="34"/>
+        <component id="435"/>
+        <component id="436"/>
+    </entry>
+    <entry id="752" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="681" y="861" width="92" height="34"/>
+        <component id="546"/>
+        <component id="547"/>
+        <component id="548"/>
+    </entry>
+    <entry id="753" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1284" y="222" width="92" height="34"/>
+        <component id="499"/>
+        <component id="500"/>
+        <component id="501"/>
+    </entry>
+    <entry id="754" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1284" y="751" width="92" height="17"/>
+        <component id="679"/>
+        <component id="680"/>
+    </entry>
+    <entry id="755" name="undefined" type="group">
+        <graphics fgcolor="#000000" bgcolor="#FFFFFF"
+             type="rectangle" x="1187" y="1306" width="92" height="17"/>
+        <component id="340"/>
+        <component id="345"/>
+    </entry>
+    <relation entry1="160" entry2="161" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="175" entry2="161" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="176" entry2="161" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="211" entry2="161" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="181" entry2="180" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="183" entry2="180" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="161" entry2="745" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="161" entry2="162" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="161" entry2="164" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="161" entry2="166" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="162" entry2="163" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="164" entry2="165" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="180" entry2="203" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="180" entry2="202" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="180" entry2="746" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="180" entry2="187" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="180" entry2="189" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="180" entry2="191" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="187" entry2="188" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="189" entry2="190" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="191" entry2="200" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="210" entry2="205" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="208" entry2="205" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="747" entry2="209" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="205" entry2="216" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="205" entry2="220" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="205" entry2="224" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="209" entry2="216" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="209" entry2="220" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="209" entry2="224" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="216" entry2="217" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="220" entry2="221" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="227" entry2="226" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="228" entry2="226" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="230" entry2="226" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="229" entry2="226" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="231" entry2="226" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="226" entry2="239" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="226" entry2="243" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="237" entry2="226" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="239" entry2="240" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="246" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="247" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="249" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="248" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="250" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="266" entry2="245" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="245" entry2="258" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="245" entry2="261" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="245" entry2="262" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="256" entry2="245" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="258" entry2="259" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="269" entry2="268" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="268" entry2="272" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="268" entry2="273" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="279" entry2="277" type="PCrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="277" entry2="280" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="277" entry2="281" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="369" entry2="368" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="368" entry2="371" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="368" entry2="380" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="368" entry2="381" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="368" entry2="372" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="371" entry2="373" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="373" entry2="374" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="380" entry2="382" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="380" entry2="383" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="381" entry2="382" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="381" entry2="383" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="372" entry2="376" type="PCrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="390" entry2="748" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="748" entry2="393" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="721" entry2="748" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="720" entry2="748" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="396" entry2="395" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="395" entry2="399" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="395" entry2="404" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="461" entry2="395" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="395" entry2="410" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="410" entry2="412" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="412" entry2="407" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="404" entry2="407" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="399" entry2="400" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="399" entry2="401" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="407" entry2="406" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="445" entry2="398" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="398" entry2="421" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="419" entry2="421" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="421" entry2="749" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="749" entry2="420" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="398" entry2="429" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="429" entry2="750" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="443" entry2="751" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="452" entry2="751" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="751" entry2="448" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="448" entry2="449" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="751" entry2="437" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="437" entry2="439" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="439" entry2="442" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="751" entry2="454" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="751" entry2="455" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="454" entry2="456" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="455" entry2="456" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+    </relation>
+    <relation entry1="456" entry2="459" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="530" entry2="531" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="530" entry2="533" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="532" entry2="531" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="532" entry2="533" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="531" entry2="538" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="533" entry2="538" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="538" entry2="537" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="537" entry2="551" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="537" entry2="543" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="531" entry2="535" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="533" entry2="535" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="535" entry2="536" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="536" entry2="543" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="531" entry2="540" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="533" entry2="540" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="540" entry2="541" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="541" entry2="542" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="542" entry2="543" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="531" entry2="752" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="533" entry2="752" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="533" entry2="553" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="578" entry2="573" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="578" entry2="572" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="578" entry2="574" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="569" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="570" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="571" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="567" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="562" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="560" entry2="565" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="562" entry2="563" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="565" entry2="563" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="608" entry2="609" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="609" entry2="619" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="619" entry2="622" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="622" entry2="652" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="622" entry2="626" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="626" entry2="627" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="627" entry2="628" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="609" entry2="620" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="620" entry2="648" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="648" entry2="621" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="621" entry2="633" type="PCrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="621" entry2="632" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="609" entry2="623" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="609" entry2="624" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="609" entry2="625" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="643" entry2="638" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="638" entry2="639" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="638" entry2="640" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="639" entry2="641" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="641" entry2="642" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="470" entry2="465" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="471" entry2="465" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="472" entry2="465" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="473" entry2="466" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="474" entry2="466" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="475" entry2="467" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="477" entry2="467" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="478" entry2="467" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="476" entry2="467" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="479" entry2="467" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="465" entry2="495" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="465" entry2="496" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="495" entry2="497" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="496" entry2="497" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="465" entry2="753" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="466" entry2="753" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="467" entry2="753" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="465" entry2="502" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="466" entry2="502" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="467" entry2="502" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="480" entry2="468" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="468" entry2="514" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="486" entry2="484" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="485" entry2="484" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="484" entry2="504" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="484" entry2="491" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="484" entry2="494" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="484" entry2="506" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="494" entry2="507" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="506" entry2="507" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="487" entry2="488" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="488" entry2="510" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="489" entry2="490" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="490" entry2="511" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="693" entry2="692" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="658" entry2="692" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="657" entry2="692" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="656" entry2="653" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="659" entry2="655" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="660" entry2="655" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="661" entry2="655" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="662" entry2="654" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="663" entry2="654" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="664" entry2="654" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="668" entry2="654" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="692" entry2="670" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="670" entry2="671" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="670" entry2="672" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="670" entry2="673" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="670" entry2="674" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="692" entry2="754" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="692" entry2="675" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="675" entry2="676" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="675" entry2="677" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="655" entry2="682" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="dephosphorylation" value="-p"/>
+    </relation>
+    <relation entry1="682" entry2="686" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="682" entry2="684" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="654" entry2="681" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="285" entry2="284" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="287" entry2="288" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="291" entry2="288" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="292" entry2="289" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="295" entry2="294" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="284" entry2="309" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="288" entry2="309" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="289" entry2="309" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="294" entry2="309" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="311" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="310" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="312" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="311" entry2="313" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="310" entry2="313" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="312" entry2="313" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="304" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="305" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="304" entry2="313" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="305" entry2="313" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="307" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="309" entry2="728" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="307" entry2="729" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="728" entry2="729" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="322" entry2="321" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="319" entry2="318" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="320" entry2="318" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="321" entry2="325" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="321" entry2="326" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="321" entry2="327" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="318" entry2="325" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="318" entry2="326" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="318" entry2="327" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="325" entry2="328" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="326" entry2="328" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="327" entry2="328" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="338" entry2="337" type="PPrel">
+        <subtype name="binding/association" value="---"/>
+    </relation>
+    <relation entry1="337" entry2="755" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="337" entry2="342" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="342" entry2="349" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="342" entry2="344" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="344" entry2="347" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="349" entry2="350" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="350" entry2="351" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="347" entry2="348" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="phosphorylation" value="+p"/>
+    </relation>
+    <relation entry1="358" entry2="360" type="PPrel">
+        <subtype name="activation" value="--&gt;"/>
+    </relation>
+    <relation entry1="360" entry2="367" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="360" entry2="363" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+    <relation entry1="360" entry2="366" type="PPrel">
+        <subtype name="inhibition" value="--|"/>
+        <subtype name="indirect effect" value="..&gt;"/>
+    </relation>
+</pathway>

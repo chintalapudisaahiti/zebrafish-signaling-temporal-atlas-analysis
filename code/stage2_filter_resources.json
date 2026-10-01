@@ -1,0 +1,96 @@
+{
+  "description": "Stage 2 filter resources: expandable gold lexicons + embedding seed sentences. Edit this file to grow coverage from curated true-positive papers (no LLM required).",
+  "version": 1,
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "default_threshold": 0.42,
+    "note": "Pass a language class if max cosine similarity of abstract sentences to that class's seeds exceeds threshold."
+  },
+  "intervention_terms": [
+    "inhibit", "inhibitor", "inhibition", "inhibited", "inhibiting",
+    "activate", "activation", "activated", "activating", "activator",
+    "overexpress", "overexpressed", "overexpression", "overexpressing",
+    "knockdown", "knock-down", "knock down", "kd ",
+    "knockout", "knock-out", "knock out", "ko ",
+    "crispr", "crisper", "cas9", "gene editing",
+    "mutant", "mutation", "mutated", "dominant-negative", "dominant negative",
+    "ligand", "stimulated", "stimulation", "agonist", "antagonist",
+    "sirna", "shrna", "rnai", "morpholino", "aso",
+    "pharmacologic", "pharmacological", "drug treatment", "treated with",
+    "ablate", "ablated", "ablation", "deplete", "depleted", "depletion",
+    "silence", "silenced", "silencing", "blockade", "blocked", "blocking",
+    "suppress", "suppressed", "suppression", "attenuate", "attenuated",
+    "induce", "induced", "induction", "ectopic", "constitutively active",
+    "gain-of-function", "loss-of-function", "lof", "gof",
+    "perturb", "perturbation", "perturbing", "transfect", "transfected",
+    "viral transduction", "conditional knockout", "floxed"
+  ],
+  "readout_terms": [
+    "phosphorylat", "phosphorylation", "phosphorylated", "phospho-",
+    "kinase activity", "enzymatic activity", "catalytic activity",
+    "co-ip", "coip", "co-immunoprecipitat", "coimmunoprecipitat", "immunoprecipitat",
+    "pull-down", "pulldown", "pull down", "western blot", "immunoblot",
+    "complex", "complex formation", "recruitment", "recruited",
+    "expression", "expression level", "upregulated", "downregulated",
+    "activation of", "py", "phosphotyrosine", "p-tyr", "ptyr",
+    "autophosphorylation", "transphosphorylation",
+    "localization", "trafficking", "abundance", "protein level",
+    "reporter assay", "luciferase", "facs", "flow cytometry",
+    "mass spectrometry", "phosphoproteomic", "phosphoproteomics",
+    "activity assay", "in vitro kinase", "substrate phosphorylation",
+    "tyrosine phosphorylation", "serine phosphorylation", "threonine phosphorylation",
+    "band shift", "mobility shift", "confocal", "immunofluorescence"
+  ],
+  "relational_terms": [
+    "downstream", "upstream", "dependent", "dependence", "requires", "require", "required",
+    "mediates", "mediated", "mediating", "epistasis", "epistatic",
+    "regulates", "regulation of", "regulatory", "targets", "targeting",
+    "signaling to", "signals to", "signal to", "acts through", "acting through",
+    "via ", "through activation", "pathway", "cascade",
+    "necessary for", "sufficient for", "responsible for",
+    "leads to", "results in", "causes", "drives", "drives activation",
+    "under the control of", "controlled by", "orchestrates"
+  ],
+  "reject_markers": [
+    "kinome", "gene list", "heat map", "heatmap", "expression atlas",
+    "co-mentioned", "coexpression survey", "panel of kinases",
+    "kinase library", "tyrosine kinase family members listed"
+  ],
+  "zebrafish_terms": [
+    "zebrafish", "danio rerio", "danio", "d. rerio", "danio rerio embryo"
+  ],
+  "intervention_seed_sentences": [
+    "Inhibition of the receptor tyrosine kinase reduced signaling.",
+    "Knockdown of the receptor abolished downstream kinase activation.",
+    "CRISPR knockout of the receptor tyrosine kinase altered pathway activity.",
+    "Pharmacologic blockade of the receptor suppressed non-receptor kinase function.",
+    "Overexpression of the receptor activated the non-receptor tyrosine kinase.",
+    "Ligand stimulation of the receptor triggered intracellular kinase signaling.",
+    "siRNA silencing of the receptor attenuated phosphorylation cascades.",
+    "A dominant-negative receptor mutant blocked non-receptor kinase activation.",
+    "Genetic ablation of the receptor impaired tyrosine kinase signaling.",
+    "Drug treatment inhibiting the receptor decreased kinase activity."
+  ],
+  "readout_seed_sentences": [
+    "Phosphorylation of the non-receptor tyrosine kinase was measured by western blot.",
+    "Kinase activity of the intracellular tyrosine kinase increased after stimulation.",
+    "Co-immunoprecipitation showed complex formation with the receptor.",
+    "Tyrosine phosphorylation levels of the target kinase were quantified.",
+    "Recruitment of the non-receptor kinase to the receptor was observed.",
+    "Expression of the intracellular kinase changed after receptor perturbation.",
+    "An in vitro kinase assay demonstrated altered catalytic activity.",
+    "Phosphoproteomics identified increased phosphotyrosine on the kinase.",
+    "Immunoblotting detected phospho-specific bands for the non-receptor kinase.",
+    "Localization and abundance of the kinase were assessed after receptor inhibition."
+  ],
+  "relational_seed_sentences": [
+    "The non-receptor kinase acts downstream of the receptor tyrosine kinase.",
+    "Signaling requires the intracellular kinase downstream of receptor activation.",
+    "The receptor regulates the non-receptor tyrosine kinase in this pathway.",
+    "Epistasis analysis placed the kinase downstream of the receptor.",
+    "Receptor activation leads to downstream non-receptor kinase signaling.",
+    "The effect is mediated through the intracellular tyrosine kinase.",
+    "Pathway cascade from receptor to non-receptor kinase was demonstrated.",
+    "The intracellular kinase is required for receptor-dependent signaling."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "pathway_id": "dre04519",
+  "pathway_title": "Cadherin signaling",
+  "source_pathway_json": "dre04519.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:100150664",
+      "gene_symbol": "met",
+      "family": "MET family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245701",
+      "gene_symbol": "igf1ra",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:245702",
+      "gene_symbol": "igf1rb",
+      "family": "INSR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30121",
+      "gene_symbol": "flt4",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:30705",
+      "gene_symbol": "fgfr1a",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:378478",
+      "gene_symbol": "egfra",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386856",
+      "gene_symbol": "pdgfra",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:558502",
+      "gene_symbol": "ryk",
+      "family": "RYK family",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:559529",
+      "gene_symbol": "pdgfrb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:567905",
+      "gene_symbol": "fgfr1b",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:569566",
+      "gene_symbol": "fgfr1bl",
+      "family": "FGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:245950",
+      "gene_symbol": "ptk2bb",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:557258",
+      "gene_symbol": "ptk2ba",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04519.json"
+}

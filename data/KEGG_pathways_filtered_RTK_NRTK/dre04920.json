@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04920",
+  "pathway_title": "Adipocytokine signaling pathway",
+  "source_pathway_json": "dre04920.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:30298",
+      "gene_symbol": "jak2b",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30307",
+      "gene_symbol": "jak2a",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04920.json"
+}

@@ -1,0 +1,129 @@
+{
+  "pathway_id": "dre04370",
+  "pathway_title": "VEGF signaling pathway",
+  "source_pathway_json": "dre04370.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:554230",
+      "gene_symbol": "kdr",
+      "family": "VEGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:142986",
+      "gene_symbol": "ptk2ab",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:386705",
+      "gene_symbol": "ptk2aa",
+      "family": "FAK family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:386705",
+        "gene_symbol": "ptk2aa",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "12",
+        "26"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "12",
+          "target_entry_id": "26",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:142986",
+        "gene_symbol": "ptk2ab",
+        "family": "FAK family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "12",
+        "26"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "12",
+          "target_entry_id": "26",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    },
+    {
+      "rtk": {
+        "kegg_gene_id": "dre:554230",
+        "gene_symbol": "kdr",
+        "family": "VEGFR family [OT]",
+        "gene_class": "RTK"
+      },
+      "nrtk": {
+        "kegg_gene_id": "dre:325084",
+        "gene_symbol": "src",
+        "family": "SRC family",
+        "gene_class": "NRTK"
+      },
+      "path_length": 1,
+      "path_entry_ids": [
+        "12",
+        "30"
+      ],
+      "arrow_kinds": [
+        "activation"
+      ],
+      "path_edges": [
+        {
+          "source_entry_id": "12",
+          "target_entry_id": "30",
+          "arrow_kinds": [
+            "activation"
+          ]
+        }
+      ]
+    }
+  ],
+  "extract_file": "dre04370.json"
+}

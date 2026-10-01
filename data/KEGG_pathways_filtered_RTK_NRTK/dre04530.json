@@ -1,0 +1,23 @@
+{
+  "pathway_id": "dre04530",
+  "pathway_title": "Tight junction",
+  "source_pathway_json": "dre04530.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:386966",
+      "gene_symbol": "erbb2",
+      "family": "EGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04530.json"
+}

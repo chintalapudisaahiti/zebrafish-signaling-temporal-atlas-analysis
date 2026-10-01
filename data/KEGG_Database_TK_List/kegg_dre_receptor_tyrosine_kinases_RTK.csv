@@ -1,0 +1,77 @@
+gene_class,family,kegg_gene_id,gene_symbol,description,source_brite,source_url
+RTK,EGFR family [OT],dre:101884366,melanoma,receptor tyrosine-protein kinase-like	K04361 EGFR; epidermal growth factor receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:378478,egfra,epidermal growth factor receptor precursor	K04361 EGFR; epidermal growth factor receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:571431,epidermal,growth factor receptor-like isoform X1	K04361 EGFR; epidermal growth factor receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:386966,erbb2,receptor tyrosine-protein kinase ErbB-2 precursor	K05083 ERBB2; receptor tyrosine-protein kinase erbB-2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:386635,erbb3a,receptor tyrosine-protein kinase ErbB-3a	K05084 ERBB3; receptor tyrosine-protein kinase erbB-3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:544664,erbb3b,receptor tyrosine-protein kinase ErbB-3b precursor	K05084 ERBB3; receptor tyrosine-protein kinase erbB-3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:100007677,erbb4a,receptor tyrosine-protein kinase ErbB-4 precursor	K05085 ERBB4; receptor tyrosine-protein kinase erbB-4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:101885162,si,:ch73-383l1.1; receptor tyrosine-protein kinase ErbB-4 isoform X1	K05085 ERBB4; receptor tyrosine-protein kinase erbB-4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EGFR family [OT],dre:569836,erbb4b,receptor tyrosine-protein kinase ErbB-4 isoform X5	K05085 ERBB4; receptor tyrosine-protein kinase erbB-4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,INSR family [OT],dre:245699,insra,insulin receptor a precursor	K04527 INSR; insulin receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,INSR family [OT],dre:245700,insrb,insulin receptor b precursor	K04527 INSR; insulin receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,INSR family [OT],dre:245701,igf1ra,insulin-like growth factor 1a receptor precursor	K05087 IGF1R; insulin-like growth factor 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,INSR family [OT],dre:245702,igf1rb,insulin-like growth factor 1b receptor precursor	K05087 IGF1R; insulin-like growth factor 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:386856,pdgfra,platelet-derived growth factor receptor alpha precursor	K04363 PDGFRA; platelet-derived growth factor receptor alpha [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:559529,pdgfrb,platelet-derived growth factor receptor beta precursor	K05089 PDGFRB; platelet-derived growth factor receptor beta [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:568405,csf1rb,macrophage colony-stimulating factor 1 receptor 1 isoform X1	K05090 CSF1R; macrophage colony-stimulating factor 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:64274,csf1ra,macrophage colony-stimulating factor 1 receptor isoform X1	K05090 CSF1R; macrophage colony-stimulating factor 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:30256,kita,mast/stem cell growth factor receptor kita precursor	K05091 KIT; proto-oncogene tyrosine-protein kinase Kit [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,PDGFR family [OT],dre:497629,kitb,"KIT proto-oncogene, receptor tyrosine kinase B precursor	K05091 KIT; proto-oncogene tyrosine-protein kinase Kit [EC:2.7.10.1]",dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:30705,fgfr1a,fibroblast growth factor receptor 1-A isoform 1 precursor	K04362 FGFR1; fibroblast growth factor receptor 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:567905,fgfr1b,fibroblast growth factor receptor 1b precursor	K04362 FGFR1; fibroblast growth factor receptor 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:569566,fgfr1bl,fibroblast growth factor receptor 1	K04362 FGFR1; fibroblast growth factor receptor 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:352940,fgfr2,fibroblast growth factor receptor 2 isoform 1 precursor	K05093 FGFR2; fibroblast growth factor receptor 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:58129,fgfr3,fibroblast growth factor receptor 3 precursor	K05094 FGFR3; fibroblast growth factor receptor 3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,FGFR family [OT],dre:100000160,fgfr4,fibroblast growth factor receptor 4 precursor	K05095 FGFR4; fibroblast growth factor receptor 4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,VEGFR family [OT],dre:796537,kdrl,vascular endothelial growth factor receptor kdr-like precursor	K05096 FLT1; FMS-like tyrosine kinase 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,VEGFR family [OT],dre:30121,flt4,vascular endothelial growth factor receptor 3 precursor	K05097 FLT4; FMS-like tyrosine kinase 4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,VEGFR family [OT],dre:554230,kdr,vascular endothelial growth factor receptor 2 precursor	K05098 KDR; kinase insert domain protein receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,MET family,dre:100150664,met,hepatocyte growth factor receptor isoform X1	K05099 MET; proto-oncogene tyrosine-protein kinase Met [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,MET family,dre:100002448,mst1ra,macrophage-stimulating protein receptor isoform X2	K05100 MST1R; macrophage-stimulating 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,MET family,dre:100134855,mst1rb,macrophage-stimulating protein receptor isoform X1	K05100 MST1R; macrophage-stimulating 1 receptor [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TRK family [OT],dre:30546,ntrk1,high affinity nerve growth factor receptor precursor	K03176 NTRK1; neurotrophic tyrosine kinase receptor type 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TRK family [OT],dre:570240,ntrk2b,"neurotrophic tyrosine kinase, receptor, type 2b precursor	K04360 NTRK2; neurotrophic tyrosine kinase receptor type 2 [EC:2.7.10.1]",dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TRK family [OT],dre:65090,ntrk2a,BDNF/NT-3 growth factors receptor precursor	K04360 NTRK2; neurotrophic tyrosine kinase receptor type 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TRK family [OT],dre:568668,ntrk3a,"NT-3 growth factor receptor isoform X1	K05101 NTRK3; neurotrophic tyrosine kinase, receptor type 3 [EC:2.7.10.1]",dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TRK family [OT],dre:798577,ntrk3b,"NT-3 growth factor receptor isoform X2	K05101 NTRK3; neurotrophic tyrosine kinase, receptor type 3 [EC:2.7.10.1]",dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30689,epha2a,ephrin type-A receptor 2a precursor	K05103 EPHA2; Eph receptor A2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:568718,epha2b,ephrin type-A receptor 2	K05103 EPHA2; Eph receptor A2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:795902,epha3,ephrin type-A receptor 3 precursor	K05104 EPHA3; Eph receptor A3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30311,ek1,ephrin type-A receptor 3 precursor	K05105 EPHA4; Eph receptor A4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30687,epha4l,ephrin type-A receptor 4	K05105 EPHA4; Eph receptor A4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:64270,epha4b,ephrin type-A receptor 4b precursor	K05105 EPHA4; Eph receptor A4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:64271,epha4a,ephrin type-A receptor 4a isoform 2 precursor	K05105 EPHA4; Eph receptor A4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:797595,epha5,ephrin type-A receptor 5 isoform X1	K05106 EPHA5; Eph receptor A5 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:100005538,epha6,ephrin type-A receptor 6 isoform X2	K05107 EPHA6; Eph receptor A6 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:562195,epha7,ephrin type-A receptor 7 precursor	K05108 EPHA7; EphA7 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:570677,epha8,ephrin type-A receptor 8 isoform X1	K05109 EPHA8; Eph receptor A8 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:100329589,ephrin,type-A receptor 7	K08897 EPHA10; Eph receptor A10 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:100333537,ephb1,ephrin type-B receptor 1 isoform X1	K05110 EPHB1; Eph receptor B1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:554232,ephb2b,ephrin type-B receptor 2b precursor	K05111 EPHB2; Eph receptor B2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:562176,ephb2a,ephrin type-B receptor 2 isoform X1	K05111 EPHB2; Eph receptor B2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:108181204,ephb3b,ephrin type-B receptor 3b precursor	K05112 EPHB3; Eph receptor B3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30313,ephb3a,ephrin type-B receptor 3 precursor	K05112 EPHB3; Eph receptor B3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30688,ephb4a,ephrin type-B receptor 4a precursor	K05113 EPHB4; Eph receptor B4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:30691,ephb4b,ephrin type-B receptor 4b precursor	K05113 EPHB4; Eph receptor B4 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,EPH family [OT],dre:572411,ephb6,ephrin type-B receptor 5 isoform X1	K05114 EPHB6; Eph receptor B6 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,AXL family,dre:100330721,axl,tyrosine-protein kinase receptor UFO isoform X1	K05115 AXL; AXL receptor tyrosine kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,AXL family,dre:30709,tyro3,tyrosine-protein kinase receptor TYRO3 precursor	K05116 TYRO3; TYRO3 protein tyrosine kinase 3 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,AXL family,dre:100322133,mertka,tyrosine-protein kinase Mer	K05117 MERTK; c-mer proto-oncogene tyrosine kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,ALK family,dre:563509,alk,ALK tyrosine kinase receptor precursor	K05119 ALK; anaplastic lymphoma kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,ALK family,dre:564470,ltk,tyrosine-protein kinase receptor precursor	K05119 ALK; anaplastic lymphoma kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TIE family,dre:30746,tie1,tyrosine-protein kinase receptor Tie-1 precursor	K05120 TIE1; tyrosine kinase receptor 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,TIE family,dre:30747,tek,angiopoietin-1 receptor precursor	K05121 TEK; endothelial-specific receptor tyrosine kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,ROR family,dre:568282,ror1,inactive tyrosine-protein kinase transmembrane receptor ROR1 isoform X1	K05122 ROR1; receptor tyrosine kinase-like orphan receptor 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,ROR family,dre:561183,ror2,tyrosine-protein kinase transmembrane receptor ROR2	K05123 ROR2; receptor tyrosine kinase-like orphan receptor 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,DDR family,dre:100007346,ddr1,epithelial discoidin domain-containing receptor 1 isoform X1	K05124 DDR1; discoidin domain receptor family member 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,DDR family,dre:556380,ddr2a,discoidin domain-containing receptor 2 isoform X1	K05125 DDR2; discoidin domain receptor family member 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,DDR family,dre:559428,ddr2b,discoidin domain-containing receptor 2 isoform X1	K05125 DDR2; discoidin domain receptor family member 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,DDR family,dre:565333,ddr2l,discoidin domain-containing receptor 2	K05125 DDR2; discoidin domain receptor family member 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,RET family,dre:30512,ret,proto-oncogene tyrosine-protein kinase receptor Ret precursor	K05126 RET; proto-oncogene tyrosine-protein kinase Ret [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,ROS family,dre:245951,ros1,proto-oncogene tyrosine-protein kinase ROS isoform X3	K05088 ROS1; proto-oncogene tyrosine-protein kinase ROS [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,RYK family,dre:558502,ryk,tyrosine-protein kinase RYK precursor	K05128 RYK; RYK receptor-like tyrosine kinase [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,MUSK family,dre:334526,musk,"muscle, skeletal receptor tyrosine-protein kinase isoform 1 precursor	K05129 MUSK; muscle, skeletal, receptor tyrosine kinase [EC:2.7.10.1]",dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,LMR family [OT],dre:100004850,aatka,serine/threonine-protein kinase LMTK1 isoform X1	K17480 AATK; lemur tyrosine kinase 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,LMR family [OT],dre:555739,aatkb,serine/threonine-protein kinase LMTK1 isoform X2	K17480 AATK; lemur tyrosine kinase 1 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001
+RTK,LMR family [OT],dre:564666,lmtk2,serine/threonine-protein kinase LMTK2 precursor	K08898 LMTK2; lemur tyrosine kinase 2 [EC:2.7.10.1],dre01001,https://rest.kegg.jp/get/br:dre01001

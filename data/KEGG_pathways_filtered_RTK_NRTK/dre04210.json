@@ -1,0 +1,16 @@
+{
+  "pathway_id": "dre04210",
+  "pathway_title": "Apoptosis",
+  "source_pathway_json": "dre04210.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:30546",
+      "gene_symbol": "ntrk1",
+      "family": "TRK family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04210.json"
+}

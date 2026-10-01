@@ -1,0 +1,16 @@
+{
+  "pathway_id": "dre04137",
+  "pathway_title": "Mitophagy - animal",
+  "source_pathway_json": "dre04137.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:325084",
+      "gene_symbol": "src",
+      "family": "SRC family",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04137.json"
+}

@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04916",
+  "pathway_title": "Melanogenesis",
+  "source_pathway_json": "dre04916.json",
+  "rtks": [
+    {
+      "kegg_gene_id": "dre:30256",
+      "gene_symbol": "kita",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    },
+    {
+      "kegg_gene_id": "dre:497629",
+      "gene_symbol": "kitb",
+      "family": "PDGFR family [OT]",
+      "gene_class": "RTK"
+    }
+  ],
+  "nrtks": [],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04916.json"
+}

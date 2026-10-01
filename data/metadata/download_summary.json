@@ -1,0 +1,11 @@
+{
+  "organism": "dre",
+  "organism_name": "Danio rerio / zebrafish",
+  "total_pathways_found": 195,
+  "successful_json_files": 195,
+  "failed_downloads_or_parses": 0,
+  "output_directory": "Z:\\Saahiti\\Work With Dr. Anil Challa\\Research\\Code\\2026-05-13_Analysis of GSE223922_Sur2023_metadata.tsv\\Data",
+  "json_directory": "Z:\\Saahiti\\Work With Dr. Anil Challa\\Research\\Code\\2026-05-13_Analysis of GSE223922_Sur2023_metadata.tsv\\Data\\pathway_json",
+  "raw_kgml_directory": "Z:\\Saahiti\\Work With Dr. Anil Challa\\Research\\Code\\2026-05-13_Analysis of GSE223922_Sur2023_metadata.tsv\\Data\\raw_kgml",
+  "failed": []
+}

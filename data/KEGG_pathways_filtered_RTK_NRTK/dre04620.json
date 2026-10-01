@@ -1,0 +1,22 @@
+{
+  "pathway_id": "dre04620",
+  "pathway_title": "Toll-like receptor signaling pathway",
+  "source_pathway_json": "dre04620.json",
+  "rtks": [],
+  "nrtks": [
+    {
+      "kegg_gene_id": "dre:100536675",
+      "gene_symbol": "tyk2",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    },
+    {
+      "kegg_gene_id": "dre:30280",
+      "gene_symbol": "jak1",
+      "family": "JAK family [OT]",
+      "gene_class": "NRTK"
+    }
+  ],
+  "rtk_to_nrtk_flow_pairs": [],
+  "extract_file": "dre04620.json"
+}

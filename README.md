@@ -1,0 +1,202 @@
+# Zebrafish Tyrosine Kinase Temporal Atlas
+
+This repository has three parts.
+
+1. **Causal strength.** Within each tissue and developmental stage, ΔP measures how much the chance of detecting an NRTK differs between cells that express an RTK and cells that do not. A significant pair is a candidate for an experiment. It is not proof of a biochemical mechanism.
+2. **KEGG.** Directed RTK→NRTK paths on zebrafish KEGG maps are a positive-control set. The same ΔP calculation is run on those pairs.
+3. **Literature survey.** Each significant pair is checked against the literature, graded for support, and, when unresolved, given a suggested experiment.
+
+Run the scripts in `code/`. They read and write the `data/` directory. Commands below are from the repository root.
+
+## Abstract
+
+Tyrosine kinases regulate vertebrate embryogenesis through signaling relationships that vary across tissues and developmental stages. Zebrafish (*Danio rerio*), with its rapid development and rich single-cell atlases, provides a powerful system for discovering and prioritizing candidate RTK→NRTK dependencies for experimental validation of developmental signaling mechanisms.
+
+We present the Zebrafish Tyrosine Kinase Temporal Atlas, a data-driven, minimal-assumption framework for discovering and prioritizing tissue- and stage-resolved receptor tyrosine kinase (RTK) to non-receptor tyrosine kinase (NRTK) candidate dependencies from the DanioCell single-cell transcriptomic dataset. Rather than relying primarily on static pathway knowledge, co-expression, or fitted network models, the framework uses the biological RTK→NRTK orientation and introduces a causal-strength statistic that measures how much NRTK detection probability differs between RTK-positive and RTK-negative cells within the same tissue and developmental stage. This statistic is used for candidate discovery rather than as evidence of biochemical causation. Analysis of 76 RTKs and 43 NRTKs defined 3,268 possible pairs across 20 tissues and 63 developmental-stage labels, with 3,008 showing a significant dependency in at least one tissue–stage context. Evaluating contexts independently preserves transient and tissue-restricted relationships and reconstructs developmental trajectories showing when candidate dependencies emerge, strengthen, weaken, disappear, recur, or change sign. To assess prior evidence, we developed an AI-assisted literature pipeline that classifies support for each candidate, links supported relationships to relevant literature, and identifies literature-unresolved relationships; an AI-based module then proposes context-specific experimental strategies for unresolved candidates. Independently, directed RTK→NRTK relationships from zebrafish KEGG pathway graphs provide a positive-control benchmark for recovery of established signaling structure.
+
+The Atlas therefore integrates minimal-assumption candidate discovery, temporal localization, literature evidence and references, pathway-based benchmarking, and experimental hypothesis generation to identify which RTK→NRTK relationships merit investigation, where they should be examined, and when perturbational testing during development may be most informative.
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+python -m spacy download en_core_web_sm
+```
+
+`en_core_web_sm` is used only by literature Stage 2.
+
+Copy `code/.env.example` to `code/.env` (or to `.env` at the repository root) before the literature survey:
+
+- `NCBI_EMAIL` is required for PubMed retrieval.
+- `NCBI_API_KEY` is optional.
+- `OPENAI_API_KEY` is required for Stage 3 grading. The default model is `gpt-4o-mini`.
+
+Gene mapping also needs network access to ZFIN and Ensembl. `Rscript` and `org.Dr.eg.db` are optional; the mapping still runs if they are absent.
+
+DanioCell expression files are the Sur et al. 2023 matrix (GEO accession GSE223922). Place them in `data/daniocell/`:
+
+| File | Role |
+|------|------|
+| `Sur2023_counts.npz` | Count matrix (`Sur2023_counts.mtx` is accepted if the `.npz` is absent) |
+| `GSE223922_Sur2023_counts_rows_genes.txt` | Gene name for each matrix row |
+| `GSE223922_Sur2023_counts_cols_cells.txt` | Cell ID for each matrix column |
+| `GSE223922_Sur2023_metadata.tsv` | Tissue (`tissue.name`) and stage (`stage.integer`) |
+
+Two count rows are two genes. The mapping does not merge symbols that hit different rows in the gene-name file.
+
+## Data directories
+
+| Path | Contents |
+|------|----------|
+| `data/daniocell/` | DanioCell counts, gene rows, cell IDs, and cell metadata |
+| `data/KEGG_Database_TK_List/` | KEGG BRITE RTK and NRTK gene lists |
+| `data/pathway_json/` | 195 zebrafish KEGG pathway maps as JSON |
+| `data/raw_kgml/` | Same maps as KGML |
+| `data/metadata/` | `zebrafish_kegg_pathway_list.json`, `download_summary.json` |
+| `data/KEGG_pathways_filtered_RTK_NRTK/` | Maps that contain an RTK or NRTK, plus compiled flow pairs |
+| `data/RTK_NRTK_Gene_Mapping/` | Cross-source gene mapping JSON |
+| `data/RTK_NRTK_Gene_Mapping_Inputs/` | Seed list used by the mapping script |
+| `data/rtk_nrtk_full_list_causal_strength/` | Full RTK×NRTK ΔP tables |
+| `data/rtk_nrtk_kegg_flow_pairs_causal_strength/` | ΔP tables for KEGG flow pairs |
+| `data/rtk_list.csv` | Released RTK table (83 rows) |
+| `data/nrtk_list.csv` | Released NRTK table (47 rows) |
+| `data/candidate_pairs.csv` | Released significant summary (26,868 tissue rows) |
+| `data/literature_results.csv` | Released literature survey (3,008 pairs) |
+| `code/outputs/` | Literature-stage files. This directory is gitignored |
+
+`candidate_pairs.csv` has one row per NRTK, RTK, and tissue, with the significant stages in `stages`. `literature_results.csv` has one row per pair.
+
+The released causal-strength screen used 76 RTKs and 43 NRTKs (3,268 pairs; 3,008 significant in at least one tissue and stage). The KEGG positive-control set is 41 RTK→NRTK flow pairs on 4 maps (`dre04012`, `dre04370`, `dre04510`, `dre04540`).
+
+## 1. Causal strength
+
+ΔP in one tissue and stage is
+
+`P(NRTK detected | RTK detected) − P(NRTK detected | RTK not detected)`.
+
+A cell is detected when its count is greater than 0. Relation `P` means ΔP is positive and the test passes at 0.05. Relation `N` means ΔP is negative and the test passes. Small tables use a two-sided Fisher exact test. Larger tables use a pooled two-proportion *z*-test.
+
+### Gene mapping
+
+`code/RTK_NRTK_List_Mapping_From_Multiple_Sources.py` builds one record per gene from the KEGG lists, the curated markdown, the DanioCell gene-name file, ZFIN, and Ensembl.
+
+| | |
+|--|--|
+| Input | `data/KEGG_Database_TK_List/*.csv`, `code/RTK_NRTK_CuratedLists_ChallaAndSur2023_Gaps.md`, `data/daniocell/GSE223922_Sur2023_counts_rows_genes.txt`, `data/RTK_NRTK_Gene_Mapping_Inputs/RTK_NRTK_DeltaP_2026_4_29.py` |
+| Output | `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json` |
+
+```bash
+python code/RTK_NRTK_List_Mapping_From_Multiple_Sources.py
+```
+
+`--no-network` uses local files only. `--refresh` re-downloads the ZFIN cache.
+
+### Full RTK×NRTK screen
+
+`code/rtk_nrtk_full_list_causal_strength_analysis.py` pairs every mapped RTK with every mapped NRTK and scores each pair in every tissue and stage. The expression lookup is the DanioCell row name on the mapping record.
+
+| | |
+|--|--|
+| Input | `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json` and the four files in `data/daniocell/` |
+| Output | `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength.csv` (every test), `full_list_causal_strength_significant.csv` (relation `P` or `N`), `full_list_causal_strength_significant_summary.csv` (one row per NRTK, RTK, and tissue) |
+
+```bash
+python code/rtk_nrtk_full_list_causal_strength_analysis.py
+python code/rtk_nrtk_full_list_causal_strength_analysis.py --overwrite
+```
+
+If the full CSV already exists, the default command rebuilds only the significant table and the summary. `--overwrite` recomputes all three from the count matrix. That step is slow.
+
+`data/candidate_pairs.csv` is the released copy of the significant summary.
+
+## 2. KEGG positive control
+
+### Download the gene lists
+
+`code/KeggDatabase_RTK_NRTK_ListDownloadCode.py` downloads KEGG BRITE `dre01001` and writes the zebrafish RTK and NRTK lists.
+
+| | |
+|--|--|
+| Input | KEGG REST, `https://rest.kegg.jp/get/br:dre01001` |
+| Output | `data/KEGG_Database_TK_List/kegg_dre_receptor_tyrosine_kinases_RTK.csv` and `kegg_dre_non_receptor_tyrosine_kinases_NRTK.csv` (TSV copies are written beside them) |
+
+```bash
+python code/KeggDatabase_RTK_NRTK_ListDownloadCode.py
+```
+
+### Download the pathway maps
+
+`code/KeggDatabaseZebrafishPathwaysDownloadCode.py` downloads every zebrafish (`dre`) KEGG pathway.
+
+| | |
+|--|--|
+| Input | KEGG REST |
+| Output | `data/pathway_json/*.json` (195 maps), `data/raw_kgml/*.xml`, `data/metadata/zebrafish_kegg_pathway_list.json`, `data/metadata/download_summary.json` |
+
+```bash
+python code/KeggDatabaseZebrafishPathwaysDownloadCode.py
+```
+
+### Find RTK→NRTK paths
+
+`code/RTK_NRTK_KEGG_Pathway_Filter.py` keeps maps that contain an RTK or an NRTK, then searches for a directed path from an RTK box to an NRTK box. Activation, expression, phosphorylation, compound, indirect effect (`..>`), and inhibition (`--|`) are followed. Binding and dephosphorylation are not. Each saved pair records `arrow_kinds` and `path_edges` so later analysis can see which arrows were used. Genes that share a map box are each paired with the genes in the box at the other end of the path.
+
+| | |
+|--|--|
+| Input | `data/KEGG_Database_TK_List/*.csv`, `data/pathway_json/*.json` |
+| Output | `data/KEGG_pathways_filtered_RTK_NRTK/{pathway_id}.json`, `RTK_or_NRTK_KEGG_pathway_list.json`, `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json`, plus `data/RTK_NRTK_KEGG_pathway_list.txt` and `.tsv` |
+
+```bash
+python code/RTK_NRTK_KEGG_Pathway_Filter.py
+```
+
+The released compiled list has 41 pairs on 4 maps.
+
+### Score the KEGG pairs
+
+`code/RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py` runs the same ΔP test on the compiled flow pairs.
+
+| | |
+|--|--|
+| Input | `data/KEGG_pathways_filtered_RTK_NRTK/RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` and `data/daniocell/` |
+| Output | `data/rtk_nrtk_kegg_flow_pairs_causal_strength/kegg_flow_pairs_causal_strength.csv`, `kegg_flow_pairs_causal_strength_significant.csv`, `kegg_flow_pairs_causal_strength_significant_summary.csv` |
+
+```bash
+python code/RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py
+python code/RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py --overwrite
+```
+
+## 3. Literature survey
+
+`code/Literature_Analysis_for_RTK_NRTK_Causality.py` reads the full-list significant summary and keeps pairs that were significant in at least one tissue.
+
+| Stage | What it does | Output directory |
+|-------|----------------|------------------|
+| 0 | Annotates pairs from curated databases | `code/outputs/stage0_curated_db/` |
+| 1 | Retrieves PubMed and Europe PMC records | `code/outputs/stage1_retrieval/` |
+| 2 | Drops papers that do not test the pair | `code/outputs/stage2_filter/` |
+| 3 | Grades the remaining papers | `code/outputs/stage3_extract_grade/` |
+| final | Writes the survey table | `code/outputs/final/survey_results.json` and `survey_results.csv` |
+
+| | |
+|--|--|
+| Input | `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant_summary.csv`, `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, `code/.env` |
+| Output | The stage directories above. `data/literature_results.csv` is the released survey (3,008 pairs) |
+
+```bash
+python code/Literature_Analysis_for_RTK_NRTK_Causality.py
+python code/Literature_Analysis_for_RTK_NRTK_Causality.py --stage 1 --resume
+python code/Literature_Analysis_for_RTK_NRTK_Causality.py --limit 20
+```
+
+`--resume` continues a stage from its checkpoint. `--overwrite` starts that stage over. `--limit` is useful for a short check before a full run.
+
+## Check a run against the released tables
+
+| Check | Released value |
+|-------|----------------|
+| `data/candidate_pairs.csv` | 26,868 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
+| `data/literature_results.csv` | 3,008 data rows |
+| `data/rtk_list.csv` / `data/nrtk_list.csv` | 83 and 47 data rows |
+| `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` | 41 flow pairs; 4 pathway IDs |
+| `data/pathway_json/` | 195 JSON maps |
