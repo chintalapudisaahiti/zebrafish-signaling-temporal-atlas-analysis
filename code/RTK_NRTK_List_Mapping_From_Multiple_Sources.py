@@ -61,7 +61,7 @@ KEGG_DRE_RE = re.compile(r"^dre:(\d+)$", re.IGNORECASE)
 MANUAL_ALIASES = {
     "tie2": "tek",
     "erbb4": "erbb4a",
-    "ephb3": "ephb3a",
+    "ephb3": "ephb3b",  # chr22 (ZFIN ephb3b); ephb3a is on chr2
     # High-confidence unresolved-seed fixes (see RTK_NRTK_List_Mapping_From_Multiple_Sources.md)
     "ackb": "tnk2b",
     "axla": "axl",

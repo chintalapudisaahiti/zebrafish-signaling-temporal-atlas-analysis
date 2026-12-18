@@ -27,9 +27,8 @@ epha8,RTK,EPH family [OT],dre:570677,epha8,ENSDARG00000023609,ZDB-GENE-041014-26
 ephb1,RTK,EPH family [OT],dre:100333537,ephb1,ENSDARG00000076757,ZDB-GENE-070912-219,verified_multi_source
 ephb2a,RTK,EPH family [OT],dre:562176,ephb2a,ENSDARG00000037373,ZDB-GENE-070713-2,verified_multi_source
 ephb2b,RTK,EPH family [OT],dre:554232,ephb2b,ENSDARG00000021539,ZDB-GENE-050522-415,verified_multi_source
-ephb3a,RTK,,,ephb3,ENSDARG00000031548,ZDB-GENE-990415-60,verified_multi_source
 ephb3a,RTK,EPH family [OT],dre:30313,ephb3a,ENSDARG00000031548,ZDB-GENE-990415-60,verified_multi_source
-ephb3b,RTK,EPH family [OT],dre:108181204,,ENSDARG00000103576,ZDB-GENE-100811-1,verified_multi_source
+ephb3b,RTK,EPH family [OT],dre:108181204,ephb3,ENSDARG00000103576,ZDB-GENE-100811-1,verified_multi_source
 ephb4a,RTK,EPH family [OT],dre:30688,ephb4a,ENSDARG00000100725,ZDB-GENE-990415-62,verified_multi_source
 ephb4b,RTK,EPH family [OT],dre:30691,ephb4b,ENSDARG00000027112,ZDB-GENE-990415-65,verified_multi_source
 ephb6,RTK,EPH family [OT],dre:572411,ephb6,ENSDARG00000057729,ZDB-GENE-100922-51,verified_multi_source

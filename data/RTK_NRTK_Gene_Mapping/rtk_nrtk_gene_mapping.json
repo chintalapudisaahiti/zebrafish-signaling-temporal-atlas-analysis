@@ -19,7 +19,7 @@
     "manual_aliases": {
       "tie2": "tek",
       "erbb4": "erbb4a",
-      "ephb3": "ephb3a",
+      "ephb3": "ephb3b",
       "ackb": "tnk2b",
       "axla": "axl",
       "axlb": "axl",
@@ -36,8 +36,8 @@
     ]
   },
   "summary": {
-    "n_records": 123,
-    "n_rtk": 79,
+    "n_records": 122,
+    "n_rtk": 78,
     "n_nrtk": 44,
     "n_verified_multi_source": 118,
     "n_verified_multi_source_RTK": 75,
@@ -45,8 +45,8 @@
     "n_needs_review": 0,
     "n_needs_review_RTK": 0,
     "n_needs_review_NRTK": 0,
-    "n_unresolved": 5,
-    "n_unresolved_RTK": 4,
+    "n_unresolved": 4,
+    "n_unresolved_RTK": 3,
     "n_unresolved_NRTK": 1,
     "n_with_kegg": 115,
     "n_with_kegg_RTK": 73,
@@ -21811,63 +21811,6 @@
     },
     {
       "gene_class": "RTK",
-      "canonical_symbol": "ephb3",
-      "mapping_status": "unresolved",
-      "identifiers": {
-        "ensembl_gene_id": null,
-        "entrez_gene_id": [],
-        "zfin_id": [],
-        "kegg_gene_id": [],
-        "sur2023_row_name": "ephb3",
-        "uniprot_ids": []
-      },
-      "nomenclature": {
-        "pipeline_strings": [
-          "ephb3"
-        ],
-        "query_symbols": [
-          "ephb3"
-        ],
-        "synonyms": [],
-        "aliases": [],
-        "manual_alias_targets": []
-      },
-      "kegg": {
-        "families": [],
-        "entries": []
-      },
-      "ensembl": {
-        "description": null,
-        "biotype": null,
-        "location": {
-          "chromosome": null,
-          "start": null,
-          "end": null
-        }
-      },
-      "zfin": null,
-      "org_dr_eg_db": null,
-      "paralogs": [],
-      "human_orthologs": [],
-      "source_presence": {
-        "kegg": false,
-        "pipeline_curated": true,
-        "pipeline_python": true,
-        "zfin": false,
-        "ensembl_biomart": false,
-        "sur2023": true,
-        "org_dr_eg_db": false,
-        "kegg_sur_consensus": false
-      },
-      "sur2023": {
-        "resolved": true,
-        "curated_marked_missing": false,
-        "resolved_row_name": "ephb3"
-      },
-      "conflicts": []
-    },
-    {
-      "gene_class": "RTK",
       "canonical_symbol": "ephb3a",
       "mapping_status": "verified_multi_source",
       "identifiers": {
@@ -22326,19 +22269,27 @@
         "kegg_gene_id": [
           "dre:108181204"
         ],
-        "sur2023_row_name": null,
+        "sur2023_row_name": "ephb3",
         "uniprot_ids": []
       },
       "nomenclature": {
-        "pipeline_strings": [],
+        "pipeline_strings": [
+          "ephb3"
+        ],
         "query_symbols": [
+          "ephb3",
           "ephb3b"
         ],
         "synonyms": [
           "epha3b"
         ],
         "aliases": [],
-        "manual_alias_targets": []
+        "manual_alias_targets": [
+          {
+            "from": "ephb3",
+            "to": "ephb3b"
+          }
+        ]
       },
       "kegg": {
         "families": [
@@ -22740,18 +22691,18 @@
       ],
       "source_presence": {
         "kegg": true,
-        "pipeline_curated": false,
-        "pipeline_python": false,
+        "pipeline_curated": true,
+        "pipeline_python": true,
         "zfin": true,
         "ensembl_biomart": true,
-        "sur2023": false,
+        "sur2023": true,
         "org_dr_eg_db": false,
         "kegg_sur_consensus": false
       },
       "sur2023": {
-        "resolved": false,
+        "resolved": true,
         "curated_marked_missing": false,
-        "resolved_row_name": null
+        "resolved_row_name": "ephb3"
       },
       "conflicts": []
     },
@@ -44227,16 +44178,6 @@
       ],
       "pipeline_strings": [
         "epha5"
-      ]
-    },
-    {
-      "seed_key": "ephb3",
-      "gene_class": "RTK",
-      "query_symbols": [
-        "ephb3"
-      ],
-      "pipeline_strings": [
-        "ephb3"
       ]
     },
     {
