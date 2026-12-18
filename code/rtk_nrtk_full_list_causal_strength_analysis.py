@@ -105,6 +105,51 @@ def load_mapping_genes() -> tuple[list[dict], list[dict]]:
     return rtks, nrtks
 
 
+def unique_genes(
+    genes: list[dict], gene_names: list[str], gene_to_idx: dict, gene_to_idx_lower: dict
+) -> list[dict]:
+    """
+    Keep one record per expression-matrix row, so no pair is computed twice.
+
+    Records that resolve to the same row (aliases, repeated mapping entries) are
+    collapsed; the record carrying the most KEGG annotation is kept. Records with
+    no matrix row are passed through so they are still reported as skipped.
+    """
+    kept: dict = {}
+    for i, gene in enumerate(genes):
+        symbol = sur2023_lookup_symbol(gene)
+        try:
+            key, _ = resolve_gene_idx(symbol, gene_names, gene_to_idx, gene_to_idx_lower)
+        except KeyError:
+            kept[("unresolved", i)] = gene
+            continue
+        if key not in kept:
+            kept[key] = gene
+            continue
+        score = lambda g: bool(first_kegg_id(g)) + bool(kegg_family_label(g))
+        winner, loser = (
+            (gene, kept[key]) if score(gene) > score(kept[key]) else (kept[key], gene)
+        )
+        kept[key] = winner
+        print(
+            f"  [DUPLICATE] {loser.get('canonical_symbol')} and "
+            f"{winner.get('canonical_symbol')} share matrix row '{gene_names[key]}'; "
+            f"keeping {winner.get('canonical_symbol')}"
+        )
+    return list(kept.values())
+
+
+def assert_no_duplicate_contexts(full_csv: Path) -> None:
+    """Stop if a receptor/target/tissue/stage key appears more than once."""
+    keys = ["receptor", "target", "tissue", "stage"]
+    n_dup = int(pd.read_csv(full_csv, usecols=keys, dtype=str).duplicated().sum())
+    if n_dup:
+        raise ValueError(
+            f"{full_csv.name} has {n_dup:,} repeated receptor/target/tissue/stage rows. "
+            "Rerun with --overwrite to recompute it."
+        )
+
+
 def pair_sort_key(pair: tuple[dict, dict]) -> tuple[str, str]:
     rtk, nrtk = pair
     return (
@@ -116,8 +161,6 @@ def pair_sort_key(pair: tuple[dict, dict]) -> tuple[str, str]:
 def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
     print(f"Loading gene mapping: {GENE_MAPPING_JSON.name}")
     rtks, nrtks = load_mapping_genes()
-    pairs = sorted(((r, n) for r in rtks for n in nrtks), key=pair_sort_key)
-    print(f"  RTKs: {len(rtks)}  |  NRTKs: {len(nrtks)}  |  pairs: {len(pairs)}")
 
     print("Loading metadata...")
     metadata = pd.read_csv(METADATA_PATH, sep="\t", low_memory=False)
@@ -133,6 +176,10 @@ def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
         raise ValueError("Column count != #cells")
 
     gene_to_idx, gene_to_idx_lower = build_gene_index(gene_names)
+    rtks = unique_genes(rtks, gene_names, gene_to_idx, gene_to_idx_lower)
+    nrtks = unique_genes(nrtks, gene_names, gene_to_idx, gene_to_idx_lower)
+    pairs = sorted(((r, n) for r in rtks for n in nrtks), key=pair_sort_key)
+    print(f"  RTKs: {len(rtks)}  |  NRTKs: {len(nrtks)}  |  pairs: {len(pairs)}")
     metadata = metadata.set_index("cell")
     valid_cells = [c for c in cell_names if c in metadata.index]
     valid_idx = np.array([cell_names.index(c) for c in valid_cells], dtype=int)
@@ -237,6 +284,7 @@ def generate_all_outputs(*, overwrite: bool = False) -> dict:
     if OUT_ALL.exists() and not overwrite:
         print(f"Found existing full results:\n  {OUT_ALL.resolve()}")
         print("Skipping expression-matrix analysis (use --overwrite to regenerate).\n")
+        assert_no_duplicate_contexts(OUT_ALL)
         n_sig, n_all, n_summary = write_derived_outputs(
             OUT_ALL, OUT_SIGNIFICANT, OUT_SUMMARY
         )
