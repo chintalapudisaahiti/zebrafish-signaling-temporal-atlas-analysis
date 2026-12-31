@@ -45,7 +45,7 @@ Columns: `gene_class`, `family`, `kegg_gene_id` (e.g. `dre:378478`), `gene_symbo
 
 **Parse-artifact filter** (applied when matching maps): symbols such as `si`, `ephrin`, `epidermal`, `melanoma`, `tyrosine-protein`, `muscle`, `skeletal` are excluded so truncated BRITE text is not treated as genes.
 
-A separate multi-source mapping (`RTK_NRTK_List_Mapping_From_Multiple_Sources.py`) expands this to 130 gene records (83 RTK + 47 NRTK) with ZFIN / Ensembl / Sur2023 identifiers. **Map validation uses KEGG BRITE IDs**; **ΔP uses Sur2023 symbols**.
+A separate multi-source mapping (`RTK_NRTK_List_Mapping_From_Multiple_Sources.py`) expands this to 122 gene records (78 RTK + 44 NRTK) with ZFIN / Ensembl / Sur2023 identifiers. **Map validation uses KEGG BRITE IDs**; **ΔP uses Sur2023 symbols**.
 
 ### 2.2 Zebrafish pathway corpus
 
@@ -81,12 +81,15 @@ Only KEGG relations treated as **forward flow** (source → target) are used:
 
 | Included (examples) | Excluded |
 |---------------------|----------|
-| activation `-->` | inhibition `--|` / `-|` |
-| expression `-->` | binding/association `---` |
-| indirect effect `-->` | dephosphorylation `-p` |
+| activation `-->` | binding/association `---` |
+| expression `-->` | dephosphorylation `-p` |
+| indirect effect `-->` | |
 | phosphorylation `+p` or `-->` | |
+| inhibition `--|` / `-|` | |
 | compound (via metabolite) | |
 | `PPrel` / `GErel` / `PCrel` with no subtype | |
+
+Inhibition is traversed in its annotated direction, because the search asks whether a directed route exists from an RTK to an NRTK, not what sign the route carries. It makes no difference to the results reported here: none of the 41 qualifying pathway-instance paths contains an inhibition edge (27 are a single activation edge and 14 are a two-edge path through one intermediate).
 
 Group nodes are expanded so genes inside a KEGG “group” still count as RTK or NRTK.
 
@@ -192,7 +195,7 @@ Most computationally significant pairs are **not** KEGG-map-supported in zebrafi
 ## 4. Limitations
 
 1. **Annotation, not experiment.** A KEGG arrow can be inferred, ortholog-transferred, or coarse.
-2. **Forward-edge rules omit inhibition / binding-only.** Inhibitory RTK–NRTK logic is out of scope for “flow.”
+2. **Edges carry no sign.** Inhibition is followed like activation, so a qualifying path says a directed route exists, not that the NRTK is activated. Binding-only and dephosphorylation edges are not followed.
 3. **Shortest path ≠ mechanism.** Intermediates may be the true biochemical steps.
 4. **Paralogs.** Zebrafish *a/b* copies may share a human KEGG ortholog box.
 5. **ΔP is still observational** even when the pair is on a map.
