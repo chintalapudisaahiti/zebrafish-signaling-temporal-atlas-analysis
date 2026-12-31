@@ -65,6 +65,7 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
 | `data/candidate_pairs.csv` | Released significant summary (26,868 tissue rows) |
 | `data/literature_results.csv` | Released literature survey (3,008 pairs) |
+| `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,512 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
 | `data/experiment_plans/` | Released experiment plans for the 2,636 literature-unresolved pairs |
 | `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
