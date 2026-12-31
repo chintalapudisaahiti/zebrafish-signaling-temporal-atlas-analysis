@@ -30,6 +30,8 @@ The **full-list** significant summary is the source of truth for the literature 
 
 **Gene lookup** uses DanioCell / Sur2023 symbols (`egfra`, `src`), not KEGG IDs. The full-list analysis prefers `identifiers.sur2023_row_name` from `Data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, then the canonical symbol. Case-insensitive match is allowed; parenthetical suffixes are stripped if needed. Pairs whose symbols are absent from the matrix are skipped (`ackc`, `epha5`, `epha10`).
 
+**ERBB4 is read from two rows.** The matrix splits this one gene (si:ch73-383l1.1) by sequencing method: `ERBB4` has only Drop-seq cells (3–12 hpf) and `ERBB4 (1 of many)` only 10x cells (14–120 hpf). A cell counts as ERBB4-positive if either row has a count above 0; with the first row alone, ERBB4 would be untested after 12 hpf. The second row is listed in `identifiers.sur2023_additional_rows`, and no other screened kinase has one. Reasons and effect: [Why the two ERBB4 rows are combined](Gene_Identity_ERBB4_and_ephb3b.md#why-the-two-erbb4-rows-are-combined).
+
 ---
 
 ## 3. Unit of analysis
@@ -148,7 +150,7 @@ Each analysis writes three CSVs:
 | `*_causal_strength_significant.csv` | Significant P/N rows only |
 | `*_causal_strength_significant_summary.csv` | Collapsed NRTK / RTK / tissue + stages |
 
-Default run: if the full CSV already exists, skip reloading the expression matrix and only regenerate the two derived files. `--overwrite` recomputes from counts.
+Default run: if the full CSV already exists, skip reloading the expression matrix and only regenerate the two derived files. `--overwrite` recomputes from counts. In the full-list script, `--only-receptor NAME` recomputes one receptor and replaces only its rows in the full CSV.
 
 ---
 
@@ -164,7 +166,8 @@ Gene inventory is from `rtk_nrtk_gene_mapping.json`. Three records have no row i
 |-----------|------:|-------|
 | Mapping gene records | 122 | 78 RTK + 44 NRTK |
 | Mapping records with a Sur2023 row name | 119 | 76 RTK + 43 NRTK |
-| Unresolved mapping records | 4 | 3 RTK + 1 NRTK (`mapping_status`); `ERBB4` is unresolved but has a matrix row |
+| Unresolved mapping records | 3 | 2 RTK + 1 NRTK (`mapping_status`); none has a matrix row |
+| Records resolved by annotation | 1 | `ERBB4` (si:ch73-383l1.1), identified by hand and read from two matrix rows |
 | Cartesian mapping-record pairs | 3,432 | 78 × 44 |
 | **RTKs analyzed** (unique Sur2023 symbols) | **76** | Present in the full result CSV |
 | **NRTKs analyzed** | **43** | Present in the full result CSV |
@@ -172,21 +175,21 @@ Gene inventory is from `rtk_nrtk_gene_mapping.json`. Three records have no row i
 | Tissues | 20 | DanioCell `tissue.name` |
 | Developmental stages | 63 | Integer stage labels in metadata |
 | Stratum rows (pair × tissue × stage) | 3,268,000 | Full CSV; 3,268 pairs × 1,000 populated tissue × stage bins |
-| Invalid 2×2 (empty receptor arm) | 1,309,866 | `InvalidMargin(no_2x2)` → relation O |
-| Fisher exact used | 1,857,805 | Small-sample routing |
-| Two-proportion *z* used | 100,329 | Large-sample routing |
-| **Significant strata** | **119,300** | 3.65% of all stratum rows |
-|  positive (P) | 116,323 | 97.5% of significant strata |
-|  negative (N) | 2,977 | 2.5% of significant strata |
-| **Pairs with ≥1 significant stratum** | **3,008** | **92.0%** of 3,268 analyzed |
-| Pairs with no significant stratum | 260 | 8.0% of analyzed |
-| Significant pairs that are P-only | 2,205 | Significant strata all positive |
+| Invalid 2×2 (empty receptor arm) | 1,289,871 | `InvalidMargin(no_2x2)` → relation O |
+| Fisher exact used | 1,877,422 | Small-sample routing |
+| Two-proportion *z* used | 100,707 | Large-sample routing |
+| **Significant strata** | **120,024** | 3.67% of all stratum rows |
+|  positive (P) | 117,018 | 97.5% of significant strata |
+|  negative (N) | 3,006 | 2.5% of significant strata |
+| **Pairs with ≥1 significant stratum** | **3,039** | **93.0%** of 3,268 analyzed |
+| Pairs with no significant stratum | 229 | 7.0% of analyzed |
+| Significant pairs that are P-only | 2,226 | Significant strata all positive |
 | Significant pairs that are N-only | 10 | Significant strata all negative |
-| Significant pairs mixed P and N | 793 | Sign depends on tissue/stage |
-| Significant (NRTK, RTK, tissue) summary rows | 26,868 | Collapsed stages per tissue |
+| Significant pairs mixed P and N | 803 | Sign depends on tissue/stage |
+| Significant (NRTK, RTK, tissue) summary rows | 27,138 | Collapsed stages per tissue |
 | RTKs / NRTKs in the significant set | 76 / 43 | Same genes as the analyzed set |
 
-**Takeaway.** Almost every analyzed pair is significant in at least one tissue/stage. Most significant strata are **positive** ΔP. A minority of pairs (793) flip sign across contexts; purely negative pairs are rare (10).
+**Takeaway.** Almost every analyzed pair is significant in at least one tissue/stage. Most significant strata are **positive** ΔP. A minority of pairs (803) flip sign across contexts; purely negative pairs are rare (10).
 
 Skipped symbols are the mapping entries with no row in the matrix: `ackc`, `epha5`, and `epha10`. `ephb3b` is analyzed under its matrix row name, `ephb3`.
 
@@ -223,14 +226,14 @@ Compiled KEGG list = **41 pathway-instance** pairs on **4** maps. Several gene p
 | RTKs analyzed | 76 | 10 |
 | NRTKs analyzed | 43 | 5 |
 | Unique pairs analyzed | 3,268 | 32 (41 map instances) |
-| Unique pairs with ≥1 significant stratum | 3,008 (92.0%) | 32 (100%) |
-| Significant strata | 119,300 | 3,966 |
+| Unique pairs with ≥1 significant stratum | 3,039 (93.0%) | 32 (100%) |
+| Significant strata | 120,024 | 3,966 |
 | Share of strata that are significant | 3.7% | 9.7% |
 | Share of significant strata that are P | 97.5% | 95.1% |
-| Summary rows (pair × tissue) | 26,868 | 455 |
+| Summary rows (pair × tissue) | 27,138 | 455 |
 | Tissues / stages | 20 / 63 | 20 / 63 |
 
-The literature survey and experiment-suggestion pipeline consume the **full-list** 3,008-pair significant set, not the KEGG 32.
+The literature survey and experiment-suggestion pipeline consume the **full-list** significant set, not the KEGG 32. The released survey covers the 3,008 pairs that were significant before the two ERBB4 rows were combined; the 31 added ERBB4 pairs are not in it yet.
 
 ---
 

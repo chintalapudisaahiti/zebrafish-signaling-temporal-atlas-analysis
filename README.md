@@ -45,7 +45,7 @@ Download the UMI counts table from [Daniocell](https://daniocell.nichd.nih.gov/)
 | `GSE223922_Sur2023_counts_cols_cells.txt` | Cell ID for each matrix column |
 | `GSE223922_Sur2023_metadata.tsv` | Tissue (`tissue.name`) and stage (`stage.integer`) |
 
-Two count rows are two genes. The mapping does not merge symbols that hit different rows in the gene-name file.
+Two count rows are two genes, with one exception. The mapping does not merge symbols that hit different rows in the gene-name file, except `ERBB4` and `ERBB4 (1 of many)`, which are one gene split by sequencing method. The screen reads both rows for it; [the reasons are here](docs/Gene_Identity_ERBB4_and_ephb3b.md#why-the-two-erbb4-rows-are-combined).
 
 ## Data directories
 
@@ -63,7 +63,7 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 | `data/rtk_nrtk_kegg_flow_pairs_causal_strength/` | ΔP tables for KEGG flow pairs |
 | `data/rtk_list.csv` | Released RTK table (82 rows) |
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
-| `data/candidate_pairs.csv` | Released significant summary (26,868 tissue rows) |
+| `data/candidate_pairs.csv` | Released significant summary (27,138 tissue rows) |
 | `data/literature_results.csv` | Released literature survey (3,008 pairs) |
 | `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,512 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
 | `data/experiment_plans/` | Released experiment plans for the 2,636 literature-unresolved pairs |
@@ -72,7 +72,7 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 
 `candidate_pairs.csv` has one row per NRTK, RTK, and tissue, with the significant stages in `stages`. `literature_results.csv` has one row per pair.
 
-The released causal-strength screen used 76 RTKs and 43 NRTKs (3,268 pairs; 3,008 significant in at least one tissue and stage). The KEGG positive-control set is 41 RTK→NRTK flow pairs on 4 maps (`dre04012`, `dre04370`, `dre04510`, `dre04540`).
+The released causal-strength screen used 76 RTKs and 43 NRTKs (3,268 pairs; 3,039 significant in at least one tissue and stage). The KEGG positive-control set is 41 RTK→NRTK flow pairs on 4 maps (`dre04012`, `dre04370`, `dre04510`, `dre04540`).
 
 ## 1. Causal strength
 
@@ -101,7 +101,7 @@ The genes behind the ambiguous `ERBB4` and `ephb3` matrix rows are identified in
 
 ### Full RTK×NRTK screen
 
-`code/rtk_nrtk_full_list_causal_strength_analysis.py` pairs every mapped RTK with every mapped NRTK and scores each pair in every tissue and stage. The expression lookup is the DanioCell row name on the mapping record.
+`code/rtk_nrtk_full_list_causal_strength_analysis.py` pairs every mapped RTK with every mapped NRTK and scores each pair in every tissue and stage. The expression lookup is the DanioCell row name on the mapping record, plus the second row listed there for `ERBB4`.
 
 | | |
 |--|--|
@@ -111,9 +111,10 @@ The genes behind the ambiguous `ERBB4` and `ephb3` matrix rows are identified in
 ```bash
 python code/rtk_nrtk_full_list_causal_strength_analysis.py
 python code/rtk_nrtk_full_list_causal_strength_analysis.py --overwrite
+python code/rtk_nrtk_full_list_causal_strength_analysis.py --only-receptor ERBB4
 ```
 
-If the full CSV already exists, the default command rebuilds only the significant table and the summary. `--overwrite` recomputes all three from the count matrix. That step is slow.
+If the full CSV already exists, the default command rebuilds only the significant table and the summary. `--overwrite` recomputes all three from the count matrix. That step is slow. `--only-receptor` recomputes one receptor, given by its matrix row name, replaces only its rows in the full CSV, and rebuilds the other two.
 
 `data/candidate_pairs.csv` is the released copy of the significant summary.
 
@@ -189,12 +190,12 @@ python code/KEGG_Enrichment_and_Same_Kinase_Comparison.py
 
 | Comparison | KEGG pairs | Comparison pairs | Fold | *P* |
 |--|--|--|--|--|
-| All other pairs (3,236) | 9.9% of contexts, median 87.5 | 3.6%, median 17 | 2.8 | 7.8 × 10⁻¹² |
+| All other pairs (3,236) | 9.9% of contexts, median 87.5 | 3.6%, median 17 | 2.7 | 8.5 × 10⁻¹² |
 | Same kinases, not a KEGG pair (18) | 9.9% of contexts, median 87.5 | 8.8%, median 74.5 | 1.1 | 0.18 |
 
 KEGG pairs are enriched over the rest of the screen. They are not significantly enriched over other pairings of the same kinases, so the screen recovers known pairs but does not show that it separates them from those pairings.
 
-`code/KEGG_Random_Set_Permutation_Test.py` reads `kegg_comparison_pair_counts.csv` and compares the KEGG pairs with 10,000 random sets of 32 pairs drawn from all 3,268 (seed 20261208, standard library only). No random set reaches the KEGG rate (random-set mean 3.65%, permutation *P* = 0.00010). It writes one row per random set to `kegg_random_set_permutation.csv` in the same folder.
+`code/KEGG_Random_Set_Permutation_Test.py` reads `kegg_comparison_pair_counts.csv` and compares the KEGG pairs with 10,000 random sets of 32 pairs drawn from all 3,268 (seed 20261208, standard library only). No random set reaches the KEGG rate (random-set mean 3.68%, permutation *P* = 0.00010). It writes one row per random set to `kegg_random_set_permutation.csv` in the same folder.
 
 ```bash
 python code/KEGG_Random_Set_Permutation_Test.py
@@ -273,7 +274,7 @@ python code/Build_Supplementary_Tables.py
 
 | Check | Released value |
 |-------|----------------|
-| `data/candidate_pairs.csv` | 26,868 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
+| `data/candidate_pairs.csv` | 27,138 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
 | `data/literature_results.csv` | 3,008 data rows |
 | `data/experiment_plans/novel_experiment_suggestions.json` | 2,636 plans |
 | `data/experiment_plans/novel_experiment_suggestions.csv` | 5,871 data rows, one per experiment |

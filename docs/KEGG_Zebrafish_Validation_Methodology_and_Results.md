@@ -185,7 +185,7 @@ Example (from the summary): `egfra` → `abl1` is significant in axial stages 24
 | | KEGG flow pairs | Full mapping list |
 |--|-----------------|-------------------|
 | Pair definition | Path on a `dre` map | Every mapped RTK × NRTK |
-| Scale | 41 pathway instances | 3,008 significant unique pairs |
+| Scale | 41 pathway instances | 3,039 significant unique pairs |
 | Role | Positive structural control / known cascade | Discovery set for literature + experiments |
 
 Most computationally significant pairs are **not** KEGG-map-supported in zebrafish. That is expected: KEGG `dre` maps are incomplete, often human-centric, and only four maps even contain an RTK→NRTK path under the forward-edge rules.

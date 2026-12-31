@@ -55,12 +55,40 @@ Two cautions on names. Ensembl's current human-to-zebrafish homology table lists
 ## What this means for the analysis
 
 1. **The kinase counts stand.** `ERBB4` is a distinct gene, so 76 RTK labels and 3,268 pairs do not include a duplicate of erbb4a or erbb4b.
-2. **The ERBB4 screen used very little of the data.** It read only the Drop-seq row: 48 of the 7,625 cells in which this gene was detected (0.6%). Every stage in the atlas uses one method only (Drop-seq at 3-12 hpf, 10x at 14-120 hpf), so ERBB4 was not tested at any stage after 12 hpf.
-3. **The current ERBB4 results are incomplete, not wrong.** The 9 candidate pairs (btk, csk, fer, fynb, jak1, jak2b, SRMS, tnk1, tnk2b) come from 10 Drop-seq contexts, with 1 to 15 ERBB4-positive cells each. Adding the 10x row leaves those 10 results unchanged and adds the later stages.
+2. **The original ERBB4 screen used very little of the data.** It read only the Drop-seq row: 48 of the 7,625 cells in which this gene was detected (0.6%). Every stage in the atlas uses one method only (Drop-seq at 3-12 hpf, 10x at 14-120 hpf), so ERBB4 was not tested at any stage after 12 hpf. The screen now reads both rows (see [below](#why-the-two-erbb4-rows-are-combined)).
+3. **The original ERBB4 results were incomplete, not wrong.** The 9 candidate pairs (btk, csk, fer, fynb, jak1, jak2b, SRMS, tnk1, tnk2b) came from 10 Drop-seq contexts, with 1 to 15 ERBB4-positive cells each. Adding the 10x row left those 10 results unchanged and added the later stages.
 4. **The KEGG set does not change.** The KEGG parsing step dropped this gene because its symbol contains a colon (`si:ch73-383l1.1` was read as `si`). Putting it back still gives the same 32 known pairs, because KEGG draws no directed path from ERBB4 to any of the screened non-receptor kinases.
 5. **`ephb3b` needs no correction.** One limit applies: its row has no Drop-seq detections, so it is effectively measured in 10x cells only (110,371 cells). The same is true of `epha4l`, `jak2a`, `ntrk1`, `tie1` and `zap70`. For these genes, a zero in a Drop-seq cell may mean "not measured".
 
 No other kinase in the screen has a second "(1 of many)" row.
+
+## Why the two `ERBB4` rows are combined
+
+**Decision.** On 2026-12-31 the authors (krishna) chose to combine the two rows in the RTK x NRTK screen.
+
+**Reasons**
+
+- The two rows are very likely one gene. Reading only one of them left out 7,577 of the 7,625 cells in which it was detected.
+- Every stage in the atlas was sequenced with one method: Drop-seq at 3-12 hpf, 10x at 14-120 hpf. Reading only the Drop-seq row meant ERBB4 was never tested after 12 hpf, while most other kinases were tested at all stages.
+- Combining does not mix methods inside a test, because no tissue-stage context contains cells from both.
+- The alternatives were weaker. Keeping only the Drop-seq row would report missing data as if it were a result. Dropping ERBB4 would remove a real kinase that is distinct from erbb4a and erbb4b.
+
+**How.** A cell is ERBB4-positive if either row has a count above 0. The mapping record lists the second row in `identifiers.sur2023_additional_rows`, and `code/rtk_nrtk_full_list_causal_strength_analysis.py` reads it. No other kinase in the screen has a second row, so no other result changes. The tests and the unadjusted P < 0.05 rule are the same as before.
+
+**Effect**
+
+| Measure | Before | After |
+|---|---|---|
+| ERBB4 candidate pairs (of 43) | 9 | 40 |
+| ERBB4 screen-positive contexts | 10 | 734 |
+| All candidate pairs (of 3,268) | 3,008 | 3,039 |
+| All screen-positive contexts | 119,300 | 120,024 |
+| KEGG pairs | 32 | 32 |
+| KEGG rate against all other pairs | 2.76-fold | 2.74-fold |
+
+The 10 earlier ERBB4 contexts are unchanged.
+
+**What could change this.** The match between the plain `ERBB4` row and si:ch73-383l1.1 is inferred from row naming, not from a gene ID. If the Daniocell authors say otherwise, remove `sur2023_additional_rows` from the mapping record and rerun with `--only-receptor ERBB4`.
 
 ## How this was checked
 
