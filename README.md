@@ -97,6 +97,8 @@ python code/RTK_NRTK_List_Mapping_From_Multiple_Sources.py
 
 `--no-network` uses local files only. `--refresh` re-downloads the ZFIN cache.
 
+The genes behind the ambiguous `ERBB4` and `ephb3` matrix rows are identified in [docs/Gene_Identity_ERBB4_and_ephb3b.md](docs/Gene_Identity_ERBB4_and_ephb3b.md).
+
 ### Full RTK×NRTK screen
 
 `code/rtk_nrtk_full_list_causal_strength_analysis.py` pairs every mapped RTK with every mapped NRTK and scores each pair in every tissue and stage. The expression lookup is the DanioCell row name on the mapping record.
@@ -248,7 +250,7 @@ The released run used `gpt-4o-mini` on 22–23 July 2026 and produced 2,636 plan
 
 Two things to know when reading the released plans.
 
-- Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b`. `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
+- Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b` (see [docs/Gene_Identity_ERBB4_and_ephb3b.md](docs/Gene_Identity_ERBB4_and_ephb3b.md)). `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
 - The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 239 of the 2,636 plans those counts are higher than the current table gives; the other 2,397 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
 
 ## Supplementary tables
