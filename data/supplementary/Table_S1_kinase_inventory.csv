@@ -77,8 +77,8 @@ ephb6,RTK,EPH family [OT],dre:572411,ephb6,ENSDARG00000057729,ZDB-GENE-100922-51
 erbb2,RTK,EGFR family [OT],dre:386966,erbb2,ENSDARG00000026294,ZDB-GENE-031118-121,verified_multi_source,yes,,1,erbb2
 erbb3a,RTK,EGFR family [OT],dre:386635,erbb3a,ENSDARG00000006202,ZDB-GENE-030916-3,verified_multi_source,yes,,1,erbb3a
 erbb3b,RTK,EGFR family [OT],dre:544664,erbb3b,ENSDARG00000036993,ZDB-GENE-050107-1,verified_multi_source,yes,,1,erbb3b
-ERBB4,RTK,,,ERBB4,,,unresolved,yes,separate Daniocell matrix row; no record of its own in the curated source lists,0,
-erbb4a,RTK,EGFR family [OT],dre:100007677,erbb4a,ENSDARG00000063207,ZDB-GENE-030918-4,verified_multi_source,yes,,2,ERBB4; erbb4a
+ERBB4,RTK,EGFR family [OT],dre:101885162,ERBB4,ENSDARG00000090408,ZDB-GENE-121214-64,resolved_by_annotation,yes,,1,ERBB4
+erbb4a,RTK,EGFR family [OT],dre:100007677,erbb4a,ENSDARG00000063207,ZDB-GENE-030918-4,verified_multi_source,yes,,1,erbb4a
 erbb4b,RTK,EGFR family [OT],dre:569836,erbb4b,ENSDARG00000089536,ZDB-GENE-030918-5,verified_multi_source,yes,,1,erbb4b
 fgfr1a,RTK,FGFR family [OT],dre:30705,fgfr1a,ENSDARG00000011027,ZDB-GENE-980526-255,verified_multi_source,yes,,1,fgfr1a
 fgfr1b,RTK,FGFR family [OT],dre:567905,fgfr1b,ENSDARG00000011190,ZDB-GENE-060503-14,verified_multi_source,yes,,1,fgfr1b

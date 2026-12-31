@@ -267,8 +267,8 @@ Two things to know when reading the released plans.
 python code/Build_Supplementary_Tables.py
 ```
 
-- **Table S1** has one row per mapped kinase (122: 78 RTKs and 44 NRTKs), with its identifiers and whether it was screened (119 were). `exclusion_reason` says why a kinase was not screened, or notes a screened kinase that has no source-list record of its own. `n_source_records` and `source_row_names` trace the 129 rows of `rtk_list.csv` and `nrtk_list.csv` to the mapped kinases.
-- **Table S2** has one row per screen-positive pair, tissue, and stage (119,300 rows), with cell counts, detection probabilities, ΔP, the test used, and its p-value. The values are copied unchanged from the significant table; only the column names differ.
+- **Table S1** has one row per mapped kinase (122: 78 RTKs and 44 NRTKs), with its identifiers and whether it was screened (119 were). `exclusion_reason` says why a kinase was not screened. `sur2023_row_name` gives the main matrix row; for `ERBB4` the screen also reads `ERBB4 (1 of many)`. `n_source_records` and `source_row_names` trace the 129 rows of `rtk_list.csv` and `nrtk_list.csv` to the mapped kinases.
+- **Table S2** has one row per screen-positive pair, tissue, and stage (120,024 rows), with cell counts, detection probabilities, ΔP, the test used, and its p-value. The values are copied unchanged from the significant table; only the column names differ.
 
 ## Check a run against the released tables
 
