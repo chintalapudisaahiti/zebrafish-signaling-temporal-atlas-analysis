@@ -4,7 +4,7 @@ This repository has three parts.
 
 1. **Causal strength.** Within each tissue and developmental stage, ΔP measures how much the chance of detecting an NRTK differs between cells that express an RTK and cells that do not. A significant pair is a candidate for an experiment. It is not proof of a biochemical mechanism.
 2. **KEGG.** Directed RTK→NRTK paths on zebrafish KEGG maps are a positive-control set. The same ΔP calculation is run on those pairs.
-3. **Literature survey.** Each significant pair is checked against the literature, graded for support, and, when unresolved, given a suggested experiment.
+3. **Literature survey.** Each significant pair is checked against the literature, graded for support, and, when unresolved, given a suggested experiment. The suggested experiments are AI-drafted hypotheses for expert review, not evidence.
 
 Run the scripts in `code/`. They read and write the `data/` directory. Commands below are from the repository root.
 
@@ -29,7 +29,8 @@ Copy `code/.env.example` to `code/.env` (or to `.env` at the repository root) be
 
 - `NCBI_EMAIL` is required for PubMed retrieval.
 - `NCBI_API_KEY` is optional.
-- `OPENAI_API_KEY` is required for Stage 3 grading. The default model is `gpt-4o-mini`.
+- `OPENAI_API_KEY` is required for Stage 3 grading and for the experiment plans. The default model is `gpt-4o-mini`.
+- `OPENAI_MODEL` is optional and overrides that default.
 
 Gene mapping also needs network access to ZFIN and Ensembl. `Rscript` and `org.Dr.eg.db` are optional; the mapping still runs if they are absent.
 
@@ -64,7 +65,8 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
 | `data/candidate_pairs.csv` | Released significant summary (26,868 tissue rows) |
 | `data/literature_results.csv` | Released literature survey (3,008 pairs) |
-| `code/outputs/` | Literature-stage files. This directory is gitignored |
+| `data/experiment_plans/` | Released experiment plans for the 2,636 literature-unresolved pairs |
+| `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
 `candidate_pairs.csv` has one row per NRTK, RTK, and tissue, with the significant stages in `stages`. `literature_results.csv` has one row per pair.
 
@@ -213,12 +215,42 @@ python code/Literature_Analysis_for_RTK_NRTK_Causality.py --limit 20
 
 `--resume` continues a stage from its checkpoint. `--overwrite` starts that stage over. `--limit` is useful for a short check before a full run.
 
+## 4. Experiment plans for unresolved pairs
+
+`code/Suggest_Experiments_for_Novel_Candidates.py` takes the pairs the survey marked `novel`, attaches their significant tissues and stages, and asks a model to propose validation experiments for each one. The unit is one RTK→NRTK pair, not one protocol per tissue. Each plan holds a hypothesis, recommended contexts, two to four experiments, an overall recommendation, and risks and confounders.
+
+These plans are AI-drafted hypotheses. They are suggestions for an expert to review, not evidence, and not a claim that the relationship is real. No plan was checked at the bench.
+
+| | |
+|--|--|
+| Input | `code/outputs/final/survey_results.json` (novelty), `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant_summary.csv`, `full_list_causal_strength_significant.csv`, `code/.env` |
+| Output | `code/outputs/suggested_experiments/novel_experiment_suggestions.{jsonl,json,csv}` and `run_progress.json`. `data/experiment_plans/` holds the released JSON and CSV |
+
+```bash
+python code/Suggest_Experiments_for_Novel_Candidates.py
+python code/Suggest_Experiments_for_Novel_Candidates.py --limit 5
+python code/Suggest_Experiments_for_Novel_Candidates.py --overwrite
+```
+
+Resume is the default; the run checkpoints to the JSONL after every pair. `--overwrite` starts over. `--limit` is useful for a short check. `--rtk` and `--nrtk` restrict the run to one symbol.
+
+`survey_results.json` is written by the literature survey final stage and is not in this repository, so run that stage first. `--assume-novel` treats every pair in the significant summary as novel instead, which is a different and much larger candidate set.
+
+The released run used `gpt-4o-mini` on 22–23 July 2026 and produced 2,636 plans, one per literature-unresolved pair, holding 5,871 experiments in total. The CSV has one row per experiment and the JSON one record per pair.
+
+Two things to know when reading the released plans.
+
+- Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b`. `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
+- The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 239 of the 2,636 plans those counts are higher than the current table gives; the other 2,397 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
+
 ## Check a run against the released tables
 
 | Check | Released value |
 |-------|----------------|
 | `data/candidate_pairs.csv` | 26,868 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
 | `data/literature_results.csv` | 3,008 data rows |
+| `data/experiment_plans/novel_experiment_suggestions.json` | 2,636 plans |
+| `data/experiment_plans/novel_experiment_suggestions.csv` | 5,871 data rows, one per experiment |
 | `data/rtk_list.csv` / `data/nrtk_list.csv` | 82 and 47 data rows |
 | `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` | 41 flow pairs; 4 pathway IDs |
 | `data/pathway_json/` | 195 JSON maps |
