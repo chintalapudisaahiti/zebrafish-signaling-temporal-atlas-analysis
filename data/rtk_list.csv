@@ -35,7 +35,7 @@ ephb6,RTK,EPH family [OT],dre:572411,ephb6,ENSDARG00000057729,ZDB-GENE-100922-51
 erbb2,RTK,EGFR family [OT],dre:386966,erbb2,ENSDARG00000026294,ZDB-GENE-031118-121,verified_multi_source
 erbb3a,RTK,EGFR family [OT],dre:386635,erbb3a,ENSDARG00000006202,ZDB-GENE-030916-3,verified_multi_source
 erbb3b,RTK,EGFR family [OT],dre:544664,erbb3b,ENSDARG00000036993,ZDB-GENE-050107-1,verified_multi_source
-erbb4a,RTK,,,ERBB4,ENSDARG00000063207,ZDB-GENE-030918-4,verified_multi_source
+ERBB4,RTK,EGFR family [OT],dre:101885162,ERBB4,ENSDARG00000090408,ZDB-GENE-121214-64,resolved_by_annotation
 erbb4a,RTK,EGFR family [OT],dre:100007677,erbb4a,ENSDARG00000063207,ZDB-GENE-030918-4,verified_multi_source
 erbb4b,RTK,EGFR family [OT],dre:569836,erbb4b,ENSDARG00000089536,ZDB-GENE-030918-5,verified_multi_source
 fgfr1a,RTK,FGFR family [OT],dre:30705,fgfr1a,ENSDARG00000011027,ZDB-GENE-980526-255,verified_multi_source
