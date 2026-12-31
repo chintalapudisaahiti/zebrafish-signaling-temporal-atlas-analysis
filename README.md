@@ -191,6 +191,12 @@ python code/KEGG_Enrichment_and_Same_Kinase_Comparison.py
 
 KEGG pairs are enriched over the rest of the screen. They are not significantly enriched over other pairings of the same kinases, so the screen recovers known pairs but does not show that it separates them from those pairings.
 
+`code/KEGG_Random_Set_Permutation_Test.py` reads `kegg_comparison_pair_counts.csv` and compares the KEGG pairs with 10,000 random sets of 32 pairs drawn from all 3,268 (seed 20261208, standard library only). No random set reaches the KEGG rate (random-set mean 3.65%, permutation *P* = 0.00010). It writes one row per random set to `kegg_random_set_permutation.csv` in the same folder.
+
+```bash
+python code/KEGG_Random_Set_Permutation_Test.py
+```
+
 ## 3. Literature survey
 
 `code/Literature_Analysis_for_RTK_NRTK_Causality.py` reads the full-list significant summary and keeps pairs that were significant in at least one tissue.
