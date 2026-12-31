@@ -13,7 +13,7 @@ The same ΔP / significance engine (`danio_cell_causal_strength_core.py`) is app
 | Analysis | Pair source | Script | Output folder |
 |----------|-------------|--------|---------------|
 | **KEGG-validated** | 41 RTK→NRTK flow pairs on zebrafish KEGG maps | `RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py` | `Data/rtk_nrtk_kegg_flow_pairs_causal_strength/` |
-| **Full list** | Every mapped RTK × every mapped NRTK (83 × 47 gene records) | `rtk_nrtk_full_list_causal_strength_analysis.py` | `Data/rtk_nrtk_full_list_causal_strength/` |
+| **Full list** | Every mapped RTK × every mapped NRTK (78 × 44 gene records) | `rtk_nrtk_full_list_causal_strength_analysis.py` | `Data/rtk_nrtk_full_list_causal_strength/` |
 
 The **full-list** significant summary is the source of truth for the literature survey. The **KEGG** analysis asks whether map-validated edges are also co-expressed in DanioCell. Headline counts are in **Results** below.
 
@@ -28,7 +28,7 @@ The **full-list** significant summary is the source of truth for the literature 
 | `GSE223922_Sur2023_counts_cols_cells.txt` | Cell barcodes |
 | `GSE223922_Sur2023_metadata.tsv` | Tissue (`tissue.name`) and developmental stage |
 
-**Gene lookup** uses DanioCell / Sur2023 symbols (`egfra`, `src`), not KEGG IDs. The full-list analysis prefers `identifiers.sur2023_row_name` from `Data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, then the canonical symbol. Case-insensitive match is allowed; parenthetical suffixes are stripped if needed. Pairs whose symbols are absent from the matrix are skipped (documented examples: `ackc`, `epha5`, `epha10`, `ephb3b`).
+**Gene lookup** uses DanioCell / Sur2023 symbols (`egfra`, `src`), not KEGG IDs. The full-list analysis prefers `identifiers.sur2023_row_name` from `Data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, then the canonical symbol. Case-insensitive match is allowed; parenthetical suffixes are stripped if needed. Pairs whose symbols are absent from the matrix are skipped (`ackc`, `epha5`, `epha10`).
 
 ---
 
@@ -158,26 +158,26 @@ Counts below are from the production CSVs in `Data/rtk_nrtk_full_list_causal_str
 
 ### Full RTK × NRTK screen (discovery set)
 
-Gene inventory is from `rtk_nrtk_gene_mapping.json`. After lookup in the Sur2023 matrix, duplicate mapping records collapse to unique DanioCell symbols, so the analysis table is a **76 × 43** cartesian product (not 83 × 47).
+Gene inventory is from `rtk_nrtk_gene_mapping.json`. Three records have no row in the Sur2023 matrix, so the analysis table is a **76 × 43** cartesian product (not 78 × 44). Each pair × tissue × stage appears once.
 
 | Statistic | Count | Notes |
 |-----------|------:|-------|
-| Mapping gene records | 130 | 83 RTK + 47 NRTK |
-| Mapping records with a Sur2023 row name | 126 | 80 RTK + 46 NRTK |
-| Unresolved mapping records | 3 | 2 RTK + 1 NRTK (`mapping_status`) |
-| Cartesian mapping-record pairs | 3,901 | 83 × 47 |
+| Mapping gene records | 122 | 78 RTK + 44 NRTK |
+| Mapping records with a Sur2023 row name | 119 | 76 RTK + 43 NRTK |
+| Unresolved mapping records | 4 | 3 RTK + 1 NRTK (`mapping_status`); `ERBB4` is unresolved but has a matrix row |
+| Cartesian mapping-record pairs | 3,432 | 78 × 44 |
 | **RTKs analyzed** (unique Sur2023 symbols) | **76** | Present in the full result CSV |
 | **NRTKs analyzed** | **43** | Present in the full result CSV |
 | **Pairs analyzed** | **3,268** | 76 × 43 unique RTK→NRTK |
 | Tissues | 20 | DanioCell `tissue.name` |
 | Developmental stages | 63 | Integer stage labels in metadata |
-| Stratum rows (pair × tissue × stage) | 3,680,000 | Full CSV |
-| Invalid 2×2 (empty receptor arm) | 1,486,628 | `InvalidMargin(no_2x2)` → relation O |
-| Fisher exact used | 2,078,027 | Small-sample routing |
-| Two-proportion *z* used | 115,345 | Large-sample routing |
-| **Significant strata** | **135,351** | 3.68% of all stratum rows |
-|  positive (P) | 132,180 | 97.7% of significant strata |
-|  negative (N) | 3,171 | 2.3% of significant strata |
+| Stratum rows (pair × tissue × stage) | 3,268,000 | Full CSV; 3,268 pairs × 1,000 populated tissue × stage bins |
+| Invalid 2×2 (empty receptor arm) | 1,309,866 | `InvalidMargin(no_2x2)` → relation O |
+| Fisher exact used | 1,857,805 | Small-sample routing |
+| Two-proportion *z* used | 100,329 | Large-sample routing |
+| **Significant strata** | **119,300** | 3.65% of all stratum rows |
+|  positive (P) | 116,323 | 97.5% of significant strata |
+|  negative (N) | 2,977 | 2.5% of significant strata |
 | **Pairs with ≥1 significant stratum** | **3,008** | **92.0%** of 3,268 analyzed |
 | Pairs with no significant stratum | 260 | 8.0% of analyzed |
 | Significant pairs that are P-only | 2,205 | Significant strata all positive |
@@ -188,7 +188,7 @@ Gene inventory is from `rtk_nrtk_gene_mapping.json`. After lookup in the Sur2023
 
 **Takeaway.** Almost every analyzed pair is significant in at least one tissue/stage. Most significant strata are **positive** ΔP. A minority of pairs (793) flip sign across contexts; purely negative pairs are rare (10).
 
-Skipped / non-analyzed symbols include mapping entries that never resolve in the matrix (documented examples: `ackc`, `epha5`, `epha10`, `ephb3b`) plus mapping records that share a Sur2023 row with another entry.
+Skipped symbols are the mapping entries with no row in the matrix: `ackc`, `epha5`, and `epha10`. `ephb3b` is analyzed under its matrix row name, `ephb3`.
 
 Tissues in the significant summary: axial, blastomeres, cephalic, endoderm, epidermis, eye, fin, glial, hematopoietic, ionocytes, mesenchyme, mural, muscle, neural, otic, periderm, pgc, pigment, pronephros, taste.
 
@@ -224,9 +224,9 @@ Compiled KEGG list = **41 pathway-instance** pairs on **4** maps. Several gene p
 | NRTKs analyzed | 43 | 5 |
 | Unique pairs analyzed | 3,268 | 32 (41 map instances) |
 | Unique pairs with ≥1 significant stratum | 3,008 (92.0%) | 32 (100%) |
-| Significant strata | 135,351 | 3,966 |
+| Significant strata | 119,300 | 3,966 |
 | Share of strata that are significant | 3.7% | 9.7% |
-| Share of significant strata that are P | 97.7% | 95.1% |
+| Share of significant strata that are P | 97.5% | 95.1% |
 | Summary rows (pair × tissue) | 26,868 | 455 |
 | Tissues / stages | 20 / 63 | 20 / 63 |
 

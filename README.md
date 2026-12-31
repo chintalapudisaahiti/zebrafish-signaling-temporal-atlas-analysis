@@ -60,7 +60,7 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 | `data/RTK_NRTK_Gene_Mapping_Inputs/` | Seed list used by the mapping script |
 | `data/rtk_nrtk_full_list_causal_strength/` | Full RTK×NRTK ΔP tables |
 | `data/rtk_nrtk_kegg_flow_pairs_causal_strength/` | ΔP tables for KEGG flow pairs |
-| `data/rtk_list.csv` | Released RTK table (83 rows) |
+| `data/rtk_list.csv` | Released RTK table (82 rows) |
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
 | `data/candidate_pairs.csv` | Released significant summary (26,868 tissue rows) |
 | `data/literature_results.csv` | Released literature survey (3,008 pairs) |
@@ -168,6 +168,26 @@ python code/RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py
 python code/RTK_NRTK_KEGG_Pathway_Flow_Pairs_Causal_Strength_Analysis.py --overwrite
 ```
 
+### Compare the KEGG pairs with other pairs
+
+`code/KEGG_Enrichment_and_Same_Kinase_Comparison.py` counts the significant tissue and stage contexts of each pair, then compares the 32 unique KEGG pairs with (1) all other pairs in the screen and (2) the 18 other pairings of the same 10 RTKs and 5 NRTKs. It uses a one-sided Mann-Whitney *U* test. It does not need the count matrix.
+
+| | |
+|--|--|
+| Input | `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant.csv`, `data/KEGG_pathways_filtered_RTK_NRTK/RTK_NRTK_KEGG_Flow_Pairs_Compiled.json`, `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, `data/daniocell/GSE223922_Sur2023_metadata.tsv` |
+| Output | `data/rtk_nrtk_kegg_flow_pairs_causal_strength/kegg_comparison_pair_counts.csv` (one row per pair), `kegg_comparison_summary.csv` (one row per comparison) |
+
+```bash
+python code/KEGG_Enrichment_and_Same_Kinase_Comparison.py
+```
+
+| Comparison | KEGG pairs | Comparison pairs | Fold | *P* |
+|--|--|--|--|--|
+| All other pairs (3,236) | 9.9% of contexts, median 87.5 | 3.6%, median 17 | 2.8 | 7.8 × 10⁻¹² |
+| Same kinases, not a KEGG pair (18) | 9.9% of contexts, median 87.5 | 8.8%, median 74.5 | 1.1 | 0.18 |
+
+KEGG pairs are enriched over the rest of the screen. They are not significantly enriched over other pairings of the same kinases, so the screen recovers known pairs but does not show that it separates them from those pairings.
+
 ## 3. Literature survey
 
 `code/Literature_Analysis_for_RTK_NRTK_Causality.py` reads the full-list significant summary and keeps pairs that were significant in at least one tissue.
@@ -199,6 +219,6 @@ python code/Literature_Analysis_for_RTK_NRTK_Causality.py --limit 20
 |-------|----------------|
 | `data/candidate_pairs.csv` | 26,868 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
 | `data/literature_results.csv` | 3,008 data rows |
-| `data/rtk_list.csv` / `data/nrtk_list.csv` | 83 and 47 data rows |
+| `data/rtk_list.csv` / `data/nrtk_list.csv` | 82 and 47 data rows |
 | `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` | 41 flow pairs; 4 pathway IDs |
 | `data/pathway_json/` | 195 JSON maps |
