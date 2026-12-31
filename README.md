@@ -67,6 +67,7 @@ Two count rows are two genes. The mapping does not merge symbols that hit differ
 | `data/literature_results.csv` | Released literature survey (3,008 pairs) |
 | `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,512 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
 | `data/experiment_plans/` | Released experiment plans for the 2,636 literature-unresolved pairs |
+| `data/supplementary/` | Supplementary Tables S1 and S2 |
 | `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
 `candidate_pairs.csv` has one row per NRTK, RTK, and tissue, with the significant stages in `stages`. `literature_results.csv` has one row per pair.
@@ -249,6 +250,22 @@ Two things to know when reading the released plans.
 
 - Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b`. `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
 - The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 239 of the 2,636 plans those counts are higher than the current table gives; the other 2,397 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
+
+## Supplementary tables
+
+`code/Build_Supplementary_Tables.py` builds both tables from the released data. It uses only the Python standard library.
+
+| | |
+|--|--|
+| Input | `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, `data/rtk_list.csv`, `data/nrtk_list.csv`, `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant.csv` |
+| Output | `data/supplementary/Table_S1_kinase_inventory.csv`, `data/supplementary/Table_S2_screen_positive_contexts.csv` |
+
+```bash
+python code/Build_Supplementary_Tables.py
+```
+
+- **Table S1** has one row per mapped kinase (122: 78 RTKs and 44 NRTKs), with its identifiers and whether it was screened (119 were). `exclusion_reason` says why a kinase was not screened, or notes a screened kinase that has no source-list record of its own. `n_source_records` and `source_row_names` trace the 129 rows of `rtk_list.csv` and `nrtk_list.csv` to the mapped kinases.
+- **Table S2** has one row per screen-positive pair, tissue, and stage (119,300 rows), with cell counts, detection probabilities, ΔP, the test used, and its p-value. The values are copied unchanged from the significant table; only the column names differ.
 
 ## Check a run against the released tables
 

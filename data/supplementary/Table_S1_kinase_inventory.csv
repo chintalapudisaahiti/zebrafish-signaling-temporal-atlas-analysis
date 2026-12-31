@@ -1,0 +1,123 @@
+canonical_symbol,gene_class,family,kegg_gene_id,sur2023_row_name,ensembl_gene_id,zfin_id,mapping_status,screened,exclusion_reason,n_source_records,source_row_names
+abl1,NRTK,ABL family,dre:100000720,abl1,ENSDARG00000035187,ZDB-GENE-100812-9,verified_multi_source,yes,,1,abl1
+abl2,NRTK,ABL family,dre:570636,abl2,ENSDARG00000013841,ZDB-GENE-020809-2,verified_multi_source,yes,,1,abl2
+ackc,NRTK,,,,,,unresolved,no,no Daniocell matrix row,1,
+blk,NRTK,SRC family,dre:567764,blk,ENSDARG00000007783,ZDB-GENE-040724-106,verified_multi_source,yes,,1,blk
+btk,NRTK,TEC family,dre:568653,btk,ENSDARG00000004433,ZDB-GENE-070531-1,verified_multi_source,yes,,1,btk
+csk,NRTK,CSK family,dre:556454,csk,ENSDARG00000067996,ZDB-GENE-061103-493,verified_multi_source,yes,,3,csk
+cskl,NRTK,CSK family,dre:101887133,cskl,,,verified_multi_source,yes,,1,cskl
+fer,NRTK,FES family,dre:565199,fer,ENSDARG00000012196,ZDB-GENE-060526-234,verified_multi_source,yes,,1,fer
+fes,NRTK,FES family,dre:566739,fes,ENSDARG00000011449,ZDB-GENE-100812-10,verified_multi_source,yes,,1,fes
+frk,NRTK,SRC family,dre:567549,frk,ENSDARG00000027807,ZDB-GENE-110411-7,verified_multi_source,yes,,1,frk
+fyna,NRTK,SRC family,dre:373872,fyna,ENSDARG00000011370,ZDB-GENE-030903-5,verified_multi_source,yes,,1,fyna
+fynb,NRTK,SRC family,dre:574422,fynb,ENSDARG00000025319,ZDB-GENE-050706-89,verified_multi_source,yes,,1,fynb
+hck,NRTK,SRC family,dre:101885596,hck,ENSDARG00000058647,ZDB-GENE-090313-72,verified_multi_source,yes,,1,hck
+itk,NRTK,TEC family,dre:798906,itk,ENSDARG00000017565,ZDB-GENE-990415-261,verified_multi_source,yes,,1,itk
+jak1,NRTK,JAK family [OT],dre:30280,jak1,ENSDARG00000020625,ZDB-GENE-980526-142,verified_multi_source,yes,,1,jak1
+jak2a,NRTK,JAK family [OT],dre:30307,jak2a,ENSDARG00000104808,ZDB-GENE-980526-481,verified_multi_source,yes,,1,jak2a
+jak2b,NRTK,JAK family [OT],dre:30298,jak2b,ENSDARG00000018882,ZDB-GENE-980526-123,verified_multi_source,yes,,1,jak2b
+jak3,NRTK,JAK family [OT],dre:561370,jak3,ENSDARG00000010252,ZDB-GENE-070725-4,verified_multi_source,yes,,1,jak3
+lck,NRTK,SRC family,dre:414333,lck,ENSDARG00000102525,ZDB-GENE-040617-1,verified_multi_source,yes,,1,lck
+lyn,NRTK,SRC family,dre:447804,lyn,ENSDARG00000067916,ZDB-GENE-040912-7,verified_multi_source,yes,,1,lyn
+matk,NRTK,CSK family,dre:567405,matk,ENSDARG00000074670,ZDB-GENE-070705-183,verified_multi_source,yes,,1,matk
+pkdcca,NRTK,Other,dre:559418,pkdcca,ENSDARG00000035161,ZDB-GENE-081107-30,verified_multi_source,yes,,1,pkdcca
+pkdccb,NRTK,Other,dre:565254,pkdccb,ENSDARG00000038235,ZDB-GENE-130530-599,verified_multi_source,yes,,1,pkdccb
+ptk2aa,NRTK,FAK family,dre:386705,ptk2aa,ENSDARG00000100456,ZDB-GENE-031114-5,verified_multi_source,yes,,1,ptk2aa
+ptk2ab,NRTK,FAK family,dre:142986,ptk2ab,ENSDARG00000004672,ZDB-GENE-020114-1,verified_multi_source,yes,,1,ptk2ab
+ptk2ba,NRTK,FAK family,dre:557258,ptk2ba,ENSDARG00000022841,ZDB-GENE-080207-1,verified_multi_source,yes,,1,ptk2ba
+ptk2bb,NRTK,FAK family,dre:245950,ptk2bb,ENSDARG00000039577,ZDB-GENE-020507-1,verified_multi_source,yes,,1,ptk2bb
+ptk6a,NRTK,SRC family,dre:555232,ptk6a,ENSDARG00000017947,ZDB-GENE-081105-117,verified_multi_source,yes,,1,ptk6a
+ptk6b,NRTK,SRC family,dre:767734,ptk6b,ENSDARG00000059956,ZDB-GENE-060929-1150,verified_multi_source,yes,,1,ptk6b
+si:ch73-340m8.2,NRTK,,,si:ch73-340m8.2,ENSDARG00000040258,ZDB-GENE-110411-209,verified_multi_source,yes,,1,si:ch73-340m8.2
+src,NRTK,SRC family,dre:325084,src,ENSDARG00000008107,ZDB-GENE-030131-3809,verified_multi_source,yes,,1,src
+srms,NRTK,SRC family,dre:100192213,SRMS,ENSDARG00000077783,ZDB-GENE-081022-95,verified_multi_source,yes,,1,SRMS
+styk1a,NRTK,Other,dre:101886109,styk1a,ENSDARG00000070950,ZDB-GENE-060503-428,verified_multi_source,yes,,1,styk1a
+styk1b,NRTK,Other,dre:324714,styk1b,ENSDARG00000041947,ZDB-GENE-030131-3435,verified_multi_source,yes,,1,styk1b
+syk,NRTK,SYK family,dre:405769,syk,ENSDARG00000008186,ZDB-GENE-040702-3,verified_multi_source,yes,,1,syk
+tec,NRTK,TEC family,dre:571588,tec,ENSDARG00000098477,ZDB-GENE-030131-7499,verified_multi_source,yes,,1,tec
+tnk1,NRTK,ACK family,dre:565029,tnk1,ENSDARG00000069433,ZDB-GENE-030131-7427,verified_multi_source,yes,,1,tnk1
+tnk2a,NRTK,ACK family,dre:100148041,tnk2a,ENSDARG00000090646,ZDB-GENE-091118-85,verified_multi_source,yes,,1,tnk2a
+tnk2b,NRTK,ACK family,dre:559119,tnk2b,ENSDARG00000104409,ZDB-GENE-110411-165,verified_multi_source,yes,,2,tnk2b
+txk,NRTK,TEC family,dre:100534735,txk,ENSDARG00000015068,ZDB-GENE-130530-553,verified_multi_source,yes,,1,txk
+tyk2,NRTK,JAK family [OT],dre:100536675,tyk2,ENSDARG00000020326,ZDB-GENE-071116-4,verified_multi_source,yes,,1,tyk2
+yes1,NRTK,SRC family,dre:407620,yes1,ENSDARG00000005941,ZDB-GENE-050126-1,verified_multi_source,yes,,1,yes1
+yrk,NRTK,SRC family,dre:337571,yrk,ENSDARG00000004378,ZDB-GENE-030131-9517,verified_multi_source,yes,,1,yrk
+zap70,NRTK,SYK family,dre:553615,zap70,ENSDARG00000015752,ZDB-GENE-050522-257,verified_multi_source,yes,,1,zap70
+aatka,RTK,LMR family [OT],dre:100004850,aatka,ENSDARG00000078222,ZDB-GENE-100812-4,verified_multi_source,yes,,1,aatka
+aatkb,RTK,LMR family [OT],dre:555739,aatkb,ENSDARG00000104442,ZDB-GENE-100812-6,verified_multi_source,yes,,1,aatkb
+alk,RTK,ALK family,dre:563509,alk,ENSDARG00000095833,ZDB-GENE-031027-1,verified_multi_source,yes,,1,alk
+axl,RTK,AXL family,dre:100330721,AXL,ENSDARG00000112045,ZDB-GENE-100812-8,verified_multi_source,yes,,3,AXL
+csf1ra,RTK,PDGFR family [OT],dre:64274,csf1ra,ENSDARG00000102986,ZDB-GENE-001205-1,verified_multi_source,yes,,1,csf1ra
+csf1rb,RTK,PDGFR family [OT],dre:568405,csf1rb,ENSDARG00000053624,ZDB-GENE-091118-1,verified_multi_source,yes,,1,csf1rb
+ddr1,RTK,DDR family,dre:100007346,ddr1,ENSDARG00000078523,ZDB-GENE-060323-2,verified_multi_source,yes,,1,ddr1
+ddr2a,RTK,DDR family,dre:556380,ddr2a,ENSDARG00000100693,ZDB-GENE-090316-2,verified_multi_source,yes,,1,ddr2a
+ddr2b,RTK,DDR family,dre:559428,ddr2b,ENSDARG00000058695,ZDB-GENE-060503-361,verified_multi_source,yes,,1,ddr2b
+ddr2l,RTK,DDR family,dre:565333,ddr2l,ENSDARG00000103830,ZDB-GENE-041210-162,verified_multi_source,yes,,1,ddr2l
+egfra,RTK,EGFR family [OT],dre:378478,egfra,ENSDARG00000013847,ZDB-GENE-030918-1,verified_multi_source,yes,,1,egfra
+ek1,RTK,EPH family [OT],dre:30311,ek1,ENSDARG00000020080,ZDB-GENE-990415-58,verified_multi_source,yes,,1,ek1
+epha10,RTK,EPH family [OT],dre:100329589,,,,unresolved,no,no Daniocell matrix row,1,
+epha2a,RTK,EPH family [OT],dre:30689,epha2a,ENSDARG00000017354,ZDB-GENE-990415-63,verified_multi_source,yes,,1,epha2a
+epha2b,RTK,EPH family [OT],dre:568718,epha2b,ENSDARG00000022727,ZDB-GENE-030219-187,verified_multi_source,yes,,1,epha2b
+epha3,RTK,EPH family [OT],dre:795902,epha3,ENSDARG00000039373,ZDB-GENE-010724-10,verified_multi_source,yes,,1,epha3
+epha4a,RTK,EPH family [OT],dre:64271,epha4a,ENSDARG00000054454,ZDB-GENE-001207-7,verified_multi_source,yes,,1,epha4a
+epha4b,RTK,EPH family [OT],dre:64270,epha4b,ENSDARG00000011600,ZDB-GENE-030826-6,verified_multi_source,yes,,1,epha4b
+epha4l,RTK,EPH family [OT],dre:30687,epha4l,ENSDARG00000010767,ZDB-GENE-990415-61,verified_multi_source,yes,,1,epha4l
+epha5,RTK,EPH family [OT],dre:797595,,,,unresolved,no,no Daniocell matrix row,1,
+epha6,RTK,EPH family [OT],dre:100005538,epha6,ENSDARG00000022971,ZDB-GENE-090311-43,verified_multi_source,yes,,1,epha6
+epha7,RTK,EPH family [OT],dre:562195,epha7,ENSDARG00000004635,ZDB-GENE-030131-3745,verified_multi_source,yes,,1,epha7
+epha8,RTK,EPH family [OT],dre:570677,epha8,ENSDARG00000023609,ZDB-GENE-041014-269,verified_multi_source,yes,,1,epha8
+ephb1,RTK,EPH family [OT],dre:100333537,ephb1,ENSDARG00000076757,ZDB-GENE-070912-219,verified_multi_source,yes,,1,ephb1
+ephb2a,RTK,EPH family [OT],dre:562176,ephb2a,ENSDARG00000037373,ZDB-GENE-070713-2,verified_multi_source,yes,,1,ephb2a
+ephb2b,RTK,EPH family [OT],dre:554232,ephb2b,ENSDARG00000021539,ZDB-GENE-050522-415,verified_multi_source,yes,,1,ephb2b
+ephb3a,RTK,EPH family [OT],dre:30313,ephb3a,ENSDARG00000031548,ZDB-GENE-990415-60,verified_multi_source,yes,,1,ephb3a
+ephb3b,RTK,EPH family [OT],dre:108181204,ephb3,ENSDARG00000103576,ZDB-GENE-100811-1,verified_multi_source,yes,,1,ephb3
+ephb4a,RTK,EPH family [OT],dre:30688,ephb4a,ENSDARG00000100725,ZDB-GENE-990415-62,verified_multi_source,yes,,1,ephb4a
+ephb4b,RTK,EPH family [OT],dre:30691,ephb4b,ENSDARG00000027112,ZDB-GENE-990415-65,verified_multi_source,yes,,1,ephb4b
+ephb6,RTK,EPH family [OT],dre:572411,ephb6,ENSDARG00000057729,ZDB-GENE-100922-51,verified_multi_source,yes,,1,ephb6
+erbb2,RTK,EGFR family [OT],dre:386966,erbb2,ENSDARG00000026294,ZDB-GENE-031118-121,verified_multi_source,yes,,1,erbb2
+erbb3a,RTK,EGFR family [OT],dre:386635,erbb3a,ENSDARG00000006202,ZDB-GENE-030916-3,verified_multi_source,yes,,1,erbb3a
+erbb3b,RTK,EGFR family [OT],dre:544664,erbb3b,ENSDARG00000036993,ZDB-GENE-050107-1,verified_multi_source,yes,,1,erbb3b
+ERBB4,RTK,,,ERBB4,,,unresolved,yes,separate Daniocell matrix row; no record of its own in the curated source lists,0,
+erbb4a,RTK,EGFR family [OT],dre:100007677,erbb4a,ENSDARG00000063207,ZDB-GENE-030918-4,verified_multi_source,yes,,2,ERBB4; erbb4a
+erbb4b,RTK,EGFR family [OT],dre:569836,erbb4b,ENSDARG00000089536,ZDB-GENE-030918-5,verified_multi_source,yes,,1,erbb4b
+fgfr1a,RTK,FGFR family [OT],dre:30705,fgfr1a,ENSDARG00000011027,ZDB-GENE-980526-255,verified_multi_source,yes,,1,fgfr1a
+fgfr1b,RTK,FGFR family [OT],dre:567905,fgfr1b,ENSDARG00000011190,ZDB-GENE-060503-14,verified_multi_source,yes,,1,fgfr1b
+fgfr1bl,RTK,FGFR family [OT],dre:569566,fgfr1bl,ENSDARG00000104015,ZDB-GENE-091204-406,verified_multi_source,yes,,1,fgfr1bl
+fgfr2,RTK,FGFR family [OT],dre:352940,fgfr2,ENSDARG00000058115,ZDB-GENE-030323-1,verified_multi_source,yes,,1,fgfr2
+fgfr3,RTK,FGFR family [OT],dre:58129,fgfr3,ENSDARG00000004782,ZDB-GENE-000816-1,verified_multi_source,yes,,1,fgfr3
+fgfr4,RTK,FGFR family [OT],dre:100000160,fgfr4,ENSDARG00000069105,ZDB-GENE-980526-488,verified_multi_source,yes,,1,fgfr4
+flt1,RTK,,,flt1,ENSDARG00000019371,ZDB-GENE-050407-1,verified_multi_source,yes,,1,flt1
+flt3,RTK,,,flt3,ENSDARG00000058503,ZDB-GENE-050114-4,verified_multi_source,yes,,1,flt3
+flt4,RTK,VEGFR family [OT],dre:30121,flt4,ENSDARG00000104453,ZDB-GENE-980526-326,verified_multi_source,yes,,1,flt4
+igf1ra,RTK,INSR family [OT],dre:245701,igf1ra,ENSDARG00000027423,ZDB-GENE-020503-1,verified_multi_source,yes,,1,igf1ra
+igf1rb,RTK,INSR family [OT],dre:245702,igf1rb,ENSDARG00000034434,ZDB-GENE-020503-2,verified_multi_source,yes,,1,igf1rb
+insra,RTK,INSR family [OT],dre:245699,insra,ENSDARG00000011948,ZDB-GENE-020503-3,verified_multi_source,yes,,1,insra
+insrb,RTK,INSR family [OT],dre:245700,insrb,ENSDARG00000071524,ZDB-GENE-020503-4,verified_multi_source,yes,,1,insrb
+kdr,RTK,VEGFR family [OT],dre:554230,kdr,ENSDARG00000017321,ZDB-GENE-041001-112,verified_multi_source,yes,,1,kdr
+kdrl,RTK,VEGFR family [OT],dre:796537,kdrl,ENSDARG00000105215,ZDB-GENE-000705-1,verified_multi_source,yes,,1,kdrl
+kita,RTK,PDGFR family [OT],dre:30256,kita,ENSDARG00000043317,ZDB-GENE-980526-464,verified_multi_source,yes,,1,kita
+kitb,RTK,PDGFR family [OT],dre:497629,kitb,ENSDARG00000056133,ZDB-GENE-050916-2,verified_multi_source,yes,,1,kitb
+lmtk2,RTK,LMR family [OT],dre:564666,lmtk2,ENSDARG00000076324,ZDB-GENE-100812-11,verified_multi_source,yes,,1,lmtk2
+ltk,RTK,ALK family,dre:564470,ltk,ENSDARG00000042861,ZDB-GENE-030616-115,verified_multi_source,yes,,1,ltk
+mertka,RTK,AXL family,dre:100322133,mertka,ENSDARG00000074695,ZDB-GENE-081107-1,verified_multi_source,yes,,2,mertka
+met,RTK,MET family,dre:100150664,met,ENSDARG00000070903,ZDB-GENE-041014-1,verified_multi_source,yes,,1,met
+mst1ra,RTK,MET family,dre:100002448,mst1ra,ENSDARG00000060235,ZDB-GENE-071218-2,verified_multi_source,yes,,1,mst1ra
+mst1rb,RTK,MET family,dre:100134855,mst1rb,ENSDARG00000004871,ZDB-GENE-071218-3,verified_multi_source,yes,,1,mst1rb
+musk,RTK,MUSK family,dre:334526,musk,ENSDARG00000098764,ZDB-GENE-030131-6458,verified_multi_source,yes,,1,musk
+ntrk1,RTK,TRK family [OT],dre:30546,ntrk1,ENSDARG00000004586,ZDB-GENE-980526-118,verified_multi_source,yes,,1,ntrk1
+ntrk2a,RTK,TRK family [OT],dre:65090,ntrk2a,ENSDARG00000059897,ZDB-GENE-010126-1,verified_multi_source,yes,,1,ntrk2a
+ntrk2b,RTK,TRK family [OT],dre:570240,ntrk2b,ENSDARG00000098511,ZDB-GENE-010126-2,verified_multi_source,yes,,1,ntrk2b
+ntrk3a,RTK,TRK family [OT],dre:568668,ntrk3a,ENSDARG00000077228,ZDB-GENE-010126-3,verified_multi_source,yes,,1,ntrk3a
+ntrk3b,RTK,TRK family [OT],dre:798577,ntrk3b,ENSDARG00000086214,ZDB-GENE-010126-4,verified_multi_source,yes,,1,ntrk3b
+pdgfra,RTK,PDGFR family [OT],dre:386856,pdgfra,ENSDARG00000070494,ZDB-GENE-990415-208,verified_multi_source,yes,,1,pdgfra
+pdgfrb,RTK,PDGFR family [OT],dre:559529,pdgfrb,ENSDARG00000100897,ZDB-GENE-030805-2,verified_multi_source,yes,,1,pdgfrb
+ptk7a,RTK,,,ptk7a,ENSDARG00000011863,ZDB-GENE-050522-216,verified_multi_source,yes,,1,ptk7a
+ret,RTK,RET family,dre:30512,ret,ENSDARG00000055305,ZDB-GENE-980526-307,verified_multi_source,yes,,1,ret
+ror1,RTK,ROR family,dre:568282,ror1,ENSDARG00000015176,ZDB-GENE-030131-6104,verified_multi_source,yes,,1,ror1
+ror2,RTK,ROR family,dre:561183,ror2,ENSDARG00000076227,ZDB-GENE-060427-5,verified_multi_source,yes,,1,ror2
+ros1,RTK,ROS family,dre:245951,ros1,ENSDARG00000087197,ZDB-GENE-020506-1,verified_multi_source,yes,,1,ros1
+ryk,RTK,RYK family,dre:558502,ryk,ENSDARG00000007231,ZDB-GENE-070209-277,verified_multi_source,yes,,1,ryk
+si:dkey-14o18.2,RTK,,,si:dkey-14o18.2,ENSDARG00000062995,ZDB-GENE-060503-145,verified_multi_source,yes,,1,si:dkey-14o18.2
+tek,RTK,TIE family,dre:30747,tek,ENSDARG00000028663,ZDB-GENE-990415-56,verified_multi_source,yes,,2,tek
+tie1,RTK,TIE family,dre:30746,tie1,ENSDARG00000004105,ZDB-GENE-990415-55,verified_multi_source,yes,,1,tie1
+tyro3,RTK,AXL family,dre:30709,tyro3,ENSDARG00000005356,ZDB-GENE-990714-13,verified_multi_source,yes,,1,tyro3
