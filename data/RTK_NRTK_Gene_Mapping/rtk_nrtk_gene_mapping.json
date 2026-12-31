@@ -45,20 +45,23 @@
     "n_needs_review": 0,
     "n_needs_review_RTK": 0,
     "n_needs_review_NRTK": 0,
-    "n_unresolved": 4,
-    "n_unresolved_RTK": 3,
+    "n_unresolved": 3,
+    "n_unresolved_RTK": 2,
     "n_unresolved_NRTK": 1,
-    "n_with_kegg": 115,
-    "n_with_kegg_RTK": 73,
+    "n_resolved_by_annotation": 1,
+    "n_resolved_by_annotation_RTK": 1,
+    "n_resolved_by_annotation_NRTK": 0,
+    "n_with_kegg": 116,
+    "n_with_kegg_RTK": 74,
     "n_with_kegg_NRTK": 42,
     "n_with_sur2023_row": 119,
     "n_with_sur2023_row_RTK": 76,
     "n_with_sur2023_row_NRTK": 43,
-    "n_with_ensembl": 117,
-    "n_with_ensembl_RTK": 75,
+    "n_with_ensembl": 118,
+    "n_with_ensembl_RTK": 76,
     "n_with_ensembl_NRTK": 42,
-    "n_with_zfin": 117,
-    "n_with_zfin_RTK": 75,
+    "n_with_zfin": 118,
+    "n_with_zfin_RTK": 76,
     "n_with_zfin_NRTK": 42,
     "org_dr_eg_db_loaded": false
   },
@@ -25389,14 +25392,23 @@
     {
       "gene_class": "RTK",
       "canonical_symbol": "ERBB4",
-      "mapping_status": "unresolved",
+      "mapping_status": "resolved_by_annotation",
       "identifiers": {
-        "ensembl_gene_id": null,
-        "entrez_gene_id": [],
-        "zfin_id": [],
-        "kegg_gene_id": [],
+        "ensembl_gene_id": "ENSDARG00000090408",
+        "entrez_gene_id": [
+          "101885162"
+        ],
+        "zfin_id": [
+          "ZDB-GENE-121214-64"
+        ],
+        "kegg_gene_id": [
+          "dre:101885162"
+        ],
         "sur2023_row_name": "ERBB4",
-        "uniprot_ids": []
+        "uniprot_ids": [],
+        "sur2023_additional_rows": [
+          "ERBB4 (1 of many)"
+        ]
       },
       "nomenclature": {
         "pipeline_strings": [
@@ -25416,7 +25428,9 @@
         "manual_alias_targets": []
       },
       "kegg": {
-        "families": [],
+        "families": [
+          "EGFR family [OT]"
+        ],
         "entries": []
       },
       "ensembl": {
@@ -44178,17 +44192,6 @@
       ],
       "pipeline_strings": [
         "epha5"
-      ]
-    },
-    {
-      "seed_key": "erbb4",
-      "gene_class": "RTK",
-      "query_symbols": [
-        "ERBB4",
-        "erbb4"
-      ],
-      "pipeline_strings": [
-        "erbb4 (5/5)"
       ]
     }
   ]

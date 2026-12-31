@@ -71,6 +71,28 @@ MANUAL_ALIASES = {
     "mertkb": "mertka",
 }
 
+# Records identified by hand, keyed by DanioCell row name. Applied after the
+# automatic lookup, which cannot match these names.
+#
+# ERBB4: the matrix has two rows for one gene, si:ch73-383l1.1. `ERBB4` holds only
+# Drop-seq cells (3-12 hpf) and `ERBB4 (1 of many)` only 10x cells (14-120 hpf).
+# The second row is listed so the screen reads both; with the first row alone the
+# gene is untested after 12 hpf. The KEGG list has this gene with its symbol cut to
+# "si", so it is dropped as a parse artifact. Evidence and the reasons for combining
+# the rows: docs/Gene_Identity_ERBB4_and_ephb3b.md.
+MANUAL_ANNOTATIONS = {
+    "ERBB4": {
+        "identifiers": {
+            "ensembl_gene_id": "ENSDARG00000090408",
+            "entrez_gene_id": ["101885162"],
+            "zfin_id": ["ZDB-GENE-121214-64"],
+            "kegg_gene_id": ["dre:101885162"],
+            "sur2023_additional_rows": ["ERBB4 (1 of many)"],
+        },
+        "kegg_families": ["EGFR family [OT]"],
+    },
+}
+
 # Pipeline / KEGG symbols that are parse artifacts or absent from zebrafish annotation.
 # Excluded at seed ingest (not emitted as gene records).
 SEED_EXCLUDE = frozenset({
@@ -750,6 +772,19 @@ def _merge_gene_record(dst: dict, src: dict) -> None:
         dst["mapping_status"] = "needs_review"
 
 
+def apply_manual_annotations(records: list[dict], unresolved: list[dict]) -> None:
+    """Fill the MANUAL_ANNOTATIONS records and take them off the unresolved list."""
+    for rec in records:
+        row_name = rec["identifiers"].get("sur2023_row_name")
+        manual = MANUAL_ANNOTATIONS.get(row_name)
+        if not manual:
+            continue
+        rec["mapping_status"] = "resolved_by_annotation"
+        rec["identifiers"].update(manual["identifiers"])
+        rec["kegg"]["families"] = list(manual["kegg_families"])
+        unresolved[:] = [u for u in unresolved if row_name not in u["query_symbols"]]
+
+
 def build_gene_records(
     seeds: dict[str, SeedGene],
     sur_exact: dict[str, str],
@@ -1013,6 +1048,7 @@ def build_gene_records(
             records_by_ensembl[ensembl_id] = len(records)
         records.append(record)
 
+    apply_manual_annotations(records, unresolved)
     return records, unresolved
 
 
@@ -1040,17 +1076,21 @@ def summarize(records: list[dict], unresolved: list[dict], org_loaded: bool) -> 
     def is_unresolved(r: dict) -> bool:
         return r.get("mapping_status") == "unresolved"
 
+    def is_by_annotation(r: dict) -> bool:
+        return r.get("mapping_status") == "resolved_by_annotation"
+
+    # Counted from the identifiers, so MANUAL_ANNOTATIONS records are included.
     def has_kegg(r: dict) -> bool:
-        return bool(r.get("source_presence", {}).get("kegg"))
+        return bool(r["identifiers"].get("kegg_gene_id"))
 
     def has_sur(r: dict) -> bool:
         return bool(r.get("sur2023", {}).get("resolved"))
 
     def has_ensembl(r: dict) -> bool:
-        return bool(r.get("source_presence", {}).get("ensembl_biomart"))
+        return bool(r["identifiers"].get("ensembl_gene_id"))
 
     def has_zfin(r: dict) -> bool:
-        return bool(r.get("source_presence", {}).get("zfin"))
+        return bool(r["identifiers"].get("zfin_id"))
 
     return {
         "n_records": len(records),
@@ -1065,6 +1105,9 @@ def summarize(records: list[dict], unresolved: list[dict], org_loaded: bool) -> 
         "n_unresolved": len(unresolved),
         "n_unresolved_RTK": _count(records, gene_class="RTK", predicate=is_unresolved),
         "n_unresolved_NRTK": _count(records, gene_class="NRTK", predicate=is_unresolved),
+        "n_resolved_by_annotation": _count(records, predicate=is_by_annotation),
+        "n_resolved_by_annotation_RTK": _count(records, gene_class="RTK", predicate=is_by_annotation),
+        "n_resolved_by_annotation_NRTK": _count(records, gene_class="NRTK", predicate=is_by_annotation),
         "n_with_kegg": _count(records, predicate=has_kegg),
         "n_with_kegg_RTK": _count(records, gene_class="RTK", predicate=has_kegg),
         "n_with_kegg_NRTK": _count(records, gene_class="NRTK", predicate=has_kegg),

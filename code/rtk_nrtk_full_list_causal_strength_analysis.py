@@ -6,7 +6,8 @@ but pairs every RTK gene record against every NRTK gene record in the mapping JS
 (instead of KEGG-pathway flow pairs only).
 
 Gene lookup uses Sur2023 row names from the mapping when available
-(`identifiers.sur2023_row_name`), otherwise `canonical_symbol`.
+(`identifiers.sur2023_row_name`), otherwise `canonical_symbol`. Rows listed in
+`identifiers.sur2023_additional_rows` are read as the same gene.
 
 Outputs (under data/rtk_nrtk_full_list_causal_strength/)
 ----------------------------------------------------
@@ -15,7 +16,8 @@ Outputs (under data/rtk_nrtk_full_list_causal_strength/)
 3. full_list_causal_strength_significant_summary.csv
 
 Default: if (1) exists, skip matrix load and regenerate (2)+(3). Use --overwrite
-to recompute from expression data.
+to recompute from expression data, or --only-receptor NAME to recompute just that
+receptor's rows in (1).
 """
 
 from __future__ import annotations
@@ -23,6 +25,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -38,7 +41,9 @@ from danio_cell_causal_strength_core import (
     build_gene_index,
     compute_stratum_stats,
     detect_stage_col,
+    detected_in_any_row,
     load_expression_matrix,
+    resolve_additional_rows,
     resolve_gene_idx,
     write_derived_outputs,
 )
@@ -84,6 +89,11 @@ def sur2023_lookup_symbol(gene: dict) -> str:
     if sur.get("resolved_row_name"):
         return str(sur["resolved_row_name"]).strip()
     return str(gene.get("canonical_symbol", "")).strip()
+
+
+def additional_rows(gene: dict) -> list[str]:
+    """Other matrix rows that hold the same gene (only ERBB4 has one)."""
+    return list((gene.get("identifiers") or {}).get("sur2023_additional_rows") or [])
 
 
 def first_kegg_id(gene: dict) -> str:
@@ -158,7 +168,64 @@ def pair_sort_key(pair: tuple[dict, dict]) -> tuple[str, str]:
     )
 
 
-def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
+def splice_receptor_rows(full_csv: Path, new_csv: Path, receptors: list[str]) -> int:
+    """
+    Replace the rows of `receptors` in full_csv with the rows in new_csv.
+
+    Every other line is copied byte for byte. Both files must hold the same
+    receptor/target/tissue/stage keys for these receptors.
+    """
+    key_cols = [FIELDNAMES.index(c) for c in ("receptor", "target", "tissue", "stage")]
+
+    def key(line: bytes) -> tuple[str, ...]:
+        fields = next(csv.reader([line.decode("utf-8")]))
+        return tuple(fields[i] for i in key_cols)
+
+    with open(new_csv, "rb") as fh:
+        header = fh.readline()
+        new_rows = {key(line): line for line in fh}
+
+    names = [r.encode("utf-8") for r in receptors]
+    tmp_csv = full_csv.with_suffix(".tmp")
+    n_replaced = 0
+    try:
+        with open(full_csv, "rb") as src, open(tmp_csv, "wb") as dst:
+            if src.readline() != header:
+                raise ValueError(f"{full_csv.name} has different columns; use --overwrite.")
+            dst.write(header)
+            for line in src:
+                if any(name in line for name in names):
+                    line_key = key(line)
+                    if line_key[0] in receptors:
+                        line = new_rows.pop(line_key)
+                        n_replaced += 1
+                dst.write(line)
+        if new_rows:
+            raise ValueError(
+                f"{len(new_rows):,} recomputed rows are not in {full_csv.name}; use --overwrite."
+            )
+        os.replace(tmp_csv, full_csv)
+    finally:
+        tmp_csv.unlink(missing_ok=True)
+    return n_replaced
+
+
+def recompute_receptors(receptors: list[str]) -> None:
+    """Recompute only the named receptors and update their rows in OUT_ALL."""
+    if not OUT_ALL.exists():
+        raise FileNotFoundError(f"--only-receptor needs an existing {OUT_ALL}")
+    new_csv = OUT_ROOT / "only_receptor_rows.tmp.csv"
+    try:
+        run_full_analysis(new_csv, only_receptors=receptors)
+        n = splice_receptor_rows(OUT_ALL, new_csv, receptors)
+    finally:
+        new_csv.unlink(missing_ok=True)
+    print(f"Replaced {n:,} rows for {', '.join(receptors)} in {OUT_ALL.name}\n")
+
+
+def run_full_analysis(
+    out_csv: Path = OUT_ALL, only_receptors: list[str] | None = None
+) -> None:
     print(f"Loading gene mapping: {GENE_MAPPING_JSON.name}")
     rtks, nrtks = load_mapping_genes()
 
@@ -178,11 +245,18 @@ def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
     gene_to_idx, gene_to_idx_lower = build_gene_index(gene_names)
     rtks = unique_genes(rtks, gene_names, gene_to_idx, gene_to_idx_lower)
     nrtks = unique_genes(nrtks, gene_names, gene_to_idx, gene_to_idx_lower)
+    if only_receptors:
+        unknown = set(only_receptors) - {sur2023_lookup_symbol(r) for r in rtks}
+        if unknown:
+            raise ValueError(f"Not a screened receptor row name: {sorted(unknown)}")
+        rtks = [r for r in rtks if sur2023_lookup_symbol(r) in only_receptors]
+    for gene in rtks + nrtks:
+        resolve_additional_rows(additional_rows(gene), gene_to_idx)  # raises if missing
     pairs = sorted(((r, n) for r in rtks for n in nrtks), key=pair_sort_key)
     print(f"  RTKs: {len(rtks)}  |  NRTKs: {len(nrtks)}  |  pairs: {len(pairs)}")
     metadata = metadata.set_index("cell")
-    valid_cells = [c for c in cell_names if c in metadata.index]
-    valid_idx = np.array([cell_names.index(c) for c in valid_cells], dtype=int)
+    valid_idx = np.flatnonzero(pd.Index(cell_names).isin(metadata.index))
+    valid_cells = [cell_names[i] for i in valid_idx]
     stage_col = detect_stage_col(metadata)
 
     print(
@@ -192,6 +266,17 @@ def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
 
     skipped = 0
     analyzed = 0
+    detected_cache: dict[int, np.ndarray] = {}
+
+    def detected(gene: dict, main_idx: int) -> np.ndarray:
+        # A gene is detected if any of its rows has a count above 0. ERBB4 needs this:
+        # its two rows are one gene split by sequencing method (Drop-seq 3-12 hpf, 10x
+        # 14-120 hpf), so one row alone leaves most stages untested. No tissue-stage
+        # context mixes the methods. See docs/Gene_Identity_ERBB4_and_ephb3b.md.
+        if main_idx not in detected_cache:
+            rows = [main_idx] + resolve_additional_rows(additional_rows(gene), gene_to_idx)
+            detected_cache[main_idx] = detected_in_any_row(M, rows)[valid_idx]
+        return detected_cache[main_idx]
 
     def analyze_pair(rtk_gene: dict, nrtk_gene: dict, writer: csv.DictWriter) -> None:
         nonlocal skipped, analyzed
@@ -210,10 +295,8 @@ def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
             return
 
         analyzed += 1
-        rec_vec = np.asarray(M[idx_rec, :].todense()).ravel()[valid_idx]
-        tgt_vec = np.asarray(M[idx_tgt, :].todense()).ravel()[valid_idx]
-        rec_pos = rec_vec > 0
-        tgt_pos = tgt_vec > 0
+        rec_pos = detected(rtk_gene, idx_rec)
+        tgt_pos = detected(nrtk_gene, idx_tgt)
 
         df = pd.DataFrame({
             "cell": np.array(valid_cells),
@@ -278,8 +361,13 @@ def run_full_analysis(out_csv: Path = OUT_ALL) -> None:
         print(f"Grouped by: '{GROUP_COL}' (no stage column detected)")
 
 
-def generate_all_outputs(*, overwrite: bool = False) -> dict:
+def generate_all_outputs(
+    *, overwrite: bool = False, only_receptors: list[str] | None = None
+) -> dict:
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
+
+    if only_receptors:
+        recompute_receptors(only_receptors)
 
     if OUT_ALL.exists() and not overwrite:
         print(f"Found existing full results:\n  {OUT_ALL.resolve()}")
@@ -324,7 +412,17 @@ def parse_args() -> argparse.Namespace:
             "Writes all-rows, significant-only, and tissue/stage summary CSVs."
         )
     )
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--only-receptor",
+        action="append",
+        metavar="ROW_NAME",
+        help=(
+            "Recompute only this receptor (matrix row name, e.g. ERBB4) and replace its "
+            "rows in the existing full CSV, then rewrite derived files. Repeatable."
+        ),
+    )
+    mode.add_argument(
         "--overwrite",
         action="store_true",
         help="Recompute the full CSV from Sur2023 expression data, then rewrite derived files.",
@@ -338,7 +436,9 @@ def main() -> int:
         return 1
 
     args = parse_args()
-    result = generate_all_outputs(overwrite=args.overwrite)
+    result = generate_all_outputs(
+        overwrite=args.overwrite, only_receptors=args.only_receptor
+    )
 
     print("\n=== DONE ===")
     if result["regenerated_full"]:

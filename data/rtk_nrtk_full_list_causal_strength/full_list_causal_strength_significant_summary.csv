@@ -426,6 +426,15 @@ abl1,erbb3b,periderm,"32, 50, 56, 84, 90, 94, 108, 114, 120"
 abl1,erbb3b,pigment,"60, 96"
 abl1,erbb3b,pronephros,"60, 96"
 abl1,erbb3b,taste,"76, 82, 84, 96, 104, 108, 110, 114, 118"
+abl1,ERBB4,endoderm,"96, 108, 110, 114, 120"
+abl1,ERBB4,epidermis,120
+abl1,ERBB4,eye,"94, 104"
+abl1,ERBB4,glial,102
+abl1,ERBB4,hematopoietic,94
+abl1,ERBB4,mesenchyme,"102, 106"
+abl1,ERBB4,muscle,"30, 32, 36, 40, 48, 60, 84"
+abl1,ERBB4,neural,"34, 58, 78"
+abl1,ERBB4,periderm,30
 abl1,erbb4a,endoderm,96
 abl1,erbb4a,eye,96
 abl1,erbb4a,hematopoietic,"96, 104"
@@ -1329,6 +1338,18 @@ abl2,erbb3b,periderm,114
 abl2,erbb3b,pigment,21
 abl2,erbb3b,pronephros,"60, 112"
 abl2,erbb3b,taste,"96, 104, 108, 110, 112, 114, 118"
+abl2,ERBB4,epidermis,"84, 104"
+abl2,ERBB4,eye,"64, 74"
+abl2,ERBB4,fin,94
+abl2,ERBB4,glial,"48, 56, 96, 118"
+abl2,ERBB4,hematopoietic,"36, 80, 96"
+abl2,ERBB4,ionocytes,88
+abl2,ERBB4,mesenchyme,"104, 116"
+abl2,ERBB4,muscle,"74, 78, 84, 94"
+abl2,ERBB4,neural,"14, 46"
+abl2,ERBB4,otic,104
+abl2,ERBB4,periderm,110
+abl2,ERBB4,pigment,72
 abl2,erbb4a,axial,"48, 108"
 abl2,erbb4a,blastomeres,4
 abl2,erbb4a,eye,86
@@ -1924,6 +1945,8 @@ blk,erbb3a,hematopoietic,118
 blk,erbb3a,neural,114
 blk,erbb3b,periderm,5
 blk,erbb3b,pigment,36
+blk,ERBB4,glial,78
+blk,ERBB4,pronephros,60
 blk,erbb4a,muscle,104
 blk,erbb4a,pronephros,96
 blk,erbb4b,pronephros,96
@@ -2248,6 +2271,7 @@ btk,erbb3b,muscle,16
 btk,erbb3b,neural,"34, 60, 94, 96, 98, 110, 118"
 btk,erbb3b,periderm,"38, 84"
 btk,erbb3b,taste,"84, 96, 112, 114, 120"
+btk,ERBB4,hematopoietic,72
 btk,ERBB4,muscle,7
 btk,erbb4a,endoderm,"96, 108, 118"
 btk,erbb4a,hematopoietic,72
@@ -2931,6 +2955,16 @@ csk,erbb3b,pigment,"24, 34"
 csk,erbb3b,pronephros,104
 csk,erbb3b,taste,"84, 96, 102, 104, 108, 110, 112, 118"
 csk,ERBB4,blastomeres,4
+csk,ERBB4,epidermis,104
+csk,ERBB4,eye,"72, 94, 96, 120"
+csk,ERBB4,fin,"78, 96"
+csk,ERBB4,glial,"48, 54, 60, 80, 110"
+csk,ERBB4,hematopoietic,"58, 72, 94, 100, 104"
+csk,ERBB4,mesenchyme,"60, 88, 94, 96, 100, 120"
+csk,ERBB4,muscle,48
+csk,ERBB4,neural,"48, 60, 84"
+csk,ERBB4,periderm,118
+csk,ERBB4,taste,86
 csk,erbb4a,endoderm,108
 csk,erbb4a,epidermis,90
 csk,erbb4a,eye,"58, 88, 96"
@@ -3594,6 +3628,9 @@ cskl,erbb3a,mesenchyme,"34, 92"
 cskl,erbb3a,pigment,48
 cskl,erbb3b,neural,"21, 38"
 cskl,erbb3b,taste,86
+cskl,ERBB4,mesenchyme,90
+cskl,ERBB4,neural,"50, 114"
+cskl,ERBB4,periderm,48
 cskl,erbb4a,hematopoietic,112
 cskl,erbb4a,mesenchyme,"90, 92"
 cskl,erbb4a,muscle,92
@@ -4247,7 +4284,18 @@ fer,erbb3b,periderm,"24, 48, 54, 104"
 fer,erbb3b,pigment,"28, 36"
 fer,erbb3b,pronephros,"24, 60, 72, 74, 76, 84, 86, 96, 118, 120"
 fer,erbb3b,taste,"76, 84, 96, 104, 108, 110, 112, 118"
+fer,ERBB4,axial,84
 fer,ERBB4,blastomeres,"3, 4"
+fer,ERBB4,endoderm,"108, 114"
+fer,ERBB4,epidermis,102
+fer,ERBB4,eye,"72, 98, 114"
+fer,ERBB4,glial,"36, 84, 94, 112, 118"
+fer,ERBB4,hematopoietic,"84, 86, 96, 104"
+fer,ERBB4,mesenchyme,"88, 90, 94, 96"
+fer,ERBB4,neural,"14, 88"
+fer,ERBB4,otic,96
+fer,ERBB4,periderm,34
+fer,ERBB4,taste,96
 fer,erbb4a,axial,84
 fer,erbb4a,endoderm,108
 fer,erbb4a,eye,"74, 96"
@@ -5003,6 +5051,15 @@ fes,erbb3b,muscle,96
 fes,erbb3b,neural,26
 fes,erbb3b,otic,"84, 106, 108, 116, 118"
 fes,erbb3b,taste,"84, 96, 102, 108, 110, 114, 116, 118, 120"
+fes,ERBB4,axial,18
+fes,ERBB4,endoderm,"76, 120"
+fes,ERBB4,epidermis,74
+fes,ERBB4,eye,"88, 116"
+fes,ERBB4,glial,"78, 94, 104, 110"
+fes,ERBB4,mesenchyme,88
+fes,ERBB4,muscle,"36, 48"
+fes,ERBB4,neural,"48, 118"
+fes,ERBB4,taste,60
 fes,erbb4a,eye,"74, 96, 116"
 fes,erbb4a,glial,84
 fes,erbb4a,mesenchyme,104
@@ -5613,6 +5670,12 @@ frk,erbb3b,otic,"74, 84, 106, 108"
 frk,erbb3b,periderm,"28, 38, 42, 48, 54, 56, 60, 62, 72, 84, 90, 108"
 frk,erbb3b,pronephros,"36, 48, 74, 84, 94, 96, 116"
 frk,erbb3b,taste,"96, 104"
+frk,ERBB4,mesenchyme,90
+frk,ERBB4,mural,106
+frk,ERBB4,neural,90
+frk,ERBB4,periderm,72
+frk,ERBB4,pigment,90
+frk,ERBB4,taste,60
 frk,erbb4a,glial,"48, 60"
 frk,erbb4a,hematopoietic,60
 frk,erbb4a,mesenchyme,"90, 92, 108"
@@ -6381,6 +6444,20 @@ fyna,erbb3b,neural,"24, 30, 36, 40, 48, 60, 72, 74, 80, 84, 96, 104, 108, 118"
 fyna,erbb3b,otic,"84, 94, 96, 102, 106, 108, 116"
 fyna,erbb3b,periderm,"110, 114"
 fyna,erbb3b,taste,96
+fyna,ERBB4,axial,84
+fyna,ERBB4,endoderm,"84, 118"
+fyna,ERBB4,epidermis,"86, 96, 104"
+fyna,ERBB4,eye,"76, 86, 90, 94, 96"
+fyna,ERBB4,fin,"78, 90"
+fyna,ERBB4,glial,36
+fyna,ERBB4,hematopoietic,"74, 76, 84, 88, 92, 96, 102, 104"
+fyna,ERBB4,mesenchyme,"72, 74, 80, 84, 92, 96, 100, 112, 120"
+fyna,ERBB4,mural,108
+fyna,ERBB4,muscle,"18, 21, 24, 32, 36, 46, 60, 116"
+fyna,ERBB4,neural,"36, 40, 48, 54, 60, 104"
+fyna,ERBB4,periderm,"80, 116"
+fyna,ERBB4,pigment,"48, 60"
+fyna,ERBB4,pronephros,104
 fyna,erbb4a,axial,"84, 108"
 fyna,erbb4a,endoderm,"60, 96, 118"
 fyna,erbb4a,epidermis,"74, 96, 104, 108"
@@ -7161,7 +7238,15 @@ fynb,erbb3b,neural,"21, 32"
 fynb,erbb3b,otic,"112, 120"
 fynb,erbb3b,periderm,114
 fynb,erbb3b,pigment,44
+fynb,ERBB4,axial,96
 fynb,ERBB4,blastomeres,4
+fynb,ERBB4,endoderm,116
+fynb,ERBB4,epidermis,"32, 96"
+fynb,ERBB4,glial,"108, 118"
+fynb,ERBB4,hematopoietic,94
+fynb,ERBB4,mesenchyme,104
+fynb,ERBB4,mural,102
+fynb,ERBB4,muscle,"48, 96"
 fynb,erbb4a,endoderm,116
 fynb,erbb4a,epidermis,120
 fynb,erbb4a,glial,"24, 44"
@@ -7743,6 +7828,12 @@ hck,erbb3b,neural,110
 hck,erbb3b,periderm,108
 hck,erbb3b,pronephros,"24, 84, 88, 96, 104, 108"
 hck,erbb3b,taste,120
+hck,ERBB4,axial,110
+hck,ERBB4,eye,78
+hck,ERBB4,hematopoietic,"58, 72"
+hck,ERBB4,mural,48
+hck,ERBB4,muscle,60
+hck,ERBB4,periderm,36
 hck,erbb4a,glial,94
 hck,erbb4a,mesenchyme,82
 hck,erbb4a,muscle,104
@@ -8437,7 +8528,14 @@ jak1,erbb3b,periderm,"44, 46, 48, 54, 56, 58, 66, 70, 72, 84, 88, 96, 104, 108, 
 jak1,erbb3b,pigment,"36, 44"
 jak1,erbb3b,pronephros,"18, 36, 96, 108"
 jak1,erbb3b,taste,"76, 84, 96, 104, 108, 110, 112, 114, 118, 120"
-jak1,ERBB4,neural,7
+jak1,ERBB4,epidermis,104
+jak1,ERBB4,eye,"40, 104"
+jak1,ERBB4,glial,"86, 94, 96"
+jak1,ERBB4,hematopoietic,104
+jak1,ERBB4,mesenchyme,"102, 104, 108"
+jak1,ERBB4,muscle,"18, 21, 24, 30, 32, 34, 36, 40, 42, 44, 46, 48, 50, 52, 56, 58, 60, 66, 72, 80, 84, 90, 96, 98, 104, 108, 110, 112, 114, 116, 118, 120"
+jak1,ERBB4,neural,"7, 16, 24, 46"
+jak1,ERBB4,pronephros,108
 jak1,erbb4a,eye,"80, 88, 90, 96"
 jak1,erbb4a,glial,"74, 94"
 jak1,erbb4a,mesenchyme,104
@@ -9346,6 +9444,15 @@ jak2a,erbb3b,periderm,"18, 34, 48, 50, 56, 108, 112"
 jak2a,erbb3b,pigment,72
 jak2a,erbb3b,pronephros,"60, 104"
 jak2a,erbb3b,taste,"88, 100, 110, 120"
+jak2a,ERBB4,epidermis,48
+jak2a,ERBB4,eye,"24, 104, 108"
+jak2a,ERBB4,glial,76
+jak2a,ERBB4,hematopoietic,"76, 84, 94, 102"
+jak2a,ERBB4,mesenchyme,"54, 72, 74, 96"
+jak2a,ERBB4,muscle,"24, 34, 36, 48, 52, 58, 72, 74, 84, 96, 118, 120"
+jak2a,ERBB4,neural,"44, 60, 86"
+jak2a,ERBB4,periderm,"48, 50"
+jak2a,ERBB4,pigment,76
 jak2a,erbb4a,epidermis,108
 jak2a,erbb4a,eye,"48, 96"
 jak2a,erbb4a,glial,"60, 110"
@@ -10232,7 +10339,14 @@ jak2b,erbb3b,otic,"76, 96"
 jak2b,erbb3b,periderm,"48, 72, 80"
 jak2b,erbb3b,pronephros,"24, 36, 48, 72, 84, 94, 96, 118"
 jak2b,erbb3b,taste,"76, 84, 96, 104, 108, 110, 112"
-jak2b,ERBB4,neural,12
+jak2b,ERBB4,epidermis,"72, 118, 120"
+jak2b,ERBB4,eye,"66, 92, 98"
+jak2b,ERBB4,glial,112
+jak2b,ERBB4,hematopoietic,108
+jak2b,ERBB4,mural,"84, 114"
+jak2b,ERBB4,muscle,"28, 34, 36, 38, 42, 46, 48, 50, 54, 58, 60, 74, 96, 104, 114, 120"
+jak2b,ERBB4,neural,"12, 21"
+jak2b,ERBB4,taste,30
 jak2b,erbb4a,epidermis,"90, 92"
 jak2b,erbb4a,eye,"66, 86, 98"
 jak2b,erbb4a,glial,48
@@ -10808,6 +10922,9 @@ jak3,erbb3a,periderm,"48, 72, 104, 110, 112"
 jak3,erbb3b,glial,16
 jak3,erbb3b,ionocytes,48
 jak3,erbb3b,periderm,"78, 118"
+jak3,ERBB4,axial,116
+jak3,ERBB4,endoderm,"84, 108"
+jak3,ERBB4,eye,76
 jak3,erbb4a,epidermis,104
 jak3,erbb4a,eye,76
 jak3,erbb4b,eye,76
@@ -11012,6 +11129,8 @@ lck,erbb3b,neural,48
 lck,erbb3b,otic,"84, 108, 114"
 lck,erbb3b,periderm,14
 lck,erbb3b,taste,114
+lck,ERBB4,epidermis,96
+lck,ERBB4,eye,80
 lck,erbb4a,epidermis,98
 lck,erbb4a,hematopoietic,72
 lck,erbb4b,hematopoietic,72
@@ -11570,6 +11689,14 @@ lyn,erbb3b,periderm,"48, 54, 96"
 lyn,erbb3b,pigment,40
 lyn,erbb3b,pronephros,"32, 60, 84, 88, 96, 104, 108, 114, 116, 120"
 lyn,erbb3b,taste,"84, 96, 104, 108, 110, 120"
+lyn,ERBB4,eye,"58, 104"
+lyn,ERBB4,glial,"38, 76, 104, 106"
+lyn,ERBB4,hematopoietic,102
+lyn,ERBB4,mesenchyme,"82, 96, 120"
+lyn,ERBB4,mural,108
+lyn,ERBB4,muscle,"32, 40, 48, 84, 108"
+lyn,ERBB4,neural,"58, 78, 112"
+lyn,ERBB4,pigment,48
 lyn,erbb4a,axial,8
 lyn,erbb4a,epidermis,"96, 104, 118"
 lyn,erbb4a,glial,82
@@ -12512,6 +12639,19 @@ pkdcca,erbb3b,muscle,14
 pkdcca,erbb3b,neural,"14, 16, 24, 48, 72, 78"
 pkdcca,erbb3b,pigment,60
 pkdcca,erbb3b,taste,"96, 112"
+pkdcca,ERBB4,axial,21
+pkdcca,ERBB4,endoderm,"78, 106, 108, 110, 118"
+pkdcca,ERBB4,epidermis,"48, 104, 110"
+pkdcca,ERBB4,eye,"74, 78, 86, 104"
+pkdcca,ERBB4,fin,"104, 120"
+pkdcca,ERBB4,glial,"28, 32, 42, 88, 110, 112"
+pkdcca,ERBB4,hematopoietic,"78, 84, 96"
+pkdcca,ERBB4,ionocytes,114
+pkdcca,ERBB4,mesenchyme,96
+pkdcca,ERBB4,muscle,"21, 24, 36, 58"
+pkdcca,ERBB4,neural,"36, 40, 48, 50, 58, 60, 76"
+pkdcca,ERBB4,periderm,"106, 110"
+pkdcca,ERBB4,pigment,108
 pkdcca,erbb4a,epidermis,98
 pkdcca,erbb4a,eye,"72, 86, 88, 94, 108, 112"
 pkdcca,erbb4a,fin,52
@@ -13339,6 +13479,13 @@ pkdccb,erbb3b,muscle,"16, 48"
 pkdccb,erbb3b,neural,"36, 86, 96, 108"
 pkdccb,erbb3b,periderm,"24, 44"
 pkdccb,erbb3b,pigment,104
+pkdccb,ERBB4,eye,"88, 94"
+pkdccb,ERBB4,glial,"14, 72, 108"
+pkdccb,ERBB4,hematopoietic,"96, 104"
+pkdccb,ERBB4,mural,88
+pkdccb,ERBB4,muscle,"21, 24, 30, 32, 34, 36, 56"
+pkdccb,ERBB4,neural,"24, 30"
+pkdccb,ERBB4,periderm,"36, 116"
 pkdccb,erbb4a,epidermis,"108, 118"
 pkdccb,erbb4a,eye,88
 pkdccb,erbb4a,fin,106
@@ -14216,6 +14363,16 @@ ptk2aa,erbb3b,otic,"86, 94, 108, 114"
 ptk2aa,erbb3b,pigment,38
 ptk2aa,erbb3b,pronephros,"28, 36, 108, 114"
 ptk2aa,erbb3b,taste,"84, 96, 104, 108, 110, 112, 116"
+ptk2aa,ERBB4,axial,96
+ptk2aa,ERBB4,epidermis,90
+ptk2aa,ERBB4,eye,"104, 118"
+ptk2aa,ERBB4,fin,96
+ptk2aa,ERBB4,glial,78
+ptk2aa,ERBB4,hematopoietic,"92, 96, 104"
+ptk2aa,ERBB4,mesenchyme,"82, 96"
+ptk2aa,ERBB4,muscle,"21, 24, 28, 32, 34, 36, 38, 40, 42, 46, 48, 50, 52, 54, 58, 60, 66, 72, 76, 78, 84, 96, 100, 102, 104, 110, 112, 114, 116"
+ptk2aa,ERBB4,neural,"24, 30"
+ptk2aa,ERBB4,periderm,116
 ptk2aa,erbb4a,axial,88
 ptk2aa,erbb4a,eye,48
 ptk2aa,erbb4a,glial,"60, 80, 94"
@@ -15128,6 +15285,15 @@ ptk2ab,erbb3b,periderm,"38, 46, 58, 60, 76, 78, 84, 88, 98"
 ptk2ab,erbb3b,pigment,"36, 44, 90"
 ptk2ab,erbb3b,pronephros,"48, 96"
 ptk2ab,erbb3b,taste,"76, 82, 84, 96, 100, 104, 108, 110, 112, 114, 116, 120"
+ptk2ab,ERBB4,eye,"48, 104, 106"
+ptk2ab,ERBB4,glial,"36, 84, 104, 106, 110, 112, 118"
+ptk2ab,ERBB4,hematopoietic,94
+ptk2ab,ERBB4,mesenchyme,"48, 104, 120"
+ptk2ab,ERBB4,mural,60
+ptk2ab,ERBB4,muscle,"24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 66, 72, 74, 76, 78, 80, 82, 84, 86, 94, 96, 104, 108, 110, 112, 114, 116, 120"
+ptk2ab,ERBB4,neural,"14, 60, 94"
+ptk2ab,ERBB4,periderm,18
+ptk2ab,ERBB4,taste,74
 ptk2ab,erbb4a,eye,"72, 96, 102"
 ptk2ab,erbb4a,glial,60
 ptk2ab,erbb4a,hematopoietic,94
@@ -15843,6 +16009,10 @@ ptk2ba,erbb3b,hematopoietic,72
 ptk2ba,erbb3b,muscle,8
 ptk2ba,erbb3b,neural,86
 ptk2ba,erbb3b,otic,14
+ptk2ba,ERBB4,endoderm,"78, 84"
+ptk2ba,ERBB4,hematopoietic,26
+ptk2ba,ERBB4,neural,"14, 26"
+ptk2ba,ERBB4,pigment,60
 ptk2ba,erbb4a,neural,26
 ptk2ba,erbb4a,pigment,60
 ptk2ba,erbb4a,taste,60
@@ -16401,6 +16571,14 @@ ptk2bb,erbb3b,otic,"84, 96, 106, 116"
 ptk2bb,erbb3b,periderm,"18, 24, 84, 96, 104"
 ptk2bb,erbb3b,pronephros,"24, 36, 48, 84, 96, 104, 108, 116, 120"
 ptk2bb,erbb3b,taste,"84, 96, 108, 110, 112, 114"
+ptk2bb,ERBB4,endoderm,110
+ptk2bb,ERBB4,fin,96
+ptk2bb,ERBB4,hematopoietic,"94, 104"
+ptk2bb,ERBB4,mesenchyme,96
+ptk2bb,ERBB4,mural,96
+ptk2bb,ERBB4,muscle,"60, 96, 120"
+ptk2bb,ERBB4,neural,"24, 78, 90"
+ptk2bb,ERBB4,taste,56
 ptk2bb,erbb4a,eye,"48, 96"
 ptk2bb,erbb4a,glial,"96, 104"
 ptk2bb,erbb4a,mesenchyme,92
@@ -17127,6 +17305,12 @@ ptk6a,erbb3b,otic,"78, 96, 106, 108, 116"
 ptk6a,erbb3b,periderm,"42, 48, 54, 58, 60, 72, 74, 76, 80, 84, 88, 96, 104, 108, 110, 112, 118, 120"
 ptk6a,erbb3b,pigment,"60, 96"
 ptk6a,erbb3b,taste,"84, 96"
+ptk6a,ERBB4,endoderm,108
+ptk6a,ERBB4,eye,"48, 92, 94"
+ptk6a,ERBB4,muscle,72
+ptk6a,ERBB4,otic,82
+ptk6a,ERBB4,periderm,28
+ptk6a,ERBB4,pronephros,36
 ptk6a,erbb4a,endoderm,96
 ptk6a,erbb4a,epidermis,116
 ptk6a,erbb4a,fin,48
@@ -17646,6 +17830,8 @@ ptk6b,erbb3b,neural,"24, 78, 80, 82, 84, 96, 100, 102, 104, 108, 110, 112, 114, 
 ptk6b,erbb3b,periderm,84
 ptk6b,erbb3b,pronephros,"84, 108"
 ptk6b,erbb3b,taste,110
+ptk6b,ERBB4,eye,96
+ptk6b,ERBB4,neural,"24, 78"
 ptk6b,erbb4a,eye,96
 ptk6b,erbb4b,epidermis,"96, 116"
 ptk6b,erbb4b,periderm,44
@@ -18049,6 +18235,7 @@ si:ch73-340m8.2,erbb3b,ionocytes,"40, 60, 72, 84, 96, 108, 110, 112, 118"
 si:ch73-340m8.2,erbb3b,mesenchyme,"72, 88, 96"
 si:ch73-340m8.2,erbb3b,neural,"24, 54"
 si:ch73-340m8.2,erbb3b,periderm,"26, 34, 36, 42, 44, 48, 56, 58, 60, 72, 84, 104, 108, 110, 114, 118, 120"
+si:ch73-340m8.2,ERBB4,endoderm,114
 si:ch73-340m8.2,erbb4a,eye,86
 si:ch73-340m8.2,erbb4a,neural,36
 si:ch73-340m8.2,erbb4a,taste,"84, 96"
@@ -18695,6 +18882,17 @@ src,erbb3b,periderm,"60, 94, 110"
 src,erbb3b,pigment,"21, 24, 26, 96"
 src,erbb3b,pronephros,"84, 88, 96, 104, 108, 114, 118"
 src,erbb3b,taste,"96, 104, 108, 120"
+src,ERBB4,axial,21
+src,ERBB4,endoderm,"26, 110"
+src,ERBB4,epidermis,104
+src,ERBB4,eye,"24, 36, 90"
+src,ERBB4,glial,"32, 36, 60, 112, 116"
+src,ERBB4,hematopoietic,"80, 88, 96, 100, 102, 104"
+src,ERBB4,mesenchyme,"48, 84, 88, 96"
+src,ERBB4,muscle,"18, 28, 32, 34, 36, 38, 42, 44, 46, 48, 54, 56, 58, 60, 72, 120"
+src,ERBB4,neural,"14, 16, 28, 34, 48, 52, 76, 84, 120"
+src,ERBB4,periderm,116
+src,ERBB4,taste,56
 src,erbb4a,eye,84
 src,erbb4a,glial,"36, 42, 60, 96"
 src,erbb4a,hematopoietic,"80, 82, 96, 102"
@@ -19522,6 +19720,14 @@ SRMS,erbb3b,periderm,"60, 72, 84, 110"
 SRMS,erbb3b,pronephros,"60, 72, 84, 96, 116"
 SRMS,erbb3b,taste,"84, 96, 104, 108, 120"
 SRMS,ERBB4,blastomeres,3
+SRMS,ERBB4,endoderm,"106, 118"
+SRMS,ERBB4,epidermis,88
+SRMS,ERBB4,eye,"46, 56, 76, 114"
+SRMS,ERBB4,glial,"28, 48, 60, 78, 110"
+SRMS,ERBB4,hematopoietic,96
+SRMS,ERBB4,mesenchyme,"82, 86, 120"
+SRMS,ERBB4,muscle,"21, 24, 28, 36"
+SRMS,ERBB4,neural,"21, 78"
 SRMS,erbb4a,endoderm,118
 SRMS,erbb4a,eye,"60, 90"
 SRMS,erbb4a,glial,"36, 48, 50, 60, 72"
@@ -20054,6 +20260,7 @@ styk1a,erbb3b,otic,96
 styk1a,erbb3b,periderm,"30, 60, 108, 114"
 styk1a,erbb3b,pigment,30
 styk1a,erbb3b,taste,"84, 96, 104, 108"
+styk1a,ERBB4,muscle,104
 styk1a,erbb4a,fin,48
 styk1a,erbb4b,endoderm,"96, 114"
 styk1a,erbb4b,epidermis,"60, 72, 78, 84, 96, 98, 102, 104, 108, 116"
@@ -20561,6 +20768,11 @@ styk1b,erbb3b,periderm,"30, 36, 38, 48, 52, 54, 56, 58, 60, 62, 72, 78, 80, 84, 
 styk1b,erbb3b,pigment,"60, 96"
 styk1b,erbb3b,pronephros,"84, 88, 96"
 styk1b,erbb3b,taste,"60, 76, 80, 82, 84, 96, 104, 108, 112, 118, 120"
+styk1b,ERBB4,eye,48
+styk1b,ERBB4,mesenchyme,"98, 100"
+styk1b,ERBB4,mural,"76, 96"
+styk1b,ERBB4,muscle,"26, 28, 36, 42, 48, 58"
+styk1b,ERBB4,neural,24
 styk1b,erbb4a,epidermis,24
 styk1b,erbb4a,eye,88
 styk1b,erbb4a,glial,36
@@ -21253,6 +21465,11 @@ syk,erbb3b,fin,84
 syk,erbb3b,muscle,94
 syk,erbb3b,neural,26
 syk,erbb3b,taste,80
+syk,ERBB4,eye,98
+syk,ERBB4,fin,92
+syk,ERBB4,glial,"36, 60"
+syk,ERBB4,mesenchyme,"60, 92, 120"
+syk,ERBB4,neural,"48, 60, 102, 120"
 syk,erbb4a,epidermis,"86, 96, 112"
 syk,erbb4a,eye,"96, 98"
 syk,erbb4a,glial,"36, 48, 50, 60, 120"
@@ -21834,6 +22051,13 @@ tec,erbb3b,mesenchyme,36
 tec,erbb3b,neural,"28, 48, 82, 96, 98, 104, 108, 110, 112, 114, 118, 120"
 tec,erbb3b,otic,78
 tec,erbb3b,pronephros,"32, 34, 72, 84, 88, 90, 108"
+tec,ERBB4,endoderm,120
+tec,ERBB4,eye,40
+tec,ERBB4,glial,98
+tec,ERBB4,hematopoietic,56
+tec,ERBB4,mesenchyme,88
+tec,ERBB4,neural,28
+tec,ERBB4,pigment,48
 tec,erbb4a,blastomeres,4
 tec,erbb4a,epidermis,92
 tec,erbb4a,eye,118
@@ -22577,7 +22801,14 @@ tnk1,erbb3b,otic,"84, 96, 108, 116"
 tnk1,erbb3b,periderm,"38, 48, 52, 54, 60, 72, 84, 88, 98, 104, 108, 110, 112, 120"
 tnk1,erbb3b,pronephros,"18, 36, 48, 60, 76, 84, 96, 108"
 tnk1,erbb3b,taste,"76, 84, 96, 108, 110, 112, 114"
-tnk1,ERBB4,neural,8
+tnk1,ERBB4,eye,36
+tnk1,ERBB4,glial,104
+tnk1,ERBB4,hematopoietic,96
+tnk1,ERBB4,mesenchyme,80
+tnk1,ERBB4,mural,60
+tnk1,ERBB4,muscle,"26, 60, 72, 110"
+tnk1,ERBB4,neural,"8, 24, 58, 94"
+tnk1,ERBB4,pronephros,108
 tnk1,erbb4a,eye,"92, 98, 108, 118"
 tnk1,erbb4a,glial,"60, 72"
 tnk1,erbb4a,hematopoietic,84
@@ -23303,6 +23534,14 @@ tnk2a,erbb3b,eye,76
 tnk2a,erbb3b,mesenchyme,84
 tnk2a,erbb3b,neural,34
 tnk2a,erbb3b,otic,"108, 112, 114"
+tnk2a,ERBB4,epidermis,"102, 104"
+tnk2a,ERBB4,eye,"60, 68"
+tnk2a,ERBB4,glial,48
+tnk2a,ERBB4,hematopoietic,104
+tnk2a,ERBB4,mesenchyme,"72, 86, 90"
+tnk2a,ERBB4,mural,"78, 104"
+tnk2a,ERBB4,muscle,36
+tnk2a,ERBB4,neural,"18, 48, 56"
 tnk2a,erbb4a,epidermis,"96, 102, 120"
 tnk2a,erbb4a,fin,80
 tnk2a,erbb4a,glial,"36, 88"
@@ -23920,6 +24159,16 @@ tnk2b,erbb3b,pgc,10
 tnk2b,erbb3b,pigment,104
 tnk2b,erbb3b,taste,"84, 108, 118, 120"
 tnk2b,ERBB4,blastomeres,5
+tnk2b,ERBB4,epidermis,"94, 96, 104, 120"
+tnk2b,ERBB4,eye,116
+tnk2b,ERBB4,fin,108
+tnk2b,ERBB4,glial,64
+tnk2b,ERBB4,hematopoietic,"86, 104"
+tnk2b,ERBB4,ionocytes,96
+tnk2b,ERBB4,mesenchyme,108
+tnk2b,ERBB4,mural,"96, 114"
+tnk2b,ERBB4,muscle,"21, 24, 30, 36, 48, 50, 54, 60, 84"
+tnk2b,ERBB4,neural,"14, 36, 66, 76, 84, 112, 118"
 tnk2b,erbb4a,endoderm,108
 tnk2b,erbb4a,epidermis,106
 tnk2b,erbb4a,eye,"82, 88, 96, 100"
@@ -24685,6 +24934,13 @@ tyk2,erbb3b,neural,"38, 96, 104, 108"
 tyk2,erbb3b,otic,"84, 96, 104, 106, 108"
 tyk2,erbb3b,periderm,"36, 48, 52, 60, 84, 94, 96, 98, 110, 112"
 tyk2,erbb3b,taste,"84, 96, 102, 104, 108, 110, 112, 114, 120"
+tyk2,ERBB4,eye,96
+tyk2,ERBB4,glial,21
+tyk2,ERBB4,mesenchyme,"36, 100"
+tyk2,ERBB4,mural,106
+tyk2,ERBB4,neural,48
+tyk2,ERBB4,periderm,"18, 28"
+tyk2,ERBB4,pigment,76
 tyk2,erbb4a,epidermis,98
 tyk2,erbb4a,glial,"54, 60"
 tyk2,erbb4a,mesenchyme,"82, 92"
@@ -25512,6 +25768,16 @@ yes1,erbb3b,periderm,"24, 36, 48, 56, 66, 72, 74"
 yes1,erbb3b,pigment,"24, 26, 32, 36, 60"
 yes1,erbb3b,pronephros,"32, 36, 72, 84, 86, 96, 108"
 yes1,erbb3b,taste,"60, 72, 76, 80, 82, 84, 96, 100, 104, 108, 110, 112, 114, 116, 118, 120"
+yes1,ERBB4,endoderm,110
+yes1,ERBB4,epidermis,"104, 118"
+yes1,ERBB4,eye,"72, 96, 98, 114"
+yes1,ERBB4,glial,"54, 68, 110"
+yes1,ERBB4,hematopoietic,"58, 86, 88, 92, 96"
+yes1,ERBB4,mesenchyme,"72, 96, 104, 120"
+yes1,ERBB4,muscle,"21, 48, 74, 84"
+yes1,ERBB4,neural,"26, 50, 60, 90"
+yes1,ERBB4,periderm,72
+yes1,ERBB4,pigment,48
 yes1,erbb4a,epidermis,"74, 120"
 yes1,erbb4a,eye,"82, 88, 92"
 yes1,erbb4a,glial,"34, 56"
@@ -26323,6 +26589,7 @@ yrk,erbb3b,neural,"16, 24, 48, 90"
 yrk,erbb3b,otic,"96, 108"
 yrk,erbb3b,periderm,118
 yrk,erbb3b,taste,"72, 76, 82, 84, 88, 96, 104, 108, 110, 114, 116, 120"
+yrk,ERBB4,mesenchyme,"96, 106"
 yrk,erbb4a,eye,96
 yrk,erbb4a,hematopoietic,120
 yrk,erbb4a,mesenchyme,92
@@ -26764,6 +27031,9 @@ zap70,ephb6,glial,"60, 84, 96, 120"
 zap70,ephb6,muscle,96
 zap70,erbb2,eye,80
 zap70,erbb2,muscle,"18, 21"
+zap70,ERBB4,eye,104
+zap70,ERBB4,mesenchyme,48
+zap70,ERBB4,muscle,"21, 24, 32"
 zap70,erbb4a,epidermis,104
 zap70,erbb4a,hematopoietic,72
 zap70,erbb4a,mesenchyme,76

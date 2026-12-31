@@ -204,6 +204,27 @@ def resolve_gene_idx(
     raise KeyError(f"Gene '{name}' not found in DanioCell gene list.")
 
 
+def resolve_additional_rows(names: list[str], gene_to_idx: dict) -> list[int]:
+    """
+    Matrix rows that hold the same gene as its main row.
+
+    Exact names only: resolve_gene_idx would strip "(1 of many)" and quietly return
+    the main row again.
+    """
+    missing = [n for n in names if n not in gene_to_idx]
+    if missing:
+        raise ValueError(f"Additional matrix rows not in the DanioCell gene list: {missing}")
+    return [gene_to_idx[n] for n in names]
+
+
+def detected_in_any_row(M: spmatrix, row_idx: list[int]) -> np.ndarray:
+    """True for each cell with a count above 0 in at least one of the rows."""
+    detected = np.zeros(M.shape[1], dtype=bool)
+    for idx in row_idx:
+        detected |= np.asarray(M[idx, :].todense()).ravel() > 0
+    return detected
+
+
 def detect_stage_col(metadata: pd.DataFrame) -> str | None:
     for cand in CANDIDATE_STAGE_COLS:
         if cand in metadata.columns:
