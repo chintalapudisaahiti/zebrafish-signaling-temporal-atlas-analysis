@@ -233,7 +233,7 @@ Compiled KEGG list = **41 pathway-instance** pairs on **4** maps. Several gene p
 | Summary rows (pair × tissue) | 27,138 | 455 |
 | Tissues / stages | 20 / 63 | 20 / 63 |
 
-The literature survey and experiment-suggestion pipeline consume the **full-list** significant set, not the KEGG 32. The released survey covers the 3,008 pairs that were significant before the two ERBB4 rows were combined; the 31 added ERBB4 pairs are not in it yet.
+The literature survey and experiment-suggestion pipeline consume the **full-list** significant set, not the KEGG 32. The released survey covers all 3,039 pairs, the 31 added ERBB4 pairs included.
 
 ---
 

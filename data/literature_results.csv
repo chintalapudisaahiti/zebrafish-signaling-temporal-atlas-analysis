@@ -30,6 +30,7 @@ ephb6,abl1,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;hema
 erbb2,abl1,novel,Novel,E,0,,,,,axial;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,abl1,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,abl1,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,abl1,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm,no_experimental_evidence,not_comparable
 erbb4a,abl1,novel,Novel,E,0,,,,,endoderm;eye;hematopoietic;mesenchyme,no_experimental_evidence,not_comparable
 erbb4b,abl1,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;mesenchyme;mural;neural;otic,no_experimental_evidence,not_comparable
 fgfr1a,abl1,novel,Novel,E,0,,,,,axial;blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -105,6 +106,7 @@ ephb6,abl2,novel,Novel,E,0,,,,,axial;epidermis;eye;glial;hematopoietic;ionocytes
 erbb2,abl2,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,abl2,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;ionocytes;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,abl2,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,abl2,novel,Novel,E,0,,,,,epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment,no_experimental_evidence,not_comparable
 erbb4a,abl2,novel,Novel,E,0,,,,,axial;blastomeres;eye;mesenchyme;periderm,no_experimental_evidence,not_comparable
 erbb4b,abl2,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;ionocytes;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 fgfr1a,abl2,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
@@ -177,6 +179,7 @@ ephb6,blk,novel,Novel,E,0,,,,,neural,no_experimental_evidence,not_comparable
 erbb2,blk,novel,Novel,E,0,,,,,hematopoietic;mural;pigment,no_experimental_evidence,not_comparable
 erbb3a,blk,novel,Novel,E,0,,,,,hematopoietic;neural,no_experimental_evidence,not_comparable
 erbb3b,blk,novel,Novel,E,0,,,,,periderm;pigment,no_experimental_evidence,not_comparable
+ERBB4,blk,novel,Novel,E,0,,,,,glial;pronephros,no_experimental_evidence,not_comparable
 erbb4a,blk,novel,Novel,E,0,,,,,muscle;pronephros,no_experimental_evidence,not_comparable
 erbb4b,blk,novel,Novel,E,0,,,,,pronephros,no_experimental_evidence,not_comparable
 fgfr1a,blk,novel,Novel,E,0,,,,,blastomeres;muscle;pigment,no_experimental_evidence,not_comparable
@@ -398,6 +401,7 @@ ephb6,cskl,novel,Novel,E,0,,,,,fin;hematopoietic;mesenchyme,no_experimental_evid
 erbb2,cskl,not_novel,Confirmed,A,1,PubMed,24835103,breast cancer(24835103);trastuzumab-sensitive(24835103),,axial;eye;glial;hematopoietic;mesenchyme;muscle;neural;otic,literature_elsewhere,not_comparable
 erbb3a,cskl,novel,Novel,E,0,,,,,mesenchyme;pigment,no_experimental_evidence,not_comparable
 erbb3b,cskl,novel,Novel,E,0,,,,,neural;taste,no_experimental_evidence,not_comparable
+ERBB4,cskl,novel,Novel,E,0,,,,,mesenchyme;neural;periderm,no_experimental_evidence,not_comparable
 erbb4a,cskl,novel,Novel,E,0,,,,,hematopoietic;mesenchyme;muscle;neural,no_experimental_evidence,not_comparable
 erbb4b,cskl,novel,Novel,E,0,,,,,epidermis;eye;neural;periderm,no_experimental_evidence,not_comparable
 fgfr1a,cskl,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;mesenchyme;muscle;neural;periderm,no_experimental_evidence,not_comparable
@@ -546,6 +550,7 @@ ephb6,fes,novel,Novel,E,0,,,,,endoderm;hematopoietic;mesenchyme;muscle,no_experi
 erbb2,fes,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;eye;fin;glial;ionocytes;mesenchyme;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
 erbb3a,fes,novel,Novel,E,0,,,,,endoderm;epidermis;fin;ionocytes;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
 erbb3b,fes,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;ionocytes;muscle;neural;otic;taste,no_experimental_evidence,not_comparable
+ERBB4,fes,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;glial;mesenchyme;muscle;neural;taste,no_experimental_evidence,not_comparable
 erbb4a,fes,novel,Novel,E,0,,,,,eye;glial;mesenchyme;neural;periderm,no_experimental_evidence,not_comparable
 erbb4b,fes,novel,Novel,E,0,,,,,epidermis;glial;hematopoietic;mesenchyme;mural;otic;periderm,no_experimental_evidence,not_comparable
 fgfr1a,fes,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;ionocytes;neural;otic;taste,no_experimental_evidence,not_comparable
@@ -618,6 +623,7 @@ ephb6,frk,novel,Novel,E,0,,,,,endoderm;eye;glial;hematopoietic;mesenchyme;mural;
 erbb2,frk,not_novel,Confirmed,A,1,PubMed,36778430,,,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3a,frk,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,frk,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,frk,not_novel,Confirmed,A,1,PubMed,36778430,,,mesenchyme;mural;neural;periderm;pigment;taste,literature_broader,not_comparable
 erbb4a,frk,not_novel,Confirmed,A,1,PubMed,36778430,,,glial;hematopoietic;mesenchyme;mural;periderm;taste,literature_broader,not_comparable
 erbb4b,frk,not_novel,Confirmed,A,1,PubMed,36778430,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;periderm,literature_broader,not_comparable
 fgfr1a,frk,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros,no_experimental_evidence,not_comparable
@@ -693,6 +699,7 @@ ephb6,fyna,not_novel,Confirmed,A,1,PubMed,32321761,adrenal gland chromaffin cell
 erbb2,fyna,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb3a,fyna,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;mesenchyme;mural;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
 erbb3b,fyna,novel,Novel,E,0,,,,,endoderm;eye;fin;glial;hematopoietic;mesenchyme;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
+ERBB4,fyna,not_novel,Confirmed,A,3,PubMed,32592805;32446949;17460065,NRG1+/- mutant mice(17460065);corpus callosum(32446949);hippocampal neurons(17460065);periventricular WM(32446949);subcortical WM(32446949),,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;mesenchyme;mural;muscle;neural;periderm;pigment;pronephros,literature_broader,not_comparable
 erbb4a,fyna,not_novel,Confirmed,A,3,PubMed,32592805;32446949;17460065,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;periderm;pigment;taste,literature_broader,not_comparable
 erbb4b,fyna,not_novel,Confirmed,A,3,PubMed,32592805;32446949;17460065,cerebral hypoperfusion(32592805);corpus callosum(32446949);hippocampus(32592805);periventricular WM(32446949);subcortical WM(32446949),,blastomeres;eye;glial;hematopoietic;mesenchyme;muscle;neural;otic;pigment;pronephros,literature_broader,not_comparable
 fgfr1a,fyna,not_novel,Confirmed,A,3,PubMed,21214560;19909731;12621028,FGF-induced proliferation(12621028);c-Src(12621028);embryonic cortical neurons(21214560);hippocampus(19909731);murine embryonic fibroblasts(12621028),,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
@@ -842,6 +849,7 @@ ephb6,hck,novel,Novel,E,0,,,,,mesenchyme;mural;neural;otic;periderm,no_experimen
 erbb2,hck,novel,Novel,E,0,,,,,endoderm;epidermis;hematopoietic;mesenchyme;neural;pronephros,no_experimental_evidence,not_comparable
 erbb3a,hck,novel,Novel,E,0,,,,,endoderm;fin;hematopoietic;mesenchyme;neural;otic;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,hck,novel,Novel,E,0,,,,,axial;glial;mesenchyme;neural;periderm;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,hck,novel,Novel,E,0,,,,,axial;eye;hematopoietic;mural;muscle;periderm,no_experimental_evidence,not_comparable
 erbb4a,hck,novel,Novel,E,0,,,,,glial;mesenchyme;muscle;neural;taste,no_experimental_evidence,not_comparable
 erbb4b,hck,novel,Novel,E,0,,,,,glial;hematopoietic;mesenchyme;pronephros,no_experimental_evidence,not_comparable
 fgfr1a,hck,novel,Novel,E,0,,,,,epidermis;eye;fin;glial;mesenchyme;neural;periderm;pigment;pronephros,no_experimental_evidence,not_comparable
@@ -1022,6 +1030,7 @@ ephb6,jak2a,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;i
 erbb2,jak2a,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,jak2a,not_novel,Supported,C,1,PubMed,16180716,HEK-293T(16180716),,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3b,jak2a,not_novel,Confirmed,A,1,PubMed,16180716,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
+ERBB4,jak2a,not_novel,Confirmed,A,2,PubMed,38181915;31092187,HC11 mammary epithelial cells(31092187),,epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm;pigment,literature_broader,not_comparable
 erbb4a,jak2a,not_novel,Confirmed,A,1,PubMed,31092187,HC11 mammary epithelial cells(31092187),,epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;pigment,literature_broader,not_comparable
 erbb4b,jak2a,not_novel,Confirmed,A,2,PubMed,38181915;22987298,+SA mammary epithelial cells(22987298),,endoderm;epidermis;eye;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic,literature_broader,not_comparable
 fgfr1a,jak2a,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1170,6 +1179,7 @@ ephb6,jak3,novel,Novel,E,0,,,,,hematopoietic;mesenchyme;neural,no_experimental_e
 erbb2,jak3,novel,Novel,E,0,,,,,axial;endoderm;eye;periderm,no_experimental_evidence,not_comparable
 erbb3a,jak3,novel,Novel,E,0,,,,,epidermis;hematopoietic;ionocytes;mesenchyme;periderm,no_experimental_evidence,not_comparable
 erbb3b,jak3,novel,Novel,E,0,,,,,glial;ionocytes;periderm,no_experimental_evidence,not_comparable
+ERBB4,jak3,novel,Novel,E,0,,,,,axial;endoderm;eye,no_experimental_evidence,not_comparable
 erbb4a,jak3,novel,Novel,E,0,,,,,epidermis;eye,no_experimental_evidence,not_comparable
 erbb4b,jak3,novel,Novel,E,0,,,,,eye;neural;periderm,no_experimental_evidence,not_comparable
 fgfr1a,jak3,novel,Novel,E,0,,,,,epidermis;muscle;neural,no_experimental_evidence,not_comparable
@@ -1237,6 +1247,7 @@ ephb6,lck,not_novel,Confirmed,A,1,PubMed,22622783,primary T cells(22622783),,epi
 erbb2,lck,novel,Novel,E,0,,,,,epidermis;eye;fin;neural;otic,no_experimental_evidence,not_comparable
 erbb3a,lck,novel,Novel,E,0,,,,,epidermis;fin;otic,no_experimental_evidence,not_comparable
 erbb3b,lck,novel,Novel,E,0,,,,,blastomeres;fin;glial;ionocytes;muscle;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
+ERBB4,lck,novel,Novel,E,0,,,,,epidermis;eye,no_experimental_evidence,not_comparable
 erbb4a,lck,novel,Novel,E,0,,,,,epidermis;hematopoietic,no_experimental_evidence,not_comparable
 erbb4b,lck,novel,Novel,E,0,,,,,hematopoietic,no_experimental_evidence,not_comparable
 fgfr1a,lck,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;mesenchyme;neural;otic;taste,no_experimental_evidence,not_comparable
@@ -1306,6 +1317,7 @@ ephb6,lyn,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoiet
 erbb2,lyn,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,lyn,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,lyn,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,lyn,novel,Novel,E,0,,,,,eye;glial;hematopoietic;mesenchyme;mural;muscle;neural;pigment,no_experimental_evidence,not_comparable
 erbb4a,lyn,novel,Novel,E,0,,,,,axial;epidermis;glial;hematopoietic;mesenchyme;neural,no_experimental_evidence,not_comparable
 erbb4b,lyn,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;mesenchyme;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 fgfr1a,lyn,novel,Novel,E,0,,,,,blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1417,6 +1429,7 @@ ephb6,pkdcca,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;glial;hematopoieti
 erbb2,pkdcca,novel,Novel,E,0,,,,,axial;blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb3a,pkdcca,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;ionocytes;mesenchyme;neural;taste,no_experimental_evidence,not_comparable
 erbb3b,pkdcca,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;pigment;taste,no_experimental_evidence,not_comparable
+ERBB4,pkdcca,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 erbb4a,pkdcca,novel,Novel,E,0,,,,,epidermis;eye;fin;glial;hematopoietic;mesenchyme;neural,no_experimental_evidence,not_comparable
 erbb4b,pkdcca,novel,Novel,E,0,,,,,epidermis;eye;hematopoietic;ionocytes;muscle;neural;pronephros,no_experimental_evidence,not_comparable
 fgfr1a,pkdcca,novel,Novel,E,0,,,,,axial;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1491,6 +1504,7 @@ ephb6,pkdccb,novel,Novel,E,0,,,,,endoderm;epidermis;hematopoietic;mesenchyme;mus
 erbb2,pkdccb,novel,Novel,E,0,,,,,axial;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb3a,pkdccb,novel,Novel,E,0,,,,,endoderm;epidermis;eye;hematopoietic;ionocytes;neural;otic;pigment;taste,no_experimental_evidence,not_comparable
 erbb3b,pkdccb,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
+ERBB4,pkdccb,novel,Novel,E,0,,,,,eye;glial;hematopoietic;mural;muscle;neural;periderm,no_experimental_evidence,not_comparable
 erbb4a,pkdccb,novel,Novel,E,0,,,,,epidermis;eye;fin;mesenchyme;mural,no_experimental_evidence,not_comparable
 erbb4b,pkdccb,novel,Novel,E,0,,,,,endoderm;epidermis;eye;hematopoietic;ionocytes;mesenchyme;neural;pigment,no_experimental_evidence,not_comparable
 fgfr1a,pkdccb,novel,Novel,E,0,,,,,axial;blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
@@ -1565,6 +1579,7 @@ ephb6,ptk2aa,novel,Novel,E,0,,,,,axial;epidermis;eye;fin;glial;hematopoietic;ion
 erbb2,ptk2aa,not_novel,Confirmed,A,1,PubMed,27882385,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3a,ptk2aa,not_novel,Confirmed,A,1,PubMed,24710937,AR42J(24710937),,endoderm;epidermis;eye;fin;glial;hematopoietic;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3b,ptk2aa,not_novel,Confirmed,A,1,PubMed,24710937,AR42J(24710937),,endoderm;epidermis;fin;glial;hematopoietic;mesenchyme;mural;muscle;neural;otic;pigment;pronephros;taste,literature_broader,not_comparable
+ERBB4,ptk2aa,novel,Novel,E,0,,,,,axial;epidermis;eye;fin;glial;hematopoietic;mesenchyme;muscle;neural;periderm,no_experimental_evidence,not_comparable
 erbb4a,ptk2aa,novel,Novel,E,0,,,,,axial;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm,no_experimental_evidence,not_comparable
 erbb4b,ptk2aa,novel,Novel,E,0,,,,,endoderm;epidermis;eye;hematopoietic;mesenchyme;muscle;neural;otic;periderm;pigment,no_experimental_evidence,not_comparable
 fgfr1a,ptk2aa,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1639,6 +1654,7 @@ ephb6,ptk2ab,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;eye;fin;gl
 erbb2,ptk2ab,not_novel,Confirmed,A,1,PubMed,27882385,keloid fibroblasts(27882385);normal skin fibroblasts(27882385),,axial;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3a,ptk2ab,not_novel,Confirmed,A,1,PubMed,24710937,AR42J cells(24710937),,endoderm;epidermis;eye;fin;glial;ionocytes;mural;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3b,ptk2ab,not_novel,Confirmed,A,1,PubMed,24710937,AR42J cells(24710937);acute pancreatitis(24710937),,blastomeres;endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
+ERBB4,ptk2ab,novel,Novel,E,0,,,,,eye;glial;hematopoietic;mesenchyme;mural;muscle;neural;periderm;taste,no_experimental_evidence,not_comparable
 erbb4a,ptk2ab,novel,Novel,E,0,,,,,eye;glial;hematopoietic;mesenchyme;mural;muscle;neural;pigment;taste,no_experimental_evidence,not_comparable
 erbb4b,ptk2ab,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;neural;periderm;taste,no_experimental_evidence,not_comparable
 fgfr1a,ptk2ab,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1713,6 +1729,7 @@ ephb6,ptk2ba,novel,Novel,E,0,,,,,endoderm;eye;fin;hematopoietic;mural;muscle;neu
 erbb2,ptk2ba,novel,Novel,E,0,,,,,eye;glial;hematopoietic;muscle;neural;otic;pigment,no_experimental_evidence,not_comparable
 erbb3a,ptk2ba,novel,Novel,E,0,,,,,epidermis;ionocytes;neural,no_experimental_evidence,not_comparable
 erbb3b,ptk2ba,novel,Novel,E,0,,,,,epidermis;fin;hematopoietic;muscle;neural;otic,no_experimental_evidence,not_comparable
+ERBB4,ptk2ba,novel,Novel,E,0,,,,,endoderm;hematopoietic;neural;pigment,no_experimental_evidence,not_comparable
 erbb4a,ptk2ba,novel,Novel,E,0,,,,,neural;pigment;taste,no_experimental_evidence,not_comparable
 erbb4b,ptk2ba,novel,Novel,E,0,,,,,endoderm;fin;mesenchyme;neural;otic;periderm,no_experimental_evidence,not_comparable
 fgfr1a,ptk2ba,novel,Novel,E,0,,,,,endoderm;epidermis;eye;ionocytes;neural;otic;taste,no_experimental_evidence,not_comparable
@@ -1782,6 +1799,7 @@ ephb6,ptk2bb,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;hematopoietic;musc
 erbb2,ptk2bb,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,ptk2bb,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,ptk2bb,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,ptk2bb,novel,Novel,E,0,,,,,endoderm;fin;hematopoietic;mesenchyme;mural;muscle;neural;taste,no_experimental_evidence,not_comparable
 erbb4a,ptk2bb,novel,Novel,E,0,,,,,eye;glial;mesenchyme;muscle;neural;taste,no_experimental_evidence,not_comparable
 erbb4b,ptk2bb,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;hematopoietic,no_experimental_evidence,not_comparable
 fgfr1a,ptk2bb,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
@@ -1857,6 +1875,7 @@ ephb6,ptk6a,novel,Novel,E,0,,,,,endoderm;epidermis;eye;mesenchyme;mural;periderm
 erbb2,ptk6a,not_novel,Confirmed,A,2,PubMed,36546234;26247733,gallbladder cancer(36546234);mammary gland(26247733),,endoderm;epidermis;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;taste,literature_elsewhere,not_comparable
 erbb3a,ptk6a,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb3b,ptk6a,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
+ERBB4,ptk6a,novel,Novel,E,0,,,,,endoderm;eye;muscle;otic;periderm;pronephros,no_experimental_evidence,not_comparable
 erbb4a,ptk6a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;muscle;neural,no_experimental_evidence,not_comparable
 erbb4b,ptk6a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;ionocytes;mesenchyme;neural;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 fgfr1a,ptk6a,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
@@ -1931,6 +1950,7 @@ ephb6,ptk6b,novel,Novel,E,0,,,,,epidermis;fin;hematopoietic;muscle,no_experiment
 erbb2,ptk6b,not_novel,Confirmed,A,1,PubMed,26247733,mammary gland(26247733);tumorigenesis(26247733),,endoderm;epidermis;eye;fin;hematopoietic;neural;otic;periderm;taste,literature_elsewhere,not_comparable
 erbb3a,ptk6b,novel,Novel,E,0,,,,,endoderm;epidermis;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,ptk6b,novel,Novel,E,0,,,,,endoderm;epidermis;fin;mesenchyme;muscle;neural;periderm;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,ptk6b,novel,Novel,E,0,,,,,eye;neural,no_experimental_evidence,not_comparable
 erbb4a,ptk6b,novel,Novel,E,0,,,,,eye,no_experimental_evidence,not_comparable
 erbb4b,ptk6b,novel,Novel,E,0,,,,,epidermis;periderm;pronephros,no_experimental_evidence,not_comparable
 fgfr1a,ptk6b,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;ionocytes;neural;otic,no_experimental_evidence,not_comparable
@@ -2004,6 +2024,7 @@ ephb6,si:ch73-340m8.2,novel,Novel,E,0,,,,,endoderm;fin;hematopoietic;mesenchyme;
 erbb2,si:ch73-340m8.2,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;ionocytes;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
 erbb3a,si:ch73-340m8.2,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,si:ch73-340m8.2,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;periderm,no_experimental_evidence,not_comparable
+ERBB4,si:ch73-340m8.2,novel,Novel,E,0,,,,,endoderm,no_experimental_evidence,not_comparable
 erbb4a,si:ch73-340m8.2,novel,Novel,E,0,,,,,eye;neural;taste,no_experimental_evidence,not_comparable
 erbb4b,si:ch73-340m8.2,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;periderm,no_experimental_evidence,not_comparable
 fgfr1a,si:ch73-340m8.2,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;otic;periderm,no_experimental_evidence,not_comparable
@@ -2078,6 +2099,7 @@ ephb6,src,not_novel,Confirmed,A,1,PubMed,11466354,Jurkat cells(11466354),,axial;
 erbb2,src,not_novel,Confirmed,A,1,PubMed,14706618,,,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3a,src,not_novel,Confirmed,A,3,PubMed,40885854;39727945;37328102,ARID2 knockout(39727945);MPNST(37328102);MPNST cell lines(37328102);TFE3-rearranged Renal Cell Carcinoma(39727945);melanoma cells(40885854),,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;pigment;pronephros;taste,literature_broader,not_comparable
 erbb3b,src,not_novel,Confirmed,A,2,PubMed,40885854;37328102,MPNST cell lines(37328102),,blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;pigment;pronephros;taste,literature_broader,not_comparable
+ERBB4,src,not_novel,Confirmed,A,1,PubMed,28273943,,,axial;endoderm;epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm;taste,literature_broader,not_comparable
 erbb4a,src,not_novel,Confirmed,A,1,PubMed,32531343,,,eye;glial;hematopoietic;mesenchyme;muscle;neural;pigment,literature_broader,not_comparable
 erbb4b,src,not_novel,Confirmed,A,1,PubMed,28273943,human symptomatic epilepsy(28273943);temporal cortex(28273943),,endoderm;eye;fin;glial;hematopoietic;mesenchyme;mural;muscle;neural;periderm,literature_elsewhere,not_comparable
 fgfr1a,src,not_novel,Confirmed,A,2,PubMed,38572108;37832794,H9C2 cell line(38572108);osteosarcoma(37832794);primary cardiomyocytes(38572108),,axial;blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,literature_broader,not_comparable
@@ -2227,6 +2249,7 @@ ephb6,styk1a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;periderm;taste,no_experi
 erbb2,styk1a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;ionocytes;neural;periderm;taste,no_experimental_evidence,not_comparable
 erbb3a,styk1a,novel,Novel,E,0,,,,,axial;endoderm;epidermis;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;taste,no_experimental_evidence,not_comparable
 erbb3b,styk1a,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;ionocytes;mesenchyme;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
+ERBB4,styk1a,novel,Novel,E,0,,,,,muscle,no_experimental_evidence,not_comparable
 erbb4a,styk1a,novel,Novel,E,0,,,,,fin,no_experimental_evidence,not_comparable
 erbb4b,styk1a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;ionocytes;otic;periderm,no_experimental_evidence,not_comparable
 fgfr1a,styk1a,novel,Novel,E,0,,,,,endoderm;epidermis;fin;hematopoietic;periderm;taste,no_experimental_evidence,not_comparable
@@ -2298,6 +2321,7 @@ ephb6,styk1b,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;mese
 erbb2,styk1b,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,styk1b,novel,Novel,E,0,,,,,axial;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,styk1b,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,styk1b,novel,Novel,E,0,,,,,eye;mesenchyme;mural;muscle;neural,no_experimental_evidence,not_comparable
 erbb4a,styk1b,novel,Novel,E,0,,,,,epidermis;eye;glial;mesenchyme;muscle;neural;pigment;pronephros,no_experimental_evidence,not_comparable
 erbb4b,styk1b,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;neural;periderm;pigment;pronephros,no_experimental_evidence,not_comparable
 fgfr1a,styk1b,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
@@ -2372,6 +2396,7 @@ ephb6,syk,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;mes
 erbb2,syk,novel,Novel,E,0,,,,,hematopoietic;mesenchyme;neural;taste,no_experimental_evidence,not_comparable
 erbb3a,syk,novel,Novel,E,0,,,,,epidermis;glial;neural;pigment;taste,no_experimental_evidence,not_comparable
 erbb3b,syk,novel,Novel,E,0,,,,,blastomeres;endoderm;eye;fin;muscle;neural;taste,no_experimental_evidence,not_comparable
+ERBB4,syk,novel,Novel,E,0,,,,,eye;fin;glial;mesenchyme;neural,no_experimental_evidence,not_comparable
 erbb4a,syk,novel,Novel,E,0,,,,,epidermis;eye;glial;hematopoietic;mesenchyme;mural;muscle;neural;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb4b,syk,novel,Novel,E,0,,,,,eye;glial;hematopoietic;mesenchyme;mural;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 fgfr1a,syk,not_novel,Confirmed,A,1,PubMed,31513948,,,blastomeres;epidermis;glial;pigment,literature_broader,not_comparable
@@ -2447,6 +2472,7 @@ ephb6,tec,novel,Novel,E,0,,,,,endoderm;epidermis;eye;hematopoietic;ionocytes;mes
 erbb2,tec,not_novel,Confirmed,A,2,PubMed,37669313;36778430,KSHV reactivation(36778430),,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;otic;pronephros;taste,literature_broader,not_comparable
 erbb3a,tec,not_novel,Confirmed,A,1,PubMed,37669313,,,endoderm;eye;hematopoietic;mesenchyme;neural;otic;pronephros;taste,literature_broader,not_comparable
 erbb3b,tec,not_novel,Confirmed,A,1,PubMed,36778430,KSHV reactivation(36778430);Kaposi's sarcoma(36778430),,cephalic;endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;otic;pronephros,literature_broader,not_comparable
+ERBB4,tec,not_novel,Confirmed,A,2,PubMed,37669313;36778430,,,endoderm;eye;glial;hematopoietic;mesenchyme;neural;pigment,literature_broader,not_comparable
 erbb4a,tec,not_novel,Confirmed,A,2,PubMed,37669313;36778430,KSHV reactivation(36778430);cancer cells(36778430),,blastomeres;epidermis;eye;mesenchyme,literature_broader,not_comparable
 erbb4b,tec,not_novel,Confirmed,A,1,PubMed,37669313,,,epidermis;eye;glial;mesenchyme;muscle;neural,literature_broader,not_comparable
 fgfr1a,tec,not_novel,Confirmed,A,1,PubMed,30348976,SSCs(30348976);spermatogonial stem cells(30348976);testicular endothelial cells(30348976),,cephalic;endoderm;epidermis;eye;fin;glial;ionocytes;mesenchyme;mural;muscle;neural;periderm;pronephros;taste,literature_broader,not_comparable
@@ -2597,6 +2623,7 @@ ephb6,tnk2a,novel,Novel,E,0,,,,,eye;fin;glial;hematopoietic;ionocytes;mesenchyme
 erbb2,tnk2a,novel,Novel,E,0,,,,,epidermis;eye;fin;glial;hematopoietic;mesenchyme;neural;otic;pigment,no_experimental_evidence,not_comparable
 erbb3a,tnk2a,novel,Novel,E,0,,,,,epidermis;eye;fin;hematopoietic;mesenchyme;neural;otic;pigment,no_experimental_evidence,not_comparable
 erbb3b,tnk2a,novel,Novel,E,0,,,,,eye;mesenchyme;neural;otic,no_experimental_evidence,not_comparable
+ERBB4,tnk2a,novel,Novel,E,0,,,,,epidermis;eye;glial;hematopoietic;mesenchyme;mural;muscle;neural,no_experimental_evidence,not_comparable
 erbb4a,tnk2a,novel,Novel,E,0,,,,,epidermis;fin;glial;mesenchyme;muscle;neural;otic;pigment,no_experimental_evidence,not_comparable
 erbb4b,tnk2a,novel,Novel,E,0,,,,,glial;muscle;neural;otic,no_experimental_evidence,not_comparable
 fgfr1a,tnk2a,novel,Novel,E,0,,,,,epidermis;eye;fin;hematopoietic;neural;otic;pigment,no_experimental_evidence,not_comparable
@@ -2754,6 +2781,7 @@ ephb6,tyk2,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;neural;periderm;
 erbb2,tyk2,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;taste,no_experimental_evidence,not_comparable
 erbb3a,tyk2,not_novel,Confirmed,A,1,PubMed,14647450,myeloma cell line KAS-6/1(14647450),,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;otic;periderm;pigment;taste,literature_broader,not_comparable
 erbb3b,tyk2,not_novel,Confirmed,A,1,PubMed,14647450,KAS-6/1(14647450),,endoderm;epidermis;eye;fin;glial;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;taste,literature_broader,not_comparable
+ERBB4,tyk2,not_novel,Confirmed,A,1,PubMed,36376313,,,eye;glial;mesenchyme;mural;neural;periderm;pigment,literature_broader,not_comparable
 erbb4a,tyk2,not_novel,Confirmed,A,1,PubMed,36376313,,,epidermis;glial;mesenchyme;mural;muscle;pigment,literature_broader,not_comparable
 erbb4b,tyk2,not_novel,Confirmed,A,1,PubMed,36376313,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;neural;periderm;taste,literature_broader,not_comparable
 fgfr1a,tyk2,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -2828,6 +2856,7 @@ ephb6,yes1,novel,Novel,E,0,,,,,axial;blastomeres;endoderm;epidermis;eye;fin;glia
 erbb2,yes1,novel,Novel,E,0,,,,,axial;blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,yes1,novel,Novel,E,0,,,,,endoderm;epidermis;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3b,yes1,novel,Novel,E,0,,,,,blastomeres;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
+ERBB4,yes1,novel,Novel,E,0,,,,,endoderm;epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 erbb4a,yes1,novel,Novel,E,0,,,,,epidermis;eye;glial;hematopoietic;mesenchyme;muscle,no_experimental_evidence,not_comparable
 erbb4b,yes1,novel,Novel,E,0,,,,,blastomeres;epidermis;eye;glial;hematopoietic;mesenchyme;muscle;neural;periderm;pigment,no_experimental_evidence,not_comparable
 fgfr1a,yes1,novel,Novel,E,0,,,,,axial;blastomeres;cephalic;endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;otic;periderm;pigment;pronephros;taste,no_experimental_evidence,not_comparable
@@ -2903,6 +2932,7 @@ ephb6,yrk,novel,Novel,E,0,,,,,epidermis;eye;glial;hematopoietic;mesenchyme;neura
 erbb2,yrk,novel,Novel,E,0,,,,,endoderm;epidermis;eye;fin;glial;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;pronephros;taste,no_experimental_evidence,not_comparable
 erbb3a,yrk,novel,Novel,E,0,,,,,endoderm;epidermis;fin;hematopoietic;ionocytes;mesenchyme;mural;muscle;neural;periderm;taste,no_experimental_evidence,not_comparable
 erbb3b,yrk,novel,Novel,E,0,,,,,endoderm;epidermis;ionocytes;mesenchyme;muscle;neural;otic;periderm;taste,no_experimental_evidence,not_comparable
+ERBB4,yrk,novel,Novel,E,0,,,,,mesenchyme,no_experimental_evidence,not_comparable
 erbb4a,yrk,novel,Novel,E,0,,,,,eye;hematopoietic;mesenchyme,no_experimental_evidence,not_comparable
 erbb4b,yrk,novel,Novel,E,0,,,,,endoderm;epidermis;eye;otic;periderm,no_experimental_evidence,not_comparable
 fgfr1a,yrk,novel,Novel,E,0,,,,,endoderm;epidermis;eye;hematopoietic;ionocytes;mesenchyme;muscle;neural;periderm;taste,no_experimental_evidence,not_comparable
@@ -2972,6 +3002,7 @@ ephb4a,zap70,novel,Novel,E,0,,,,,axial;mesenchyme,no_experimental_evidence,not_c
 ephb4b,zap70,novel,Novel,E,0,,,,,eye;fin,no_experimental_evidence,not_comparable
 ephb6,zap70,novel,Novel,E,0,,,,,glial;muscle,no_experimental_evidence,not_comparable
 erbb2,zap70,novel,Novel,E,0,,,,,eye;muscle,no_experimental_evidence,not_comparable
+ERBB4,zap70,novel,Novel,E,0,,,,,eye;mesenchyme;muscle,no_experimental_evidence,not_comparable
 erbb4a,zap70,novel,Novel,E,0,,,,,epidermis;hematopoietic;mesenchyme;muscle,no_experimental_evidence,not_comparable
 erbb4b,zap70,novel,Novel,E,0,,,,,eye;fin;hematopoietic;mesenchyme;neural;periderm,no_experimental_evidence,not_comparable
 fgfr1a,zap70,novel,Novel,E,0,,,,,axial;eye;glial;hematopoietic;mesenchyme;muscle;neural,no_experimental_evidence,not_comparable

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-07-23T03:51:29.432393+00:00",
+  "generated_at": "2027-01-01T01:23:57.030331+00:00",
   "model": "gpt-4o-mini",
   "source": "survey:survey_results.json",
   "unit": "rtk_nrtk_pair",
-  "n_candidates": 2636,
-  "n_ok": 2636,
+  "n_candidates": 2661,
+  "n_ok": 2661,
   "n_error": 0,
   "candidates": [
     {
@@ -36379,11 +36379,35 @@
       "rtk": "ERBB4",
       "nrtk": "csk",
       "novelty": "novel",
-      "mean_deltaP": 0.501438,
-      "computed_relation": "positive",
-      "n_significant_strata": 3,
-      "n_tissues": 1,
+      "mean_deltaP": 0.345421,
+      "computed_relation": "mixed",
+      "n_significant_strata": 30,
+      "n_tissues": 11,
       "priority_tissues": [
+        {
+          "tissue": "taste",
+          "stages": [
+            "86"
+          ],
+          "mean_deltaP": 0.888889,
+          "abs_mean_deltaP": 0.888889,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "100",
+            "104",
+            "58",
+            "72",
+            "94"
+          ],
+          "mean_deltaP": 0.608777,
+          "abs_mean_deltaP": 0.608777,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
         {
           "tissue": "blastomeres",
           "stages": [
@@ -36392,58 +36416,160 @@
           "mean_deltaP": 0.501438,
           "abs_mean_deltaP": 0.501438,
           "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "78",
+            "96"
+          ],
+          "mean_deltaP": 0.492338,
+          "abs_mean_deltaP": 0.492338,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "118"
+          ],
+          "mean_deltaP": 0.447461,
+          "abs_mean_deltaP": 0.447461,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "100",
+            "120",
+            "60",
+            "88",
+            "94",
+            "96"
+          ],
+          "mean_deltaP": 0.400869,
+          "abs_mean_deltaP": 0.400869,
+          "computed_relation": "positive",
+          "n_significant_strata": 6
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.379979,
+          "abs_mean_deltaP": 0.379979,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "110",
+            "48",
+            "54",
+            "60",
+            "80"
+          ],
+          "mean_deltaP": 0.206806,
+          "abs_mean_deltaP": 0.206806,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "120",
+            "72",
+            "94",
+            "96"
+          ],
+          "mean_deltaP": 0.125464,
+          "abs_mean_deltaP": 0.125464,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "48",
+            "60",
+            "84"
+          ],
+          "mean_deltaP": 0.073624,
+          "abs_mean_deltaP": 0.073624,
+          "computed_relation": "positive",
           "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": -0.045672,
+          "abs_mean_deltaP": 0.045672,
+          "computed_relation": "negative",
+          "n_significant_strata": 1
         }
       ],
-      "generated_at": "2026-07-22T22:32:57.897635+00:00",
+      "generated_at": "2027-01-01T01:19:47.941955+00:00",
       "model": "gpt-4o-mini",
       "status": "ok",
-      "hypothesis": "ERBB4 signaling positively regulates the expression of csk during early zebrafish development.",
+      "hypothesis": "ERBB4 signaling positively regulates csk in zebrafish tissues.",
       "recommended_contexts": [
         {
-          "tissue": "blastomeres",
+          "tissue": "taste",
           "stages": [
-            "4"
+            "86"
           ],
-          "why_this_context": "This context shows the highest DeltaP, indicating a strong positive association where the effect may be most pronounced.",
+          "why_this_context": "Highest DeltaP indicating a strong and consistent correlation.",
           "priority": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "100",
+            "104"
+          ],
+          "why_this_context": "Second highest DeltaP indicating strong positive correlation across multiple stages.",
+          "priority": 2
         }
       ],
       "suggested_experiments": [
         {
           "priority": 1,
-          "title": "ERBB4 knockdown and NRTK assessment",
+          "title": "ERBB4 Knockdown and csk Expression Analysis",
           "approach": "genetic",
           "system": "zebrafish embryo",
-          "perturbation": "Use CRISPR/Cas9 to knock down ERBB4 expression.",
-          "readout": "Quantitative PCR (qPCR) will be used to measure csk mRNA levels.",
-          "controls": "Include a non-targeting gRNA and wild-type embryos as controls.",
-          "primary_tissues_stages": "blastomeres at 4 hpf",
-          "expected_outcome_if_causal": "Knockdown of ERBB4 will result in a significant decrease in csk expression compared to controls.",
-          "expected_outcome_if_not_causal": "No change in csk expression levels despite ERBB4 knockdown would argue against a causal relationship.",
+          "perturbation": "Knockdown ERBB4 using morpholino oligonucleotides targeting the ERBB4 mRNA.",
+          "readout": "Measure csk mRNA levels via quantitative PCR and protein levels via Western blot.",
+          "controls": "Morpholino against a non-targeting sequence to control for off-target effects.",
+          "primary_tissues_stages": "Taste tissue at 86 hpf.",
+          "expected_outcome_if_causal": "Reduced csk levels in ERBB4 morphants compared to controls.",
+          "expected_outcome_if_not_causal": "No change or inconsistency in csk levels in morphants compared to controls.",
           "difficulty": "moderate",
-          "notes": "Care must be taken to confirm efficiency of ERBB4 knockdown."
+          "notes": "Ensure specificity of morpholino; consider using a second approach for validation."
         },
         {
           "priority": 2,
-          "title": "ERBB4 activation and csk expression measurement",
+          "title": "ERBB4 Activation and csk Response Analysis",
           "approach": "pharmacologic",
-          "system": "zebrafish embryo",
-          "perturbation": "Administer a selective ERBB4 agonist (e.g., CP-724714) during blastomere stages.",
-          "readout": "Assess csk protein levels via Western blot or immunofluorescence.",
-          "controls": "Include DMSO-treated embryos as controls.",
-          "primary_tissues_stages": "blastomeres at 4 hpf",
-          "expected_outcome_if_causal": "Activation of ERBB4 will lead to an increase in csk expression compared to controls.",
-          "expected_outcome_if_not_causal": "No increase in csk expression would suggest that csk is not downstream of ERBB4.",
+          "system": "zebrafish larva",
+          "perturbation": "Treat with an ERBB4 agonist (e.g., heregulin) from 80 hpf onward.",
+          "readout": "Analyze csk expression via in situ hybridization in taste tissue at 86 hpf.",
+          "controls": "Vehicle-treated controls to assess the effect of the agonist.",
+          "primary_tissues_stages": "Taste tissue at 86 hpf.",
+          "expected_outcome_if_causal": "Increased csk expression in the taste tissue of treated larvae.",
+          "expected_outcome_if_not_causal": "No difference in csk expression between treated and vehicle groups.",
           "difficulty": "moderate",
-          "notes": "Timing and dosage of agonist treatment will be critical for observed effects."
+          "notes": "Monitor potential off-target effects due to drug treatment."
         }
       ],
-      "overall_recommendation": "Start with genetic knockdown of ERBB4 in blastomeres at 4 hpf to assess its impact on csk expression, followed by pharmacologic activation of ERBB4 in the same context to confirm findings. Both approaches target the most relevant tissue and stages based on the strongest DeltaP correlation.",
+      "overall_recommendation": "Begin with the targeted knockdown of ERBB4 in taste tissue at 86 hpf to explore the effects on csk expression. Follow this with pharmacologic activation of ERBB4 to assess csk responsiveness in the same or hematopoietic tissues, providing complementary insights into the regulatory relationship.",
       "risks_and_confounders": [
-        "Off-target effects of CRISPR/Cas9 may affect results.",
-        "Pharmacologic treatments may have non-specific effects on other pathways.",
-        "Compensatory mechanisms might mask the expected outcomes."
+        "Potential off-target effects from morpholino knockdown; context-dependent signaling variations."
       ]
     },
     {
@@ -38816,70 +38942,154 @@
       "rtk": "ERBB4",
       "nrtk": "tnk1",
       "novelty": "novel",
-      "mean_deltaP": 0.494673,
+      "mean_deltaP": 0.249933,
       "computed_relation": "positive",
-      "n_significant_strata": 1,
-      "n_tissues": 1,
+      "n_significant_strata": 14,
+      "n_tissues": 8,
       "priority_tissues": [
         {
-          "tissue": "neural",
+          "tissue": "mural",
           "stages": [
-            "8"
+            "60"
           ],
-          "mean_deltaP": 0.494673,
-          "abs_mean_deltaP": 0.494673,
+          "mean_deltaP": 0.988806,
+          "abs_mean_deltaP": 0.988806,
           "computed_relation": "positive",
           "n_significant_strata": 1
-        }
-      ],
-      "generated_at": "2026-07-22T22:35:27.829314+00:00",
-      "model": "gpt-4o-mini",
-      "status": "ok",
-      "hypothesis": "ERBB4 positively regulates tnk1 in neural tissue during zebrafish development.",
-      "recommended_contexts": [
+        },
+        {
+          "tissue": "pronephros",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.751773,
+          "abs_mean_deltaP": 0.751773,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "80"
+          ],
+          "mean_deltaP": 0.319444,
+          "abs_mean_deltaP": 0.319444,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.205612,
+          "abs_mean_deltaP": 0.205612,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
         {
           "tissue": "neural",
           "stages": [
-            "8"
+            "24",
+            "58",
+            "8",
+            "94"
           ],
-          "why_this_context": "Strong DeltaP value indicating a robust potential interaction in neural tissue at stage 8.",
+          "mean_deltaP": 0.190601,
+          "abs_mean_deltaP": 0.190601,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "36"
+          ],
+          "mean_deltaP": 0.163656,
+          "abs_mean_deltaP": 0.163656,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.112407,
+          "abs_mean_deltaP": 0.112407,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "110",
+            "26",
+            "60",
+            "72"
+          ],
+          "mean_deltaP": 0.048738,
+          "abs_mean_deltaP": 0.048738,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        }
+      ],
+      "generated_at": "2027-01-01T01:21:51.541257+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates TNK1 in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "60"
+          ],
+          "why_this_context": "Highest DeltaP value indicating strong correlation and consistency.",
           "priority": 1
+        },
+        {
+          "tissue": "pronephros",
+          "stages": [
+            "108"
+          ],
+          "why_this_context": "Second highest DeltaP value indicating potential biological relevance.",
+          "priority": 2
         }
       ],
       "suggested_experiments": [
         {
           "priority": 1,
-          "title": "ERBB4 Knockdown and tnk1 Expression Analysis",
+          "title": "ERBB4 knockdown and TNK1 expression analysis",
           "approach": "genetic",
           "system": "zebrafish embryo",
-          "perturbation": "Use morpholino oligonucleotides to knockdown ERBB4 expression.",
-          "readout": "Quantitative PCR and in situ hybridization to measure tnk1 expression levels.",
-          "controls": "Use a standard control morpholino and sibling embryos as controls.",
-          "primary_tissues_stages": "neural tissue at 8 hpf",
-          "expected_outcome_if_causal": "Significant reduction in tnk1 expression levels following ERBB4 knockdown.",
-          "expected_outcome_if_not_causal": "No change in tnk1 expression; demonstrates independence of ERBB4 and tnk1.",
+          "perturbation": "CRISPR/Cas9-mediated knockout of ERBB4",
+          "readout": "Quantitative RT-PCR and Western blot for TNK1 levels",
+          "controls": "Scrambled gRNA controls, wild-type embryos",
+          "primary_tissues_stages": "mural tissue at 60 hpf",
+          "expected_outcome_if_causal": "Decreased TNK1 expression levels following ERBB4 knockout.",
+          "expected_outcome_if_not_causal": "No change in TNK1 expression, indicating a lack of causal relationship.",
           "difficulty": "moderate",
-          "notes": "Ensure efficient morpholino delivery and confirm expression knockdown."
+          "notes": "Must confirm specific gRNA efficiency."
         },
         {
           "priority": 2,
-          "title": "Pharmacological Inhibition of ERBB4",
+          "title": "ERBB4 activation and TNK1 localization assessment",
           "approach": "pharmacologic",
           "system": "zebrafish larva",
-          "perturbation": "Apply an ERBB4 inhibitor (e.g., lapatinib) to the water.",
-          "readout": "Measure tnk1 levels via Western blot or qPCR post-treatment.",
-          "controls": "Untreated zebrafish and vehicle controls.",
-          "primary_tissues_stages": "neural tissue at 8 hpf",
-          "expected_outcome_if_causal": "Decrease in tnk1 levels corresponding to reduced ERBB4 activity.",
-          "expected_outcome_if_not_causal": "No reduction in tnk1 levels, suggesting ERBB4 does not regulate tnk1.",
+          "perturbation": "Treatment with ERBB4 agonist (e.g., Neuregulin-1)",
+          "readout": "Immunofluorescence microscopy for TNK1 localization",
+          "controls": "DMSO-treated controls",
+          "primary_tissues_stages": "pronephros at 108 hpf",
+          "expected_outcome_if_causal": "Increased nuclear localization of TNK1 upon ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in TNK1 localization.",
           "difficulty": "moderate",
-          "notes": "Monitor for off-target effects of the drug and confirm dosage."
+          "notes": "Confirm agonist specificity."
         }
       ],
-      "overall_recommendation": "Start with the genetic knockdown of ERBB4 using morpholinos in neural tissue at 8 hpf to observe its direct influence on tnk1 expression levels. Follow this with pharmacological inhibition to further validate findings and confirm the relationship. Together, these approaches provide a strong validation strategy given the positive DeltaP association.",
+      "overall_recommendation": "Begin with the ERBB4 knockdown approach in mural tissue at 60 hpf to evaluate TNK1 expression changes. Follow up with pharmacologic activation of ERBB4 in pronephros at 108 hpf to assess TNK1 localization. Using both experimental approaches will provide complementary evidence for the regulatory relationship.",
       "risks_and_confounders": [
-        "Off-target effects from morpholinos or drugs may lead to incorrect conclusions.",
-        "Compensatory regulatory mechanisms may mask the effect of ERBB4 perturbation on tnk1."
+        "Off-target effects in CRISPR/Cas9 could complicate results.",
+        "Potential compensatory mechanisms might mask TNK1 changes."
       ]
     },
     {
@@ -105386,11 +105596,72 @@
       "rtk": "ERBB4",
       "nrtk": "fer",
       "novelty": "novel",
-      "mean_deltaP": 0.342699,
-      "computed_relation": "positive",
-      "n_significant_strata": 2,
-      "n_tissues": 1,
+      "mean_deltaP": 0.376061,
+      "computed_relation": "mixed",
+      "n_significant_strata": 27,
+      "n_tissues": 12,
       "priority_tissues": [
+        {
+          "tissue": "periderm",
+          "stages": [
+            "34"
+          ],
+          "mean_deltaP": 0.916667,
+          "abs_mean_deltaP": 0.916667,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "84"
+          ],
+          "mean_deltaP": 0.87931,
+          "abs_mean_deltaP": 0.87931,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "102"
+          ],
+          "mean_deltaP": 0.875,
+          "abs_mean_deltaP": 0.875,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "otic",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.606667,
+          "abs_mean_deltaP": 0.606667,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "108",
+            "114"
+          ],
+          "mean_deltaP": 0.544559,
+          "abs_mean_deltaP": 0.544559,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "taste",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.513889,
+          "abs_mean_deltaP": 0.513889,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
         {
           "tissue": "blastomeres",
           "stages": [
@@ -105401,58 +105672,149 @@
           "abs_mean_deltaP": 0.342699,
           "computed_relation": "positive",
           "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "88",
+            "90",
+            "94",
+            "96"
+          ],
+          "mean_deltaP": 0.294215,
+          "abs_mean_deltaP": 0.294215,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104",
+            "84",
+            "86",
+            "96"
+          ],
+          "mean_deltaP": 0.272814,
+          "abs_mean_deltaP": 0.272814,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "114",
+            "72",
+            "98"
+          ],
+          "mean_deltaP": 0.240365,
+          "abs_mean_deltaP": 0.240365,
+          "computed_relation": "mixed",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "14",
+            "88"
+          ],
+          "mean_deltaP": 0.235831,
+          "abs_mean_deltaP": 0.235831,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "112",
+            "118",
+            "36",
+            "84",
+            "94"
+          ],
+          "mean_deltaP": 0.225343,
+          "abs_mean_deltaP": 0.225343,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
         }
       ],
-      "generated_at": "2026-07-22T23:30:23.214035+00:00",
+      "generated_at": "2027-01-01T01:19:04.430718+00:00",
       "model": "gpt-4o-mini",
       "status": "ok",
-      "hypothesis": "ERBB4 positively regulates fer in zebrafish blastomeres during early development.",
+      "hypothesis": "ERBB4 signaling positively regulates fer expression during zebrafish development.",
       "recommended_contexts": [
         {
-          "tissue": "blastomeres",
+          "tissue": "periderm",
           "stages": [
-            "3",
-            "4"
+            "34"
           ],
-          "why_this_context": "High mean DeltaP indicates a strong and consistent relationship at early developmental stages.",
+          "why_this_context": "High DeltaP suggests a strong association at an early developmental stage.",
           "priority": 1
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "84"
+          ],
+          "why_this_context": "Consistent positive correlation with DeltaP indicating potential developmental relevance.",
+          "priority": 2
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "102"
+          ],
+          "why_this_context": "Strong association and potential implications in skin development.",
+          "priority": 3
         }
       ],
       "suggested_experiments": [
         {
           "priority": 1,
-          "title": "ERBB4 Knockdown Analysis",
+          "title": "ERBB4 Knockdown Effects on fer Expression in Periderm",
           "approach": "genetic",
           "system": "zebrafish embryo",
-          "perturbation": "inject ERBB4-specific Morpholino oligonucleotides",
-          "readout": "measure levels of fer mRNA using qRT-PCR",
-          "controls": "use a standard control Morpholino",
-          "primary_tissues_stages": "blastomeres at 3-4 hpf",
-          "expected_outcome_if_causal": "Significant reduction in fer mRNA levels following ERBB4 knockdown.",
-          "expected_outcome_if_not_causal": "No change in fer levels despite ERBB4 knockdown suggests independence.",
+          "perturbation": "Use morpholino oligonucleotides to knock down ERBB4 at 32 hpf.",
+          "readout": "Quantitative PCR to measure fer mRNA levels at 34 hpf.",
+          "controls": "Use standard control morpholinos and confirm ERBB4 knockdown via Western blot.",
+          "primary_tissues_stages": "periderm, 34 hpf",
+          "expected_outcome_if_causal": "Reduced fer expression in ERBB4 knockdown embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No significant changes in fer expression.",
           "difficulty": "moderate",
-          "notes": "Careful validation of Morpholino efficacy is required."
+          "notes": "Consider off-target effects of morpholinos."
         },
         {
           "priority": 2,
-          "title": "ERBB4 Overexpression Experiment",
-          "approach": "genetic",
-          "system": "zebrafish embryo",
-          "perturbation": "inject ERBB4 mRNA",
-          "readout": "measure levels of fer protein by Western blotting",
-          "controls": "injection of a control mRNA",
-          "primary_tissues_stages": "blastomeres at 3-4 hpf",
-          "expected_outcome_if_causal": "Increased fer protein levels in response to ERBB4 overexpression.",
-          "expected_outcome_if_not_causal": "No increase in fer levels indicates lack of regulation by ERBB4.",
+          "title": "ERBB4 Activation and fer Upregulation in Axial Tissue",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat embryos with ERBB4 activating ligand (e.g., EGF) starting at 76 hpf.",
+          "readout": "Immunohistochemistry to detect fer protein levels in axial tissue at 84 hpf.",
+          "controls": "Include untreated embryos and low-dose EGF treatment as controls.",
+          "primary_tissues_stages": "axial, 84 hpf",
+          "expected_outcome_if_causal": "Increased fer expression and activity upon ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No increase in fer levels.",
           "difficulty": "moderate",
-          "notes": "Ensure proper delivery of mRNA and monitoring of overexpression."
+          "notes": "Ensure proper ligand concentration to avoid non-specific effects."
+        },
+        {
+          "priority": 3,
+          "title": "Inhibition of ERBB4 and fer in Epidermis",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Administer ERBB4 inhibitor at 94 hpf.",
+          "readout": "Western blot to assess fer protein levels in epidermis at 102 hpf.",
+          "controls": "Use DMSO as a control treatment.",
+          "primary_tissues_stages": "epidermis, 102 hpf",
+          "expected_outcome_if_causal": "Decreased fer protein levels in ERBB4-inhibited larvae compared to controls.",
+          "expected_outcome_if_not_causal": "Similar fer protein levels in both inhibited and control groups.",
+          "difficulty": "hard",
+          "notes": "Confirm inhibitor specificity through secondary assays."
         }
       ],
-      "overall_recommendation": "Start with genetic manipulation through morpholino knockdown of ERBB4 in blastomeres at 3-4 hpf to assess its effect on fer expression. Follow this with overexpression experiments to further establish the regulatory relationship. Monitoring both mRNA and protein levels will provide comprehensive insights into the causality between ERBB4 and fer.",
+      "overall_recommendation": "Start by validating the role of ERBB4 in regulating fer in the periderm, as it shows the highest DeltaP and developmental relevance. Following this, explore ERBB4 activation in axial tissue, and finally, test inhibition effects in epidermis. This approach allows for a thorough investigation of the regulatory relationship across key developmental stages.",
       "risks_and_confounders": [
-        "Non-specific effects of Morpholinos.",
-        "Potential off-target effects of injected mRNA.",
-        "Variable efficiency in gene expression alterations."
+        "Potential off-target effects of morpholinos could confound results.",
+        "Pharmacologic responses may vary with concentration, requiring careful titration."
       ]
     },
     {
@@ -436845,11 +437207,71 @@
       "rtk": "ERBB4",
       "nrtk": "SRMS",
       "novelty": "novel",
-      "mean_deltaP": 0.111111,
+      "mean_deltaP": 0.223745,
       "computed_relation": "positive",
-      "n_significant_strata": 1,
-      "n_tissues": 1,
+      "n_significant_strata": 23,
+      "n_tissues": 9,
       "priority_tissues": [
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "88"
+          ],
+          "mean_deltaP": 0.987879,
+          "abs_mean_deltaP": 0.987879,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "106",
+            "118"
+          ],
+          "mean_deltaP": 0.741124,
+          "abs_mean_deltaP": 0.741124,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "114",
+            "46",
+            "56",
+            "76"
+          ],
+          "mean_deltaP": 0.250928,
+          "abs_mean_deltaP": 0.250928,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "120",
+            "82",
+            "86"
+          ],
+          "mean_deltaP": 0.170591,
+          "abs_mean_deltaP": 0.170591,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "110",
+            "28",
+            "48",
+            "60",
+            "78"
+          ],
+          "mean_deltaP": 0.121217,
+          "abs_mean_deltaP": 0.121217,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
         {
           "tissue": "blastomeres",
           "stages": [
@@ -436859,56 +437281,99 @@
           "abs_mean_deltaP": 0.111111,
           "computed_relation": "positive",
           "n_significant_strata": 1
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "21",
+            "78"
+          ],
+          "mean_deltaP": 0.110713,
+          "abs_mean_deltaP": 0.110713,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.08954,
+          "abs_mean_deltaP": 0.08954,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "28",
+            "36"
+          ],
+          "mean_deltaP": 0.033093,
+          "abs_mean_deltaP": 0.033093,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
         }
       ],
-      "generated_at": "2026-07-23T02:56:56.568019+00:00",
+      "generated_at": "2027-01-01T01:22:27.627111+00:00",
       "model": "gpt-4o-mini",
       "status": "ok",
-      "hypothesis": "ERBB4 activates SRMS signaling pathways in zebrafish blastomeres.",
+      "hypothesis": "ERBB4 positively regulates SRMS in zebrafish development.",
       "recommended_contexts": [
         {
-          "tissue": "blastomeres",
+          "tissue": "epidermis",
           "stages": [
-            "3"
+            "88"
           ],
-          "why_this_context": "This context shows the strongest DeltaP and is the only significant tissue for this pair.",
+          "why_this_context": "Epidermis has the highest |mean DeltaP|, indicating strong association.",
           "priority": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "106"
+          ],
+          "why_this_context": "Endoderm is also significantly associated with a strong DeltaP.",
+          "priority": 2
         }
       ],
       "suggested_experiments": [
         {
           "priority": 1,
-          "title": "ERBB4 Overexpression and SRMS Activity Assay",
+          "title": "ERBB4 Morpholino Knockdown Effect on SRMS Expression",
           "approach": "genetic",
           "system": "zebrafish embryo",
-          "perturbation": "mRNA injection of ERBB4",
-          "readout": "Quantitative PCR to measure SRMS expression levels",
-          "controls": "Control mRNA injection (e.g., GFP)",
-          "primary_tissues_stages": "blastomeres at 3 hpf",
-          "expected_outcome_if_causal": "Increased SRMS expression following ERBB4 overexpression.",
-          "expected_outcome_if_not_causal": "No change in SRMS expression upon ERBB4 overexpression.",
+          "perturbation": "Utilize ERBB4 morpholinos to knock down ERBB4 expression.",
+          "readout": "Measure SRMS mRNA levels using qPCR and in situ hybridization.",
+          "controls": "Use a mismatched morpholino and wild-type controls.",
+          "primary_tissues_stages": "epidermis at 88 hpf",
+          "expected_outcome_if_causal": "Reduction in SRMS expression levels with ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No significant change in SRMS levels, suggesting correlation only.",
           "difficulty": "moderate",
-          "notes": "Ensure proper dosing and timing for mRNA injection."
+          "notes": "Ensure morpholino efficiency and specificity are validated."
         },
         {
           "priority": 2,
-          "title": "ERBB4 Inhibition and SRMS Activity Measurement",
+          "title": "ERBB4 Activator Effect on SRMS Expression",
           "approach": "pharmacologic",
           "system": "zebrafish embryo",
-          "perturbation": "Treatment with ERBB4 inhibitor (e.g., PD168393)",
-          "readout": "Western blot or immunofluorescence to assess SRMS protein levels",
-          "controls": "DMSO vehicle control",
-          "primary_tissues_stages": "blastomeres at 3 hpf",
-          "expected_outcome_if_causal": "Decreased SRMS levels following ERBB4 inhibition.",
-          "expected_outcome_if_not_causal": "No reduction in SRMS levels, suggesting independence from ERBB4.",
-          "difficulty": "moderate",
-          "notes": "Monitor for potential off-target effects from the inhibitor."
+          "perturbation": "Treat with a small molecule ERBB4 agonist.",
+          "readout": "Assess SRMS protein levels via Western blotting or immunohistochemistry.",
+          "controls": "Vehicle-treated controls.",
+          "primary_tissues_stages": "endoderm at 106 hpf",
+          "expected_outcome_if_causal": "Increased SRMS expression in response to ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No significant change in SRMS levels.",
+          "difficulty": "hard",
+          "notes": "Monitor for off-target drug effects and confirm specificity."
         }
       ],
-      "overall_recommendation": "Start experiments in zebrafish blastomeres at 3 hpf using both overexpression and inhibition approaches. The genetic overexpression assay should confirm whether ERBB4 directly affects SRMS expression, while the pharmacologic inhibition will help exclude alternative pathways.",
+      "overall_recommendation": "Start with the epidermis at 88 hpf using genetic knockdown of ERBB4 to track SRMS expression changes. Follow up with pharmacologic activation in the endoderm at 106 hpf to further validate the relationship. Employ multiple readouts to strengthen findings.",
       "risks_and_confounders": [
-        "Non-specific effects of mRNA injection or pharmacological agents.",
-        "Potential compensatory pathways activating SRMS independent of ERBB4."
+        "Off-target effects from morpholinos.",
+        "Potential compensatory mechanisms in knockdown experiments.",
+        "Specificity of the pharmacologic agent."
       ]
     },
     {
@@ -473786,11 +474251,112 @@
       "rtk": "ERBB4",
       "nrtk": "tnk2b",
       "novelty": "novel",
-      "mean_deltaP": 0.065075,
+      "mean_deltaP": 0.250581,
       "computed_relation": "positive",
-      "n_significant_strata": 2,
-      "n_tissues": 1,
+      "n_significant_strata": 30,
+      "n_tissues": 11,
       "priority_tissues": [
+        {
+          "tissue": "glial",
+          "stages": [
+            "64"
+          ],
+          "mean_deltaP": 0.990476,
+          "abs_mean_deltaP": 0.990476,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.984906,
+          "abs_mean_deltaP": 0.984906,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.977162,
+          "abs_mean_deltaP": 0.977162,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mural",
+          "stages": [
+            "114",
+            "96"
+          ],
+          "mean_deltaP": 0.735424,
+          "abs_mean_deltaP": 0.735424,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.320614,
+          "abs_mean_deltaP": 0.320614,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104",
+            "120",
+            "94",
+            "96"
+          ],
+          "mean_deltaP": 0.272281,
+          "abs_mean_deltaP": 0.272281,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104",
+            "86"
+          ],
+          "mean_deltaP": 0.210495,
+          "abs_mean_deltaP": 0.210495,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "116"
+          ],
+          "mean_deltaP": 0.159009,
+          "abs_mean_deltaP": 0.159009,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "112",
+            "118",
+            "14",
+            "36",
+            "66",
+            "76",
+            "84"
+          ],
+          "mean_deltaP": 0.083936,
+          "abs_mean_deltaP": 0.083936,
+          "computed_relation": "positive",
+          "n_significant_strata": 7
+        },
         {
           "tissue": "blastomeres",
           "stages": [
@@ -473799,58 +474365,84 @@
           "mean_deltaP": 0.065075,
           "abs_mean_deltaP": 0.065075,
           "computed_relation": "positive",
-          "n_significant_strata": 2
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "30",
+            "36",
+            "48",
+            "50",
+            "54",
+            "60",
+            "84"
+          ],
+          "mean_deltaP": 0.050186,
+          "abs_mean_deltaP": 0.050186,
+          "computed_relation": "positive",
+          "n_significant_strata": 9
         }
       ],
-      "generated_at": "2026-07-23T03:28:00.551356+00:00",
+      "generated_at": "2027-01-01T01:21:40.057299+00:00",
       "model": "gpt-4o-mini",
       "status": "ok",
-      "hypothesis": "Activation of ERBB4 positively regulates the expression of tnk2b in zebrafish blastomeres during early development.",
+      "hypothesis": "ERBB4 positively regulates tnk2b expression in zebrafish glial cells and ionocytes.",
       "recommended_contexts": [
         {
-          "tissue": "blastomeres",
+          "tissue": "glial",
           "stages": [
-            "5"
+            "64"
           ],
-          "why_this_context": "Highest DeltaP value indicates strong association; early embryonic stages are crucial for establishing cellular signaling pathways.",
+          "why_this_context": "Highest DeltaP suggests strong co-occurrence supporting causal relationship.",
           "priority": 1
+        },
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "96"
+          ],
+          "why_this_context": "Consistent high DeltaP, indicating potential regulatory interactions.",
+          "priority": 2
         }
       ],
       "suggested_experiments": [
         {
           "priority": 1,
-          "title": "ERBB4 Knockdown and tnk2b Expression Analysis",
+          "title": "ERBB4 Knockdown in Glial Cells",
           "approach": "genetic",
           "system": "zebrafish embryo",
-          "perturbation": "Use CRISPR/Cas9 to knock down ERBB4 in 5 hpf embryos.",
-          "readout": "Quantitative PCR to measure tnk2b transcript levels.",
-          "controls": "Use a non-targeting control guide RNA and mock injections.",
-          "primary_tissues_stages": "blastomeres at 5 hpf",
-          "expected_outcome_if_causal": "Significant decrease in tnk2b expression upon ERBB4 knockdown.",
-          "expected_outcome_if_not_causal": "No change or slight change in tnk2b levels, indicating alternative regulation mechanisms.",
+          "perturbation": "Use morpholino oligonucleotides to knock down ERBB4 at 64 hpf.",
+          "readout": "Measure tnk2b expression using qPCR and in situ hybridization.",
+          "controls": "Control morpholino treated embryos as negative controls.",
+          "primary_tissues_stages": "glial cells at 64 hpf",
+          "expected_outcome_if_causal": "Decreased tnk2b expression in ERBB4 knockdown embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No change in tnk2b expression, suggesting lack of regulatory influence.",
           "difficulty": "moderate",
-          "notes": "Ensure specificity of CRISPR is validated to confirm effects are solely from ERBB4 targeting."
+          "notes": "Ensure specificity of morpholino design to avoid off-target effects."
         },
         {
           "priority": 2,
-          "title": "ERBB4 Activation and tnk2b Measurement",
+          "title": "ERBB4 Activation in Ionocytes",
           "approach": "pharmacologic",
-          "system": "zebrafish embryo",
-          "perturbation": "Treat embryos at 5 hpf with an ERBB4 agonist (e.g., neuregulin) to enhance ERBB4 signaling.",
-          "readout": "In situ hybridization or quantitative PCR for tnk2b expression.",
-          "controls": "Use untreated control embryos and an irrelevant pharmacological treatment.",
-          "primary_tissues_stages": "blastomeres at 5 hpf",
-          "expected_outcome_if_causal": "Increased tnk2b levels in treated embryos compared to controls.",
-          "expected_outcome_if_not_causal": "No change in tnk2b expression post-treatment, suggesting no direct regulatory relationship.",
+          "system": "zebrafish larva",
+          "perturbation": "Administer ERBB4 agonist (e.g., EGF) at 96 hpf.",
+          "readout": "Assess tnk2b levels via qPCR and western blot analysis.",
+          "controls": "Vehicle-treated larvae as controls.",
+          "primary_tissues_stages": "ionocytes at 96 hpf",
+          "expected_outcome_if_causal": "Increased tnk2b levels in EGF-treated embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No increase in tnk2b expression, indicating ERBB4 is not influencing tnk2b.",
           "difficulty": "moderate",
-          "notes": "Evaluate dose-response relationship for the agonist to define effective concentrations."
+          "notes": "Test different dosages of EGF for optimal activation."
         }
       ],
-      "overall_recommendation": "Starting with genetic manipulation of ERBB4 in 5 hpf blastomeres will provide direct evidence of its role in regulating tnk2b. Follow-up with pharmacological activation to reinforce or challenge the initial findings. This dual approach will offer robust evidence regarding the causative relationship.",
+      "overall_recommendation": "Start with the glial context at 64 hpf to test ERBB4 knockdown effects on tnk2b. Follow up with ionocyte experiments at 96 hpf using pharmacologic activation as a complementary approach. This strategy targets the highest DeltaP tissues for rigorous validation.",
       "risks_and_confounders": [
-        "Possibility of off-target effects with CRISPR could confound results.",
-        "Pharmacological agents may have pleiotropic effects, complicating interpretation.",
-        "Early developmental stages may mask longer-term regulatory effects."
+        "Potential off-target effects from morpholinos.",
+        "Non-specific effects of pharmacological agents.",
+        "Variable expression levels of tnk2b independent of ERBB4 signaling."
       ]
     },
     {
@@ -494855,6 +495447,3498 @@
       "risks_and_confounders": [
         "Off-target effects from genetic manipulation could affect outcomes.",
         "Non-specific drug effects may confound pharmacological results."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk2ba",
+      "rtk": "ERBB4",
+      "nrtk": "ptk2ba",
+      "novelty": "novel",
+      "mean_deltaP": 0.466145,
+      "computed_relation": "positive",
+      "n_significant_strata": 6,
+      "n_tissues": 4,
+      "priority_tissues": [
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "26"
+          ],
+          "mean_deltaP": 0.992701,
+          "abs_mean_deltaP": 0.992701,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "78",
+            "84"
+          ],
+          "mean_deltaP": 0.649989,
+          "abs_mean_deltaP": 0.649989,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "14",
+            "26"
+          ],
+          "mean_deltaP": 0.168763,
+          "abs_mean_deltaP": 0.168763,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "pigment",
+          "stages": [
+            "60"
+          ],
+          "mean_deltaP": 0.166667,
+          "abs_mean_deltaP": 0.166667,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:18:25.731480+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates ptk2ba in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "26"
+          ],
+          "why_this_context": "Highest DeltaP value indicating strong correlation at this stage.",
+          "priority": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "78",
+            "84"
+          ],
+          "why_this_context": "Moderate DeltaP suggests further exploration is beneficial.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and ptk2ba Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "CRISPR/Cas9-mediated knockout of ERBB4",
+          "readout": "qPCR and Western blot analysis of ptk2ba expression",
+          "controls": "Control morpholino-injected embryos",
+          "primary_tissues_stages": "hematopoietic at 26 hpf",
+          "expected_outcome_if_causal": "Significant decrease in ptk2ba expression in ERBB4 knockdown embryos.",
+          "expected_outcome_if_not_causal": "No change in ptk2ba expression levels, indicating a mere association.",
+          "difficulty": "moderate",
+          "notes": "Ensure off-target effects of CRISPR are minimized."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and ptk2ba Analysis",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Administer EGF to activate ERBB4 signaling",
+          "readout": "Immunostaining for ptk2ba localization in endodermal tissues",
+          "controls": "DMSO treated embryos as control",
+          "primary_tissues_stages": "endoderm at 78-84 hpf",
+          "expected_outcome_if_causal": "Increased ptk2ba localization and/or expression upon ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No observable changes in ptk2ba levels post EGF treatment.",
+          "difficulty": "moderate",
+          "notes": "Timing of EGF delivery must align with peak ERBB4 activity."
+        }
+      ],
+      "overall_recommendation": "Start with the hematopoietic tissue at 26 hpf for initial experiments focusing on ERBB4 knockdown, as this context shows the strongest correlation. Follow up with endodermal analysis post ERBB4 activation using pharmacological means to investigate NRTK regulation.",
+      "risks_and_confounders": [
+        "Potential redundancy in signaling pathways involving other RTKs, which may confound results.",
+        "Off-target effects or compensatory mechanisms in gene knockdowns could obscure true relationships.",
+        "Environmental factors affecting signaling pathways during the experimental timings."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||jak3",
+      "rtk": "ERBB4",
+      "nrtk": "jak3",
+      "novelty": "novel",
+      "mean_deltaP": 0.420629,
+      "computed_relation": "positive",
+      "n_significant_strata": 4,
+      "n_tissues": 3,
+      "priority_tissues": [
+        {
+          "tissue": "axial",
+          "stages": [
+            "116"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "108",
+            "84"
+          ],
+          "mean_deltaP": 0.291258,
+          "abs_mean_deltaP": 0.291258,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "76"
+          ],
+          "mean_deltaP": 0.1,
+          "abs_mean_deltaP": 0.1,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:18:34.019604+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates jak3 signaling during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "axial",
+          "stages": [
+            "116"
+          ],
+          "why_this_context": "This context has the highest mean DeltaP, indicating a strong association.",
+          "priority": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "108",
+            "84"
+          ],
+          "why_this_context": "This context has a moderate mean DeltaP and shows significant stratification at multiple stages.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown with Morpholinos",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Injection of ERBB4-specific morpholinos at the 1-2 cell stage to knock down expression.",
+          "readout": "Quantification of jak3 expression using qPCR and/or Western blot analysis.",
+          "controls": "Use a control morpholino that does not affect ERBB4 expression.",
+          "primary_tissues_stages": "axial at 116 hpf",
+          "expected_outcome_if_causal": "Reduction in jak3 levels after ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No significant change in jak3 expression levels.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper morpholino design for specificity."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation via AG1478 Treatment",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Treatment with AG1478 (EGFR tyrosine kinase inhibitor) at 108 hpf to reduce ERBB4 signaling.",
+          "readout": "Assessment of jak3 phosphorylation levels via Western blot.",
+          "controls": "Use DMSO control for treatment comparisons.",
+          "primary_tissues_stages": "endoderm at 108 hpf",
+          "expected_outcome_if_causal": "Increased jak3 phosphorylation after ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in jak3 phosphorylation levels.",
+          "difficulty": "moderate",
+          "notes": "Confirm AG1478 dosing does not induce off-target effects."
+        }
+      ],
+      "overall_recommendation": "Start by investigating the role of ERBB4 in jak3 regulation in axial tissue at 116 hpf using morpholino knockdown. Follow this by perturbing ERBB4 signaling in the endoderm at 108 hpf using pharmacologic strategies to assess the impact on jak3 signaling. These complementary approaches will provide robust insights into the causal relationship.",
+      "risks_and_confounders": [
+        "Off-target effects from morpholinos could complicate results.",
+        "Compensatory mechanisms in zebrafish may mask the true relationship."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||hck",
+      "rtk": "ERBB4",
+      "nrtk": "hck",
+      "novelty": "novel",
+      "mean_deltaP": 0.40569,
+      "computed_relation": "positive",
+      "n_significant_strata": 7,
+      "n_tissues": 6,
+      "priority_tissues": [
+        {
+          "tissue": "axial",
+          "stages": [
+            "110"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "58",
+            "72"
+          ],
+          "mean_deltaP": 0.553679,
+          "abs_mean_deltaP": 0.553679,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mural",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.489305,
+          "abs_mean_deltaP": 0.489305,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "36"
+          ],
+          "mean_deltaP": 0.140414,
+          "abs_mean_deltaP": 0.140414,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "78"
+          ],
+          "mean_deltaP": 0.083333,
+          "abs_mean_deltaP": 0.083333,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "60"
+          ],
+          "mean_deltaP": 0.019417,
+          "abs_mean_deltaP": 0.019417,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:18:49.718450+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates hck in zebrafish during hematopoietic development.",
+      "recommended_contexts": [
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "58",
+            "72"
+          ],
+          "why_this_context": "High mean DeltaP indicates a strong association in hematopoietic development.",
+          "priority": 1
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "110"
+          ],
+          "why_this_context": "Consistent DeltaP suggests potential regulation in later stages of axial development.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Loss-of-Function Assay",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "CRISPR/Cas9 knockout of ERBB4",
+          "readout": "Quantitative PCR measurement of hck expression levels",
+          "controls": "CRISPR targeting a non-functional sequence",
+          "primary_tissues_stages": "hematopoietic at stages 58 and 72",
+          "expected_outcome_if_causal": "Reduced hck expression in ERBB4 knockout compared to controls.",
+          "expected_outcome_if_not_causal": "No change in hck expression levels.",
+          "difficulty": "moderate",
+          "notes": "Ensure efficient ERBB4 knockout verification via sequencing."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation Assay",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Treatment with an ERBB4 agonist (e.g., Neuregulin)",
+          "readout": "In situ hybridization for hck expression levels",
+          "controls": "DMSO treatment as a vehicle control",
+          "primary_tissues_stages": "hematopoietic at stages 58 and 72",
+          "expected_outcome_if_causal": "Increased hck expression in treated embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No change in hck expression in response to the drug.",
+          "difficulty": "moderate",
+          "notes": "Careful dose-response validation required."
+        },
+        {
+          "priority": 3,
+          "title": "Temporal Analysis of ERBB4 and hck",
+          "approach": "imaging",
+          "system": "zebrafish embryo",
+          "perturbation": "Use of a live-cell imaging assay to study ERBB4 and hck co-localization",
+          "readout": "Fluorescent reporters for ERBB4 and hck",
+          "controls": "Employed non-targeting control sensors",
+          "primary_tissues_stages": "axial at stage 110",
+          "expected_outcome_if_causal": "Co-localization of ERBB4 and hck during critical stages of development.",
+          "expected_outcome_if_not_causal": "No co-localization observed.",
+          "difficulty": "hard",
+          "notes": "Optimization of imaging setup required."
+        }
+      ],
+      "overall_recommendation": "Prioritize experiments in the hematopoietic tissue at stages 58 and 72 to assess ERBB4's regulatory role over hck. Begin with genetic knockout assays to establish causality, then verify with pharmacological activation and imaging for spatiotemporal dynamics.",
+      "risks_and_confounders": [
+        "Redundancy or compensation from other RTKs in the same pathway.",
+        "Potential off-target effects from genetic perturbations.",
+        "Variable expression levels due to developmental stage discrepancies."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||abl2",
+      "rtk": "ERBB4",
+      "nrtk": "abl2",
+      "novelty": "novel",
+      "mean_deltaP": 0.369776,
+      "computed_relation": "mixed",
+      "n_significant_strata": 24,
+      "n_tissues": 12,
+      "priority_tissues": [
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "88"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "otic",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.977401,
+          "abs_mean_deltaP": 0.977401,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "94"
+          ],
+          "mean_deltaP": 0.969697,
+          "abs_mean_deltaP": 0.969697,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "36",
+            "80",
+            "96"
+          ],
+          "mean_deltaP": 0.672731,
+          "abs_mean_deltaP": 0.672731,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "110"
+          ],
+          "mean_deltaP": 0.48389,
+          "abs_mean_deltaP": 0.48389,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "pigment",
+          "stages": [
+            "72"
+          ],
+          "mean_deltaP": 0.482857,
+          "abs_mean_deltaP": 0.482857,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104",
+            "84"
+          ],
+          "mean_deltaP": 0.344363,
+          "abs_mean_deltaP": 0.344363,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "14",
+            "46"
+          ],
+          "mean_deltaP": 0.23097,
+          "abs_mean_deltaP": 0.23097,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "104",
+            "116"
+          ],
+          "mean_deltaP": 0.226529,
+          "abs_mean_deltaP": 0.226529,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "64",
+            "74"
+          ],
+          "mean_deltaP": 0.180278,
+          "abs_mean_deltaP": 0.180278,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "118",
+            "48",
+            "56",
+            "96"
+          ],
+          "mean_deltaP": 0.127325,
+          "abs_mean_deltaP": 0.127325,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "74",
+            "78",
+            "84",
+            "94"
+          ],
+          "mean_deltaP": 0.117251,
+          "abs_mean_deltaP": 0.117251,
+          "computed_relation": "mixed",
+          "n_significant_strata": 4
+        }
+      ],
+      "generated_at": "2027-01-01T01:19:15.994557+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 signaling positively regulates abl2 expression in ionocytes and otic tissue during critical stages of development.",
+      "recommended_contexts": [
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "88"
+          ],
+          "why_this_context": "Strongest DeltaP with significant gene association at this stage, suggesting critical developmental regulation.",
+          "priority": 1
+        },
+        {
+          "tissue": "otic",
+          "stages": [
+            "104"
+          ],
+          "why_this_context": "High DeltaP and inferred positive regulation provide a robust context for testing the hypothesis in auditory development.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "RTK Knockdown in Ionocytes",
+          "approach": "genetic",
+          "system": "zebrafish larvae (88 hpf)",
+          "perturbation": "Use CRISPR-Cas9 to knock out ERBB4",
+          "readout": "Quantitative PCR measuring abl2 expression levels",
+          "controls": "Use non-targeting gRNA and wild-type larvae as controls",
+          "primary_tissues_stages": "ionocytes at 88 hpf",
+          "expected_outcome_if_causal": "Decreased ab2 expression in ERBB4 knockdowns compared to controls.",
+          "expected_outcome_if_not_causal": "No significant changes in abl2 expression levels; suggesting correlation rather than causation.",
+          "difficulty": "moderate",
+          "notes": "Ensure appropriate targeting of ERBB4 to avoid off-target effects."
+        },
+        {
+          "priority": 2,
+          "title": "Pharmacologic Inhibition of ERBB4",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryos (104 hpf)",
+          "perturbation": "Treat embryos with an ERBB4-specific inhibitor (e.g., canertinib)",
+          "readout": "Assess abl2 expression levels using in situ hybridization",
+          "controls": "Solvent-treated embryos as controls",
+          "primary_tissues_stages": "otic tissue at 104 hpf",
+          "expected_outcome_if_causal": "Reduction in abl2 expression in treated embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No observable changes in abl2 levels despite ERBB4 inhibition.",
+          "difficulty": "easy",
+          "notes": "Monitor for toxicity effects of the drug on development."
+        }
+      ],
+      "overall_recommendation": "Start by investigating the role of ERBB4 in regulating abl2 in ionocytes at 88 hpf using genetic knockdown followed by pharmacologic inhibition in otic tissues at 104 hpf. These contexts are most strongly related to the computed DeltaP and may provide evidence for the proposed regulatory relationship.",
+      "risks_and_confounders": [
+        "Potential off-target effects of CRISPR/Cas9 and specific inhibitors, as well as compensatory mechanisms from other RTKs or pathways."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk6a",
+      "rtk": "ERBB4",
+      "nrtk": "ptk6a",
+      "novelty": "novel",
+      "mean_deltaP": 0.352911,
+      "computed_relation": "positive",
+      "n_significant_strata": 8,
+      "n_tissues": 6,
+      "priority_tissues": [
+        {
+          "tissue": "otic",
+          "stages": [
+            "82"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "28"
+          ],
+          "mean_deltaP": 0.788162,
+          "abs_mean_deltaP": 0.788162,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "pronephros",
+          "stages": [
+            "36"
+          ],
+          "mean_deltaP": 0.5,
+          "abs_mean_deltaP": 0.5,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.241418,
+          "abs_mean_deltaP": 0.241418,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "48",
+            "92",
+            "94"
+          ],
+          "mean_deltaP": 0.091086,
+          "abs_mean_deltaP": 0.091086,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "72"
+          ],
+          "mean_deltaP": 0.020454,
+          "abs_mean_deltaP": 0.020454,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:19:23.630789+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates the expression of ptk6a in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "otic",
+          "stages": [
+            "82"
+          ],
+          "why_this_context": "Highest DeltaP value and strong correlation suggest significant interaction at this stage.",
+          "priority": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "28"
+          ],
+          "why_this_context": "Second highest DeltaP value indicates a strong potential relationship at this developmental stage.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "CRISPR-Cas9 Knockout of ERBB4",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use CRISPR-Cas9 to knock out ERBB4",
+          "readout": "qPCR to measure ptk6a expression levels",
+          "controls": "Wild-type zebrafish embryos and non-targeting gRNA controls",
+          "primary_tissues_stages": "otic, 82 hpf",
+          "expected_outcome_if_causal": "Significant decrease in ptk6a expression in ERBB4 knockout embryos.",
+          "expected_outcome_if_not_causal": "No change in ptk6a expression levels compared to controls.",
+          "difficulty": "moderate",
+          "notes": "Ensure successful knockout verification before analysis."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Agonist Treatment",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat with ERBB4 agonist to activate the pathway",
+          "readout": "Western blot to detect ptk6a protein levels",
+          "controls": "Untreated wild-type zebrafish and DMSO controls",
+          "primary_tissues_stages": "periderm, 28 hpf",
+          "expected_outcome_if_causal": "Increased ptk6a protein levels in treated embryos.",
+          "expected_outcome_if_not_causal": "No increase in ptk6a levels compared to controls.",
+          "difficulty": "easy",
+          "notes": "Assure specific agonist targeting ERBB4 only."
+        }
+      ],
+      "overall_recommendation": "Start with the genetic knockout of ERBB4 in the otic tissue at 82 hpf to assess the direct effects on ptk6a expression. Follow with pharmacologic activation of ERBB4 in the periderm at 28 hpf to further validate the findings. Combining these approaches will strengthen the argument for causality.",
+      "risks_and_confounders": [
+        "Compensatory pathways may activate alternative signaling routes.",
+        "Possible off-target effects from genetic manipulations."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||pkdcca",
+      "rtk": "ERBB4",
+      "nrtk": "pkdcca",
+      "novelty": "novel",
+      "mean_deltaP": 0.349135,
+      "computed_relation": "mixed",
+      "n_significant_strata": 40,
+      "n_tissues": 13,
+      "priority_tissues": [
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "114"
+          ],
+          "mean_deltaP": 0.989362,
+          "abs_mean_deltaP": 0.989362,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "pigment",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.968599,
+          "abs_mean_deltaP": 0.968599,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "106",
+            "108",
+            "110",
+            "118",
+            "78"
+          ],
+          "mean_deltaP": 0.6602,
+          "abs_mean_deltaP": 0.6602,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "21"
+          ],
+          "mean_deltaP": 0.547264,
+          "abs_mean_deltaP": 0.547264,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104",
+            "110",
+            "48"
+          ],
+          "mean_deltaP": 0.528787,
+          "abs_mean_deltaP": 0.528787,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "106",
+            "110"
+          ],
+          "mean_deltaP": 0.496955,
+          "abs_mean_deltaP": 0.496955,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "104",
+            "120"
+          ],
+          "mean_deltaP": 0.391898,
+          "abs_mean_deltaP": 0.391898,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "110",
+            "112",
+            "28",
+            "32",
+            "42",
+            "88"
+          ],
+          "mean_deltaP": 0.291534,
+          "abs_mean_deltaP": 0.291534,
+          "computed_relation": "positive",
+          "n_significant_strata": 6
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "78",
+            "84",
+            "96"
+          ],
+          "mean_deltaP": 0.277626,
+          "abs_mean_deltaP": 0.277626,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.27182,
+          "abs_mean_deltaP": 0.27182,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104",
+            "74",
+            "78",
+            "86"
+          ],
+          "mean_deltaP": 0.246848,
+          "abs_mean_deltaP": 0.246848,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "36",
+            "40",
+            "48",
+            "50",
+            "58",
+            "60",
+            "76"
+          ],
+          "mean_deltaP": 0.153105,
+          "abs_mean_deltaP": 0.153105,
+          "computed_relation": "positive",
+          "n_significant_strata": 7
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "36",
+            "58"
+          ],
+          "mean_deltaP": -0.029476,
+          "abs_mean_deltaP": 0.029476,
+          "computed_relation": "mixed",
+          "n_significant_strata": 4
+        }
+      ],
+      "generated_at": "2027-01-01T01:19:37.635755+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates pkdcca in ionocytes based on observed DeltaP.",
+      "recommended_contexts": [
+        {
+          "tissue": "ionocytes",
+          "stages": [
+            "114"
+          ],
+          "why_this_context": "Ionocytes show the highest DeltaP, providing strong evidence for a potential regulatory relationship.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "Inhibition of ERBB4 Signaling",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "treat embryos with a specific ERBB4 inhibitor (e.g., Lapatinib) at 108 hpf until 114 hpf",
+          "readout": "quantitative PCR or immunofluorescence to measure pkdcca expression levels in ionocytes",
+          "controls": "untreated controls and vehicle-treated controls",
+          "primary_tissues_stages": "ionocytes at 114 hpf",
+          "expected_outcome_if_causal": "decreased pkdcca expression in ERBB4-inhibited embryos compared to controls",
+          "expected_outcome_if_not_causal": "no change in pkdcca expression levels indicating lack of regulation by ERBB4",
+          "difficulty": "moderate",
+          "notes": "Ensure thorough validation of inhibitor specificity."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Overexpression",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "generate transgenic zebrafish that overexpress ERBB4 specifically in ionocytes",
+          "readout": "measure pkdcca levels using qPCR or in situ hybridization in 114 hpf ionocytes",
+          "controls": "non-transgenic siblings",
+          "primary_tissues_stages": "ionocytes at 114 hpf",
+          "expected_outcome_if_causal": "increased pkdcca levels in ERBB4-overexpressing fish compared to controls",
+          "expected_outcome_if_not_causal": "no significant difference in pkdcca levels, indicating that ERBB4 does not influence pkdcca expression",
+          "difficulty": "hard",
+          "notes": "Development of transgenic lines may take time and requires careful screening."
+        },
+        {
+          "priority": 3,
+          "title": "Co-localization Studies",
+          "approach": "imaging",
+          "system": "zebrafish larva",
+          "perturbation": "perform in situ hybridization for both ERBB4 and pkdcca",
+          "readout": "fluorescent imaging to assess spatial co-expression in ionocytes at stages 106 and 114",
+          "controls": "use non-specific probes as negative controls",
+          "primary_tissues_stages": "ionocytes at 106 hpf and 114 hpf",
+          "expected_outcome_if_causal": "co-localization would suggest a regulatory interaction in the same cells",
+          "expected_outcome_if_not_causal": "lack of co-localization would imply no direct interaction",
+          "difficulty": "moderate",
+          "notes": "Highlight the necessity of selecting appropriate antibodies for fluorescence."
+        }
+      ],
+      "overall_recommendation": "Start by inhibiting ERBB4 in ionocytes at 114 hpf to assess its direct effect on pkdcca expression. Following this, conduct an overexpression experiment to further establish the regulatory relationship, along with imaging studies to confirm co-localization. These steps will offer a comprehensive understanding of the ERBB4-pkdcca interaction.",
+      "risks_and_confounders": [
+        "Off-target effects of pharmacological inhibitors.",
+        "Transgenic line variation and incomplete expression.",
+        "Potential compensatory pathways altering pkdcca expression."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||fes",
+      "rtk": "ERBB4",
+      "nrtk": "fes",
+      "novelty": "novel",
+      "mean_deltaP": 0.337002,
+      "computed_relation": "positive",
+      "n_significant_strata": 16,
+      "n_tissues": 9,
+      "priority_tissues": [
+        {
+          "tissue": "taste",
+          "stages": [
+            "60"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "120",
+            "76"
+          ],
+          "mean_deltaP": 0.979845,
+          "abs_mean_deltaP": 0.979845,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "18"
+          ],
+          "mean_deltaP": 0.972332,
+          "abs_mean_deltaP": 0.972332,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "74"
+          ],
+          "mean_deltaP": 0.45977,
+          "abs_mean_deltaP": 0.45977,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "104",
+            "110",
+            "78",
+            "94"
+          ],
+          "mean_deltaP": 0.154973,
+          "abs_mean_deltaP": 0.154973,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "88"
+          ],
+          "mean_deltaP": 0.1,
+          "abs_mean_deltaP": 0.1,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "116",
+            "88"
+          ],
+          "mean_deltaP": 0.094854,
+          "abs_mean_deltaP": 0.094854,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "118",
+            "48"
+          ],
+          "mean_deltaP": 0.033949,
+          "abs_mean_deltaP": 0.033949,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "36",
+            "48"
+          ],
+          "mean_deltaP": 0.011366,
+          "abs_mean_deltaP": 0.011366,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:01.616248+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates fes in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "taste",
+          "stages": [
+            "60"
+          ],
+          "why_this_context": "Taste tissue shows the highest DeltaP, suggesting a strong connection between ERBB4 and fes.",
+          "priority": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "120",
+            "76"
+          ],
+          "why_this_context": "Both stages demonstrate strong DeltaP, indicating potential developmental relevance.",
+          "priority": 2
+        },
+        {
+          "tissue": "axial",
+          "stages": [
+            "18"
+          ],
+          "why_this_context": "High correlation in earlier stages may provide insights into early regulatory interactions.",
+          "priority": 3
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and fes Expression Measurement",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use morpholinos targeting ERBB4 to knockdown expression.",
+          "readout": "Quantitative PCR and immunofluorescence to measure fes mRNA and protein levels.",
+          "controls": "Non-targeting morpholino as a control.",
+          "primary_tissues_stages": "Taste tissue at 60 hpf.",
+          "expected_outcome_if_causal": "Reduced levels of fes mRNA and protein expression following ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No significant change in fes levels would suggest correlation instead of causation.",
+          "difficulty": "moderate",
+          "notes": "Consider the timing and efficiency of morpholino delivery, as well as stages of development."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and fes Upregulation",
+          "approach": "pharmacologic",
+          "system": "zebrafish larvae",
+          "perturbation": "Treat with an ERBB4 agonist (e.g., neuregulin) to activate signaling.",
+          "readout": "Western blot to analyze phosphorylation levels of fes and expression changes.",
+          "controls": "Untreated larvae for baseline comparison.",
+          "primary_tissues_stages": "Endoderm at 120 hpf.",
+          "expected_outcome_if_causal": "Increased phosphorylation and expression levels of fes in response to ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No increase in fes levels would indicate a lack of direct regulation.",
+          "difficulty": "moderate",
+          "notes": "Ensure specific and effective delivery of the pharmacological agent to the target tissue."
+        }
+      ],
+      "overall_recommendation": "Begin with the ERBB4 knockdown experiment in taste tissue at 60 hpf, as it shows the strongest DeltaP. Follow up with ERBB4 activation in the endoderm at 120 hpf to confirm regulatory relationships. Combining genetic and pharmacologic approaches will help clarify causality.",
+      "risks_and_confounders": [
+        "Potential off-target effects from morpholinos.",
+        "Variability in pharmacological response depending on tissue penetration.",
+        "Non-specific interactions in signaling pathways."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||blk",
+      "rtk": "ERBB4",
+      "nrtk": "blk",
+      "novelty": "novel",
+      "mean_deltaP": 0.333333,
+      "computed_relation": "positive",
+      "n_significant_strata": 2,
+      "n_tissues": 2,
+      "priority_tissues": [
+        {
+          "tissue": "pronephros",
+          "stages": [
+            "60"
+          ],
+          "mean_deltaP": 0.5,
+          "abs_mean_deltaP": 0.5,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "78"
+          ],
+          "mean_deltaP": 0.166667,
+          "abs_mean_deltaP": 0.166667,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:14.554805+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates blk in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "pronephros",
+          "stages": [
+            "60"
+          ],
+          "why_this_context": "High mean DeltaP indicating a strong association.",
+          "priority": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "78"
+          ],
+          "why_this_context": "Lower DeltaP but still significant, offering additional confirmation.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown Effects on blk Expression",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use morpholino oligonucleotides to knock down ERBB4 expression.",
+          "readout": "Perform in situ hybridization to assess changes in blk mRNA levels.",
+          "controls": "Use standard control morpholino without specific targeting.",
+          "primary_tissues_stages": "pronephros at 60 hpf",
+          "expected_outcome_if_causal": "Decreased blk expression in ERBB4 morphants compared to controls.",
+          "expected_outcome_if_not_causal": "No change in blk expression levels; suggests other regulatory pathways.",
+          "difficulty": "moderate",
+          "notes": "Ensure that morpholino knockdown is confirmed with RT-qPCR for ERBB4."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and blk Expression Levels",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Treat embryos with an ERBB4 agonist to stimulate its activity.",
+          "readout": "Quantitative PCR or Western blot to measure blk protein levels.",
+          "controls": "Use DMSO-treated embryos as a vehicle control.",
+          "primary_tissues_stages": "pronephros at 60 hpf",
+          "expected_outcome_if_causal": "Increased blk levels correlating with enhanced ERBB4 activity.",
+          "expected_outcome_if_not_causal": "No change in blk levels; indicates lack of direct regulatory relationship.",
+          "difficulty": "moderate",
+          "notes": "Select an ERBB4-specific agonist to avoid off-target effects."
+        },
+        {
+          "priority": 3,
+          "title": "Blotting for blk Protein in ERBB4 Deficient Models",
+          "approach": "biochemical",
+          "system": "zebrafish larva",
+          "perturbation": "Use CRISPR-Cas9 to generate ERBB4 knockout zebrafish.",
+          "readout": "Western blot to evaluate blk protein levels.",
+          "controls": "Use wild-type larvae for comparison.",
+          "primary_tissues_stages": "pronephros at 60 hpf",
+          "expected_outcome_if_causal": "Marked reduction in blk protein in ERBB4 knockout larvae.",
+          "expected_outcome_if_not_causal": "No significant change in blk levels in knockouts suggests alternative regulation.",
+          "difficulty": "hard",
+          "notes": "Must verify efficiency of knockout with genotyping."
+        }
+      ],
+      "overall_recommendation": "Start experiments in the pronephros at 60 hpf using the ERBB4 knockdown approach to assess changes in blk expression. Once confirmed, proceed with pharmacological activation experiments. This stepwise approach builds evidence for the causal role of ERBB4 on blk regulation.",
+      "risks_and_confounders": [
+        "Non-specific effects of morpholinos or pharmacologic agents, potential off-target effects from CRISPR-Cas9, and compensatory mechanisms in knockout models."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||yes1",
+      "rtk": "ERBB4",
+      "nrtk": "yes1",
+      "novelty": "novel",
+      "mean_deltaP": 0.323679,
+      "computed_relation": "mixed",
+      "n_significant_strata": 29,
+      "n_tissues": 10,
+      "priority_tissues": [
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "110"
+          ],
+          "mean_deltaP": 0.793182,
+          "abs_mean_deltaP": 0.793182,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104",
+            "118"
+          ],
+          "mean_deltaP": 0.660347,
+          "abs_mean_deltaP": 0.660347,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "72"
+          ],
+          "mean_deltaP": 0.626258,
+          "abs_mean_deltaP": 0.626258,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "pigment",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.550832,
+          "abs_mean_deltaP": 0.550832,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "110",
+            "54",
+            "68"
+          ],
+          "mean_deltaP": 0.491007,
+          "abs_mean_deltaP": 0.491007,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "58",
+            "86",
+            "88",
+            "92",
+            "96"
+          ],
+          "mean_deltaP": 0.386268,
+          "abs_mean_deltaP": 0.386268,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "26",
+            "50",
+            "60",
+            "90"
+          ],
+          "mean_deltaP": 0.273315,
+          "abs_mean_deltaP": 0.273315,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "104",
+            "120",
+            "72",
+            "96"
+          ],
+          "mean_deltaP": 0.239375,
+          "abs_mean_deltaP": 0.239375,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "114",
+            "72",
+            "96",
+            "98"
+          ],
+          "mean_deltaP": 0.209091,
+          "abs_mean_deltaP": 0.209091,
+          "computed_relation": "mixed",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "48",
+            "74",
+            "84"
+          ],
+          "mean_deltaP": -0.048942,
+          "abs_mean_deltaP": 0.048942,
+          "computed_relation": "mixed",
+          "n_significant_strata": 4
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:24.045988+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 signaling positively regulates the expression of yes1 in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "110"
+          ],
+          "why_this_context": "Highest DeltaP strength indicates a robust and consistent relationship.",
+          "priority": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "104",
+            "118"
+          ],
+          "why_this_context": "Strong DeltaP values suggest significant interaction potential.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown Effect on yes1 Expression",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "use morpholino oligos targeting ERBB4",
+          "readout": "quantitative PCR for yes1 expression levels",
+          "controls": "morpholino control oligos",
+          "primary_tissues_stages": "endoderm at 110 hpf",
+          "expected_outcome_if_causal": "reduced yes1 expression with ERBB4 knockdown",
+          "expected_outcome_if_not_causal": "yes1 expression remains unchanged despite ERBB4 knockdown",
+          "difficulty": "moderate",
+          "notes": "Ensure efficiency of morpholino; verify ERBB4 knockdown with RT-PCR."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and yes1 Induction",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "administer ERBB4 agonist (such as neuregulin)",
+          "readout": "reporter assay with yes1 promoter activity",
+          "controls": "vehicle-treated larvae",
+          "primary_tissues_stages": "epidermis at 104 hpf",
+          "expected_outcome_if_causal": "increased yes1 reporter activity with ERBB4 activation",
+          "expected_outcome_if_not_causal": "no change in reporter activity in response to ERBB4 agonist",
+          "difficulty": "moderate",
+          "notes": "Confirm systemic uptake of compound; perform dose-response experiments."
+        }
+      ],
+      "overall_recommendation": "Begin with knockdown experiments in the endoderm at 110 hpf, which shows the strongest computed relationship. Follow-up with pharmacologic activation tests in the epidermis to confirm induced effects on yes1. This dual approach will provide robust evidence for the causal relationship.",
+      "risks_and_confounders": [
+        "Off-target effects of morpholinos",
+        "Mosaic expression of ERBB4 in zebrafish",
+        "Potential compensatory mechanisms following perturbation"
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||lyn",
+      "rtk": "ERBB4",
+      "nrtk": "lyn",
+      "novelty": "novel",
+      "mean_deltaP": 0.295406,
+      "computed_relation": "mixed",
+      "n_significant_strata": 20,
+      "n_tissues": 8,
+      "priority_tissues": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "108"
+          ],
+          "mean_deltaP": 0.975845,
+          "abs_mean_deltaP": 0.975845,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "102"
+          ],
+          "mean_deltaP": 0.918182,
+          "abs_mean_deltaP": 0.918182,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "pigment",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.637974,
+          "abs_mean_deltaP": 0.637974,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "104",
+            "106",
+            "38",
+            "76"
+          ],
+          "mean_deltaP": 0.422532,
+          "abs_mean_deltaP": 0.422532,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104",
+            "58"
+          ],
+          "mean_deltaP": 0.281655,
+          "abs_mean_deltaP": 0.281655,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "120",
+            "82",
+            "96"
+          ],
+          "mean_deltaP": 0.272781,
+          "abs_mean_deltaP": 0.272781,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "112",
+            "58",
+            "78"
+          ],
+          "mean_deltaP": 0.115434,
+          "abs_mean_deltaP": 0.115434,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "108",
+            "32",
+            "40",
+            "48",
+            "84"
+          ],
+          "mean_deltaP": -0.008394,
+          "abs_mean_deltaP": 0.008394,
+          "computed_relation": "mixed",
+          "n_significant_strata": 5
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:34.913358+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates lyn activity in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "108"
+          ],
+          "why_this_context": "Strong DeltaP value suggests a high likelihood of functional interaction.",
+          "priority": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "102"
+          ],
+          "why_this_context": "High consistency across significant strata indicates robust regulatory relationships.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 knockdown and lyn expression analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Morpholino oligonucleotides targeting ERBB4",
+          "readout": "qPCR and Western blot for lyn expression",
+          "controls": "Control morpholino and wild-type embryos",
+          "primary_tissues_stages": "mural tissue at 108 hpf",
+          "expected_outcome_if_causal": "Significant decrease in lyn expression levels post-ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No change in lyn expression levels after ERBB4 knockdown.",
+          "difficulty": "moderate",
+          "notes": "Ensure effective ERBB4 knockdown is confirmed via RT-PCR."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 overexpression and lyn activity assessment",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Transgenic ERBB4 overexpression construct",
+          "readout": "Lyn activity assay using a lyn-eGFP reporter",
+          "controls": "Empty vector control",
+          "primary_tissues_stages": "hematopoietic tissue at 102 hpf",
+          "expected_outcome_if_causal": "Increased lyn reporter activity in ERBB4-overexpressing embryos.",
+          "expected_outcome_if_not_causal": "No increase in lyn reporter activity in overexpressing group.",
+          "difficulty": "hard",
+          "notes": "Confirm expression of the ERBB4 construct using in situ hybridization."
+        }
+      ],
+      "overall_recommendation": "Starting with the mural tissue at 108 hpf, prioritize knockdown experiments to assess the regulatory impact of ERBB4 on lyn. Follow-up with overexpression studies in hematopoietic tissue at 102 hpf to confirm findings.",
+      "risks_and_confounders": [
+        "Non-specific effects of morpholino oligonucleotides.",
+        "Compensatory mechanisms in complex signaling pathways.",
+        "Potential off-target effects from transgenic overexpression."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||abl1",
+      "rtk": "ERBB4",
+      "nrtk": "abl1",
+      "novelty": "novel",
+      "mean_deltaP": 0.290337,
+      "computed_relation": "mixed",
+      "n_significant_strata": 23,
+      "n_tissues": 9,
+      "priority_tissues": [
+        {
+          "tissue": "glial",
+          "stages": [
+            "102"
+          ],
+          "mean_deltaP": 0.976471,
+          "abs_mean_deltaP": 0.976471,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "30"
+          ],
+          "mean_deltaP": 0.967742,
+          "abs_mean_deltaP": 0.967742,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "102",
+            "106"
+          ],
+          "mean_deltaP": 0.572102,
+          "abs_mean_deltaP": 0.572102,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "108",
+            "110",
+            "114",
+            "120",
+            "96"
+          ],
+          "mean_deltaP": 0.55452,
+          "abs_mean_deltaP": 0.55452,
+          "computed_relation": "positive",
+          "n_significant_strata": 5
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "120"
+          ],
+          "mean_deltaP": 0.339802,
+          "abs_mean_deltaP": 0.339802,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "94"
+          ],
+          "mean_deltaP": 0.291933,
+          "abs_mean_deltaP": 0.291933,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104",
+            "94"
+          ],
+          "mean_deltaP": 0.283924,
+          "abs_mean_deltaP": 0.283924,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "34",
+            "58",
+            "78"
+          ],
+          "mean_deltaP": 0.111455,
+          "abs_mean_deltaP": 0.111455,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "30",
+            "32",
+            "36",
+            "40",
+            "48",
+            "60",
+            "84"
+          ],
+          "mean_deltaP": -0.10246,
+          "abs_mean_deltaP": 0.10246,
+          "computed_relation": "negative",
+          "n_significant_strata": 7
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:45.918149+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates abl1 during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "glial",
+          "stages": [
+            "102"
+          ],
+          "why_this_context": "highest DeltaP indicates a strong positive correlation at this stage.",
+          "priority": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "30"
+          ],
+          "why_this_context": "high DeltaP consistent across relevant stages.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 knockdown and abl1 expression analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Morpholino injection targeting erbb4.",
+          "readout": "qPCR and in situ hybridization for abl1 expression.",
+          "controls": "Non-targeting Morpholino and wild-type embryos.",
+          "primary_tissues_stages": "glial at 102 hpf",
+          "expected_outcome_if_causal": "Decreased abl1 expression upon erbb4 knockdown.",
+          "expected_outcome_if_not_causal": "No change in abl1 expression levels.",
+          "difficulty": "moderate",
+          "notes": "Ensure efficient knockdown of erbb4."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 activation and abl1 monitoring",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Treatment with an ERBB4 agonist.",
+          "readout": "Western blot analysis of abl1 phosphorylation levels.",
+          "controls": "Vehicle-treated embryos.",
+          "primary_tissues_stages": "periderm at 30 hpf",
+          "expected_outcome_if_causal": "Increased phosphorylation of abl1 upon ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in abl1 phosphorylation.",
+          "difficulty": "hard",
+          "notes": "Select an agonist with specific affinity for ERBB4."
+        }
+      ],
+      "overall_recommendation": "Start with the glial tissue at 102 hpf using a genetic knockdown strategy to assess if ERBB4 regulates abl1 expression. Follow up with pharmacologic activation of ERBB4 in the periderm at 30 hpf to confirm findings with protein readouts. Focus on optimizing efficiency of both perturbations for clear results.",
+      "risks_and_confounders": [
+        "Off-target effects from morpholino can confound the results.",
+        "Potential redundancy in RTK signaling pathways may mask effects."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk2bb",
+      "rtk": "ERBB4",
+      "nrtk": "ptk2bb",
+      "novelty": "novel",
+      "mean_deltaP": 0.282147,
+      "computed_relation": "positive",
+      "n_significant_strata": 13,
+      "n_tissues": 8,
+      "priority_tissues": [
+        {
+          "tissue": "taste",
+          "stages": [
+            "56"
+          ],
+          "mean_deltaP": 1.0,
+          "abs_mean_deltaP": 1.0,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "110"
+          ],
+          "mean_deltaP": 0.859091,
+          "abs_mean_deltaP": 0.859091,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.568282,
+          "abs_mean_deltaP": 0.568282,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mural",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.482079,
+          "abs_mean_deltaP": 0.482079,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104",
+            "94"
+          ],
+          "mean_deltaP": 0.174066,
+          "abs_mean_deltaP": 0.174066,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.160631,
+          "abs_mean_deltaP": 0.160631,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "24",
+            "78",
+            "90"
+          ],
+          "mean_deltaP": 0.060083,
+          "abs_mean_deltaP": 0.060083,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "120",
+            "60",
+            "96"
+          ],
+          "mean_deltaP": 0.02315,
+          "abs_mean_deltaP": 0.02315,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        }
+      ],
+      "generated_at": "2027-01-01T01:20:56.454841+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates ptk2bb during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "taste",
+          "stages": [
+            "56"
+          ],
+          "why_this_context": "Highest DeltaP score indicates a strong positive relationship.",
+          "priority": 1
+        },
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "110"
+          ],
+          "why_this_context": "Second highest DeltaP score suggests robust signaling interaction.",
+          "priority": 2
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "96"
+          ],
+          "why_this_context": "Moderate DeltaP indicating potential relevance in developmental processes.",
+          "priority": 3
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and ptk2bb Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish larva",
+          "perturbation": "Use morpholino to knock down ERBB4 expression",
+          "readout": "Quantitative PCR to measure ptk2bb levels",
+          "controls": "Scrambled morpholino as negative control",
+          "primary_tissues_stages": "taste at 56 hpf",
+          "expected_outcome_if_causal": "Decrease in ptk2bb levels upon ERBB4 knockdown",
+          "expected_outcome_if_not_causal": "No significant change in ptk2bb expression",
+          "difficulty": "moderate",
+          "notes": "Considerations for specificity of morpholino design"
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Overexpression in Endodermal Tissue",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use a plasmid to overexpress ERBB4",
+          "readout": "In situ hybridization to detect ptk2bb expression",
+          "controls": "Empty vector control group",
+          "primary_tissues_stages": "endoderm at 110 hpf",
+          "expected_outcome_if_causal": "Increased ptk2bb expression correlating with ERBB4 overexpression",
+          "expected_outcome_if_not_causal": "No change or decrease in ptk2bb levels",
+          "difficulty": "hard",
+          "notes": "Ensure correct timing and expression levels of ERBB4"
+        },
+        {
+          "priority": 3,
+          "title": "Pharmacological Inhibition of ERBB4 signaling",
+          "approach": "pharmacologic",
+          "system": "zebrafish larvae",
+          "perturbation": "Inhibit ERBB4 using a specific inhibitor (e.g., PD168393)",
+          "readout": "Western blot analysis of ptk2bb protein levels",
+          "controls": "Vehicle control for pharmacological treatment",
+          "primary_tissues_stages": "fin at 96 hpf",
+          "expected_outcome_if_causal": "Decreased ptk2bb protein levels following ERBB4 inhibition",
+          "expected_outcome_if_not_causal": "Stable ptk2bb levels despite ERBB4 inhibition",
+          "difficulty": "moderate",
+          "notes": "Attention to dose optimization of the inhibitor"
+        }
+      ],
+      "overall_recommendation": "Start with the genetic knockdown of ERBB4 in taste tissue to assess direct effects on ptk2bb expression, followed by overexpression studies in endoderm. Pharmacological inhibition can further validate the pathway regulation during fin development.",
+      "risks_and_confounders": [
+        "Potential off-target effects from morpholinos",
+        "Non-specific effects of pharmacological inhibitors",
+        "Variability in developmental timing and tissue responses"
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk2ab",
+      "rtk": "ERBB4",
+      "nrtk": "ptk2ab",
+      "novelty": "novel",
+      "mean_deltaP": 0.259244,
+      "computed_relation": "positive",
+      "n_significant_strata": 57,
+      "n_tissues": 9,
+      "priority_tissues": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "60"
+          ],
+          "mean_deltaP": 0.958955,
+          "abs_mean_deltaP": 0.958955,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "18"
+          ],
+          "mean_deltaP": 0.957929,
+          "abs_mean_deltaP": 0.957929,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "taste",
+          "stages": [
+            "74"
+          ],
+          "mean_deltaP": 0.627451,
+          "abs_mean_deltaP": 0.627451,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "104",
+            "106",
+            "110",
+            "112",
+            "118",
+            "36",
+            "84"
+          ],
+          "mean_deltaP": 0.333965,
+          "abs_mean_deltaP": 0.333965,
+          "computed_relation": "positive",
+          "n_significant_strata": 7
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "94"
+          ],
+          "mean_deltaP": 0.295128,
+          "abs_mean_deltaP": 0.295128,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104",
+            "106",
+            "48"
+          ],
+          "mean_deltaP": 0.214856,
+          "abs_mean_deltaP": 0.214856,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "104",
+            "120",
+            "48"
+          ],
+          "mean_deltaP": 0.214179,
+          "abs_mean_deltaP": 0.214179,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "104",
+            "108",
+            "110",
+            "112",
+            "114",
+            "116",
+            "120",
+            "24",
+            "26",
+            "28",
+            "30",
+            "32",
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48",
+            "50",
+            "52",
+            "54",
+            "56",
+            "58",
+            "60",
+            "66",
+            "72",
+            "74",
+            "76",
+            "78",
+            "80",
+            "82",
+            "84",
+            "86",
+            "94",
+            "96"
+          ],
+          "mean_deltaP": 0.212754,
+          "abs_mean_deltaP": 0.212754,
+          "computed_relation": "positive",
+          "n_significant_strata": 37
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "14",
+            "60",
+            "94"
+          ],
+          "mean_deltaP": 0.146888,
+          "abs_mean_deltaP": 0.146888,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        }
+      ],
+      "generated_at": "2027-01-01T01:21:05.698059+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates ptk2ab signaling in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "60"
+          ],
+          "why_this_context": "This context has the highest DeltaP value, suggesting a strong and consistent interaction at this stage.",
+          "priority": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "18"
+          ],
+          "why_this_context": "High DeltaP value indicating a significant potential regulatory relationship.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown Analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo (60 hpf)",
+          "perturbation": "Use CRISPR/Cas9 to knock out ERBB4",
+          "readout": "Measure ptk2ab levels via qPCR and Western blotting",
+          "controls": "Use a non-targeting control gRNA and untreated controls",
+          "primary_tissues_stages": "mural at 60 hpf",
+          "expected_outcome_if_causal": "Significant decrease in ptk2ab expression levels compared to controls.",
+          "expected_outcome_if_not_causal": "No change in ptk2ab levels despite ERBB4 knockdown.",
+          "difficulty": "moderate",
+          "notes": "Verify specificity of CRISPR targeting."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation Assay",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva (60 hpf)",
+          "perturbation": "Administer an ERBB4 agonist such as Neuregulin-1",
+          "readout": "Measure changes in ptk2ab levels via immunostaining for ptk2ab protein",
+          "controls": "Use a vehicle control for comparison",
+          "primary_tissues_stages": "mural at 60 hpf",
+          "expected_outcome_if_causal": "Increased ptk2ab levels and activation in response to Neuregulin-1.",
+          "expected_outcome_if_not_causal": "No change in ptk2ab levels with ERBB4 activation.",
+          "difficulty": "easy",
+          "notes": "Consider timing and dosage of the drug for optimal effect."
+        }
+      ],
+      "overall_recommendation": "Start with knockdown experiments in the mural tissue at 60 hpf, as this context shows the strongest association. Follow with pharmacologic activation assays to further explore causality.",
+      "risks_and_confounders": [
+        "Potential off-target effects from CRISPR",
+        "Non-specific responses to drug treatments",
+        "Compensation by other signaling pathways"
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk2aa",
+      "rtk": "ERBB4",
+      "nrtk": "ptk2aa",
+      "novelty": "novel",
+      "mean_deltaP": 0.257104,
+      "computed_relation": "positive",
+      "n_significant_strata": 43,
+      "n_tissues": 10,
+      "priority_tissues": [
+        {
+          "tissue": "axial",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.931034,
+          "abs_mean_deltaP": 0.931034,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "fin",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.670705,
+          "abs_mean_deltaP": 0.670705,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "90"
+          ],
+          "mean_deltaP": 0.569892,
+          "abs_mean_deltaP": 0.569892,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "116"
+          ],
+          "mean_deltaP": 0.488814,
+          "abs_mean_deltaP": 0.488814,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "78"
+          ],
+          "mean_deltaP": 0.427536,
+          "abs_mean_deltaP": 0.427536,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "82",
+            "96"
+          ],
+          "mean_deltaP": 0.337868,
+          "abs_mean_deltaP": 0.337868,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104",
+            "92",
+            "96"
+          ],
+          "mean_deltaP": 0.299404,
+          "abs_mean_deltaP": 0.299404,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104",
+            "118"
+          ],
+          "mean_deltaP": 0.28517,
+          "abs_mean_deltaP": 0.28517,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "100",
+            "102",
+            "104",
+            "110",
+            "112",
+            "114",
+            "116",
+            "21",
+            "24",
+            "28",
+            "32",
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "46",
+            "48",
+            "50",
+            "52",
+            "54",
+            "58",
+            "60",
+            "66",
+            "72",
+            "76",
+            "78",
+            "84",
+            "96"
+          ],
+          "mean_deltaP": 0.188511,
+          "abs_mean_deltaP": 0.188511,
+          "computed_relation": "positive",
+          "n_significant_strata": 29
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "24",
+            "30"
+          ],
+          "mean_deltaP": 0.178192,
+          "abs_mean_deltaP": 0.178192,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        }
+      ],
+      "generated_at": "2027-01-01T01:21:14.771675+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates ptk2aa activity in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "axial",
+          "stages": [
+            "96"
+          ],
+          "why_this_context": "Highest DeltaP suggests strong regulation at this stage.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "RTK knockdown via Morpholino",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "ERBB4 morpholino to inhibit ERBB4 expression",
+          "readout": "qPCR and Western blot to measure ptk2aa levels",
+          "controls": "Standardized morpholino delivery and non-targeting control morpholino",
+          "primary_tissues_stages": "axial at 96 hpf",
+          "expected_outcome_if_causal": "Decreased ptk2aa levels post knockdown of ERBB4.",
+          "expected_outcome_if_not_causal": "No change in ptk2aa levels despite ERBB4 knockdown.",
+          "difficulty": "moderate",
+          "notes": "Potential off-target effects of morpholinos should be considered."
+        },
+        {
+          "priority": 2,
+          "title": "Pharmacological inhibition of ERBB4 signaling",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treatment with ERBB4 inhibitor (e.g., AI-10-489)",
+          "readout": "Immunofluorescence to assess ptk2aa localization and activity",
+          "controls": "Vehicle control with DMSO",
+          "primary_tissues_stages": "axial at 96 hpf",
+          "expected_outcome_if_causal": "Altered ptk2aa activity and abnormal localization following inhibition.",
+          "expected_outcome_if_not_causal": "pkt2aa activity remains unchanged upon treatment.",
+          "difficulty": "moderate",
+          "notes": "Ensure drug concentration is optimal for effective inhibition."
+        },
+        {
+          "priority": 3,
+          "title": "Overexpression of ptk2aa",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Inject ptk2aa mRNA",
+          "readout": "Phenotypic assessment and qPCR for target genes affected downstream of ptk2aa",
+          "controls": "Control mRNA injection",
+          "primary_tissues_stages": "axial at 96 hpf",
+          "expected_outcome_if_causal": "Enhanced downstream signaling responses due to ERBB4 stimulation.",
+          "expected_outcome_if_not_causal": "No enhancement of downstream signaling.",
+          "difficulty": "hard",
+          "notes": "Care must be taken with the expression levels to avoid non-specific effects."
+        }
+      ],
+      "overall_recommendation": "Begin with the genetic knockdown of ERBB4 using morpholinos in the axial tissue at 96 hpf, and follow up with pharmacological inhibition using a specific ERBB4 inhibitor. If results implicate ERBB4 as a regulator of ptk2aa, proceed to test ptk2aa overexpression as a further validation.",
+      "risks_and_confounders": [
+        "Potential off-target effects from morpholinos or pharmacological inhibitors.",
+        "Variability in expression levels that might lead to confounding results.",
+        "Temporal effects where RTK-NRTK interactions may vary at different stages."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||tnk2a",
+      "rtk": "ERBB4",
+      "nrtk": "tnk2a",
+      "novelty": "novel",
+      "mean_deltaP": 0.252124,
+      "computed_relation": "positive",
+      "n_significant_strata": 15,
+      "n_tissues": 8,
+      "priority_tissues": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "104",
+            "78"
+          ],
+          "mean_deltaP": 0.983871,
+          "abs_mean_deltaP": 0.983871,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "102",
+            "104"
+          ],
+          "mean_deltaP": 0.290618,
+          "abs_mean_deltaP": 0.290618,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "60",
+            "68"
+          ],
+          "mean_deltaP": 0.19726,
+          "abs_mean_deltaP": 0.19726,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "72",
+            "86",
+            "90"
+          ],
+          "mean_deltaP": 0.143014,
+          "abs_mean_deltaP": 0.143014,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.121578,
+          "abs_mean_deltaP": 0.121578,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "18",
+            "48",
+            "56"
+          ],
+          "mean_deltaP": 0.074481,
+          "abs_mean_deltaP": 0.074481,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.050624,
+          "abs_mean_deltaP": 0.050624,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "36"
+          ],
+          "mean_deltaP": 0.013673,
+          "abs_mean_deltaP": 0.013673,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:21:28.583361+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates tnk2a during developmental stages in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "104",
+            "78"
+          ],
+          "why_this_context": "High DeltaP (0.983871) indicates a strong potential interaction; developmental stages are crucial for signaling.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and tnk2a Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use CRISPR/Cas9 to knock down ERBB4 expression.",
+          "readout": "Quantitative PCR and in situ hybridization to measure tnk2a expression levels.",
+          "controls": "Use a non-targeting CRISPR control and wild-type embryos.",
+          "primary_tissues_stages": "mural tissue at 104 hpf",
+          "expected_outcome_if_causal": "A significant decrease in tnk2a expression in ERBB4 knockdown embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No change in tnk2a expression in ERBB4 knockdown embryos compared to controls, suggesting a lack of regulatory connection.",
+          "difficulty": "moderate",
+          "notes": "Consider potential off-target effects of CRISPR."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and tnk2a Response",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat embryos with an ERBB4 agonist (e.g., a small molecule mimetic).",
+          "readout": "Western blot analysis of tnk2a protein levels.",
+          "controls": "DMSO control and untreated embryos.",
+          "primary_tissues_stages": "mural tissue at 104 hpf",
+          "expected_outcome_if_causal": "Increased tnk2a protein levels in treated embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No significant difference in tnk2a protein levels between treated and control embryos.",
+          "difficulty": "moderate",
+          "notes": "Ensure appropriate dosing of the agonist."
+        },
+        {
+          "priority": 3,
+          "title": "In Vivo Imaging of ERBB4 and tnk2a Interaction",
+          "approach": "imaging",
+          "system": "zebrafish larva",
+          "perturbation": "Use a fluorescently tagged ERBB4 and tnk2a reporter lines.",
+          "readout": "Live imaging of co-expression patterns in mural tissue.",
+          "controls": "zebrafish without fluorescent tags.",
+          "primary_tissues_stages": "mural tissue at 78 hpf",
+          "expected_outcome_if_causal": "Demonstrate overlap in expression patterns between ERBB4 and tnk2a upon imaging.",
+          "expected_outcome_if_not_causal": "No co-occurrence in the expression patterns of ERBB4 and tnk2a.",
+          "difficulty": "hard",
+          "notes": "Requires expertise in live imaging techniques."
+        }
+      ],
+      "overall_recommendation": "Start with the genetic knockdown of ERBB4 in mural tissue at 104 hpf to assess its effect on tnk2a expression. Follow up with pharmacologic activation of ERBB4 to corroborate the findings. If results from these approaches are positive, consider using live imaging to visualize co-expression.",
+      "risks_and_confounders": [
+        "Potential off-target effects from CRISPR/Cas9 could confound results. The pharmacologic response may vary with drug concentration."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||yrk",
+      "rtk": "ERBB4",
+      "nrtk": "yrk",
+      "novelty": "novel",
+      "mean_deltaP": 0.241565,
+      "computed_relation": "positive",
+      "n_significant_strata": 2,
+      "n_tissues": 1,
+      "priority_tissues": [
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "106",
+            "96"
+          ],
+          "mean_deltaP": 0.241565,
+          "abs_mean_deltaP": 0.241565,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        }
+      ],
+      "generated_at": "2027-01-01T01:22:05.583756+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 signaling positively regulates yrk in mesenchyme during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "106",
+            "96"
+          ],
+          "why_this_context": "Highest |mean DeltaP| indicating a strong positive relationship and significant biological relevance.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "Knockdown of ERBB4",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "inject morpholino oligonucleotides targeting ERBB4 to knock down expression.",
+          "readout": "Measure yrk mRNA levels using qPCR and protein levels using Western blot.",
+          "controls": "Use a standard control morpholino and wild-type embryos for comparison.",
+          "primary_tissues_stages": "mesenchyme at 106 hpf.",
+          "expected_outcome_if_causal": "Reduced levels of yrk mRNA and protein in ERBB4 knockdown embryos.",
+          "expected_outcome_if_not_causal": "No change or unexpected levels of yrk, suggesting correlation without causation.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper timing and dosing of morpholinos to avoid off-target effects."
+        },
+        {
+          "priority": 2,
+          "title": "Overexpression of ERBB4",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use a plasmid to overexpress ERBB4 in mesenchymal cells via microinjection.",
+          "readout": "Assess yrk mRNA and protein levels by qPCR and immunohistochemistry.",
+          "controls": "Incorporate a co-injection of a control plasmid to normalize results.",
+          "primary_tissues_stages": "mesenchyme at 96 hpf.",
+          "expected_outcome_if_causal": "Increased levels of yrk mRNA and protein upon ERBB4 overexpression.",
+          "expected_outcome_if_not_causal": "No increase in yrk levels, indicating lack of direct regulatory effect.",
+          "difficulty": "moderate",
+          "notes": "Consider potential saturation effects at high levels of ERBB4 overexpression."
+        },
+        {
+          "priority": 3,
+          "title": "ERBB4 Inhibition in Live Imaging",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat with a specific ERBB4 inhibitor (e.g., Lapatinib) to block ERBB4 activity.",
+          "readout": "Use fluorescence imaging to analyze yrk expression dynamics in live embryos.",
+          "controls": "Treat a cohort with DMSO as a vehicle control.",
+          "primary_tissues_stages": "mesenchyme at 106 hpf.",
+          "expected_outcome_if_causal": "Altered or reduced yrk expression in response to ERBB4 inhibition.",
+          "expected_outcome_if_not_causal": "Lack of effect on yrk expression would suggest a failed regulatory connection.",
+          "difficulty": "hard",
+          "notes": "Ensure proper dosing and timing of inhibitor administration to maintain embryo viability."
+        }
+      ],
+      "overall_recommendation": "Start with the genetic knockdown of ERBB4 using morpholinos at 106 hpf in mesenchyme, followed by overexpression experiments at 96 hpf. Pharmacologic inhibition can provide additional evidence by observing live imaging outcomes. Prioritize understanding the timing and localization of effects on yrk.",
+      "risks_and_confounders": [
+        "Potential off-target effects of morpholinos, compensation by other pathways, and the impact of developmental timing on NRTK expression."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||styk1b",
+      "rtk": "ERBB4",
+      "nrtk": "styk1b",
+      "novelty": "novel",
+      "mean_deltaP": 0.228863,
+      "computed_relation": "positive",
+      "n_significant_strata": 12,
+      "n_tissues": 5,
+      "priority_tissues": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "76",
+            "96"
+          ],
+          "mean_deltaP": 0.732627,
+          "abs_mean_deltaP": 0.732627,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "100",
+            "98"
+          ],
+          "mean_deltaP": 0.409642,
+          "abs_mean_deltaP": 0.409642,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "24"
+          ],
+          "mean_deltaP": 0.067805,
+          "abs_mean_deltaP": 0.067805,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.064951,
+          "abs_mean_deltaP": 0.064951,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "26",
+            "28",
+            "36",
+            "42",
+            "48",
+            "58"
+          ],
+          "mean_deltaP": 0.054844,
+          "abs_mean_deltaP": 0.054844,
+          "computed_relation": "positive",
+          "n_significant_strata": 6
+        }
+      ],
+      "generated_at": "2027-01-01T01:22:15.337655+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates styk1b during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "76",
+            "96"
+          ],
+          "why_this_context": "High |mean DeltaP| indicates strong association at these stages in mural tissue.",
+          "priority": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "100",
+            "98"
+          ],
+          "why_this_context": "Second highest |mean DeltaP| supports further investigation during critical stages.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and styk1b Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use morpholino oligonucleotides to knockdown ERBB4 at the 50 hpf stage.",
+          "readout": "Measure styk1b mRNA levels through RT-qPCR at 76 hpf.",
+          "controls": "Use a control morpholino and wild-type embryos.",
+          "primary_tissues_stages": "mural tissue at 76 hpf",
+          "expected_outcome_if_causal": "Reduced styk1b expression in ERBB4 knockdown embryos.",
+          "expected_outcome_if_not_causal": "No significant difference in styk1b expression compared to controls.",
+          "difficulty": "moderate",
+          "notes": "Ensure specificity of the morpholino and confirm efficiency of knockdown."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and styk1b Activity Measurement",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Administer ERBB4 ligand (e.g., heregulin) to embryos from 50-76 hpf.",
+          "readout": "Analyze phosphorylation levels of styk1b via western blot at 76 hpf.",
+          "controls": "Include untreated and irrelevant ligand-treated groups.",
+          "primary_tissues_stages": "mural tissue at 76 hpf",
+          "expected_outcome_if_causal": "Increased phosphorylation levels of styk1b in response to ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in styk1b phosphorylation relative to controls.",
+          "difficulty": "moderate",
+          "notes": "Check for specificity of the ligand effects and ensure proper timing."
+        }
+      ],
+      "overall_recommendation": "Start by testing the ERBB4 knockdown approach in mural tissue at 76 hpf to validate the causal relationship between ERBB4 and styk1b. Following successful depletion studies, confirm results with pharmacologic activation approaches to assess NRTK regulation.",
+      "risks_and_confounders": [
+        "Off-target effects from morpholinos could confound results.",
+        "Ligand effects on other signaling pathways may influence NRTK readouts."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||si:ch73-340m8.2",
+      "rtk": "ERBB4",
+      "nrtk": "si:ch73-340m8.2",
+      "novelty": "novel",
+      "mean_deltaP": 0.196528,
+      "computed_relation": "positive",
+      "n_significant_strata": 1,
+      "n_tissues": 1,
+      "priority_tissues": [
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "114"
+          ],
+          "mean_deltaP": 0.196528,
+          "abs_mean_deltaP": 0.196528,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:22:40.337833+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates si:ch73-340m8.2 in the endoderm at 114 hpf.",
+      "recommended_contexts": [
+        {
+          "tissue": "endoderm",
+          "stages": [
+            "114"
+          ],
+          "why_this_context": "Endoderm at 114 hpf shows a strong correlation in DeltaP and represent a critical stage for analyzing the effects of ERBB4 signaling.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and NRTK Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use CRISPR/Cas9 to knock down ERBB4 in the endoderm.",
+          "readout": "Quantitative RT-PCR and Western blot for si:ch73-340m8.2 expression levels.",
+          "controls": "A CRISPR targeting a non-coding region as a negative control.",
+          "primary_tissues_stages": "endoderm at 114 hpf",
+          "expected_outcome_if_causal": "Reduction in si:ch73-340m8.2 expression indicating ERBB4 is needed for its regulation.",
+          "expected_outcome_if_not_causal": "No change in si:ch73-340m8.2 expression, arguing against ERBB4's role as a regulator.",
+          "difficulty": "moderate",
+          "notes": "Consider potential off-target effects with CRISPR."
+        },
+        {
+          "priority": 2,
+          "title": "Inhibition of ERBB4 and si:ch73-340m8.2 Measurement",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Apply an ERBB4-specific inhibitor (e.g., Erlotinib) at 114 hpf.",
+          "readout": "Measure si:ch73-340m8.2 levels via in situ hybridization.",
+          "controls": "Use DMSO as a vehicle control.",
+          "primary_tissues_stages": "endoderm at 114 hpf",
+          "expected_outcome_if_causal": "Decreased levels of si:ch73-340m8.2 after ERBB4 inhibition.",
+          "expected_outcome_if_not_causal": "No significant difference in si:ch73-340m8.2 expression levels post-treatment.",
+          "difficulty": "easy",
+          "notes": "Ensure proper dosing to avoid non-specific effects."
+        }
+      ],
+      "overall_recommendation": "Start with a genetic knockdown of ERBB4 to explore its regulatory role on si:ch73-340m8.2 in the endoderm at 114 hpf. If this does not yield clear results, follow up with pharmacologic inhibition using an ERBB4 inhibitor to complement the findings.",
+      "risks_and_confounders": [
+        "Off-target effects from CRISPR/Cas9",
+        "Non-specific action of pharmacologic inhibitors",
+        "Stage-specific signaling variation"
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||pkdccb",
+      "rtk": "ERBB4",
+      "nrtk": "pkdccb",
+      "novelty": "novel",
+      "mean_deltaP": 0.180382,
+      "computed_relation": "mixed",
+      "n_significant_strata": 19,
+      "n_tissues": 7,
+      "priority_tissues": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "88"
+          ],
+          "mean_deltaP": 0.970588,
+          "abs_mean_deltaP": 0.970588,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "108",
+            "14",
+            "72"
+          ],
+          "mean_deltaP": 0.35923,
+          "abs_mean_deltaP": 0.35923,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "116",
+            "36"
+          ],
+          "mean_deltaP": 0.318172,
+          "abs_mean_deltaP": 0.318172,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "88",
+            "94"
+          ],
+          "mean_deltaP": 0.191478,
+          "abs_mean_deltaP": 0.191478,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "24",
+            "30"
+          ],
+          "mean_deltaP": 0.159708,
+          "abs_mean_deltaP": 0.159708,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "hematopoietic",
+          "stages": [
+            "104",
+            "96"
+          ],
+          "mean_deltaP": 0.149784,
+          "abs_mean_deltaP": 0.149784,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "30",
+            "32",
+            "34",
+            "36",
+            "56"
+          ],
+          "mean_deltaP": -0.037044,
+          "abs_mean_deltaP": 0.037044,
+          "computed_relation": "mixed",
+          "n_significant_strata": 7
+        }
+      ],
+      "generated_at": "2027-01-01T01:22:55.953714+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 regulates pkdccb in the mural and glial tissues during zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "mural",
+          "stages": [
+            "88"
+          ],
+          "why_this_context": "Highest DeltaP consistency and strength, indicating a strong correlation.",
+          "priority": 1
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "108"
+          ],
+          "why_this_context": "Demonstrates positive DeltaP across multiple stages, providing a robust context for testing.",
+          "priority": 2
+        },
+        {
+          "tissue": "periderm",
+          "stages": [
+            "116"
+          ],
+          "why_this_context": "Good DeltaP value, with positive association, making it a suitable context for further investigation.",
+          "priority": 3
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "Knockdown of ERBB4 using Morpholinos",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Inject 1-3 ng of ERBB4 morpholino at the 1-cell stage.",
+          "readout": "Measure pkdccb expression via qPCR or in situ hybridization at 88 hpf.",
+          "controls": "Use a standard control morpholino and wild-type embryos.",
+          "primary_tissues_stages": "mural, 88 hpf",
+          "expected_outcome_if_causal": "Significant downregulation of pkdccb expression.",
+          "expected_outcome_if_not_causal": "No change in pkdccb expression compared to controls.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper controls to minimize off-target effects."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation via Drug Treatment",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat with an ERBB4 agonist (e.g., Neuregulin) starting at 72 hpf.",
+          "readout": "Assess pkdccb levels using qPCR or western blot at 108 hpf.",
+          "controls": "Use DMSO as a control treatment.",
+          "primary_tissues_stages": "glial, 108 hpf",
+          "expected_outcome_if_causal": "Increased expression levels of pkdccb in treated larvae.",
+          "expected_outcome_if_not_causal": "No difference in pkdccb expression compared to controls.",
+          "difficulty": "moderate",
+          "notes": "Effects should be correlated with dosage and timing."
+        },
+        {
+          "priority": 3,
+          "title": "In Vivo Imaging of ERBB4 and pkdccb Co-expression",
+          "approach": "imaging",
+          "system": "zebrafish embryo",
+          "perturbation": "Use a transgenic line expressing ERBB4 tagged with a fluorescent marker.",
+          "readout": "Assess co-localization with pkdccb using fluorescence microscopy at stages 88 and 116 hpf.",
+          "controls": "Include embryos without the transgene.",
+          "primary_tissues_stages": "periderm, 116 hpf",
+          "expected_outcome_if_causal": "Co-localization of ERBB4 and pkdccb in fluorescence images.",
+          "expected_outcome_if_not_causal": "Lack of clear co-localization suggests correlation rather than causation.",
+          "difficulty": "hard",
+          "notes": "Ensure imaging conditions are optimized for specificity."
+        }
+      ],
+      "overall_recommendation": "Start with the knockdown of ERBB4 in mural tissue at 88 hpf to establish a causal link with pkdccb. Follow up with drug treatment in glial tissue at 108 hpf, and use imaging techniques in periderm at 116 hpf for more comprehensive insights. This strategy leverages strong DeltaP associations while exploring diverse methodologies.",
+      "risks_and_confounders": [
+        "Potential off-target effects from morpholinos.",
+        "Compensatory mechanisms might mask effects.",
+        "Non-specific effects of pharmacological agents."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||syk",
+      "rtk": "ERBB4",
+      "nrtk": "syk",
+      "novelty": "novel",
+      "mean_deltaP": 0.179982,
+      "computed_relation": "positive",
+      "n_significant_strata": 11,
+      "n_tissues": 5,
+      "priority_tissues": [
+        {
+          "tissue": "fin",
+          "stages": [
+            "92"
+          ],
+          "mean_deltaP": 0.983051,
+          "abs_mean_deltaP": 0.983051,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "98"
+          ],
+          "mean_deltaP": 0.327044,
+          "abs_mean_deltaP": 0.327044,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "120",
+            "60",
+            "92"
+          ],
+          "mean_deltaP": 0.096833,
+          "abs_mean_deltaP": 0.096833,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "glial",
+          "stages": [
+            "36",
+            "60"
+          ],
+          "mean_deltaP": 0.068323,
+          "abs_mean_deltaP": 0.068323,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "102",
+            "120",
+            "48",
+            "60"
+          ],
+          "mean_deltaP": 0.060642,
+          "abs_mean_deltaP": 0.060642,
+          "computed_relation": "positive",
+          "n_significant_strata": 4
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:06.046244+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates syk in zebrafish developmental stages.",
+      "recommended_contexts": [
+        {
+          "tissue": "fin",
+          "stages": [
+            "92"
+          ],
+          "why_this_context": "Highest DeltaP value indicating strong association and consistency.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and syk Expression Analysis",
+          "approach": "genetic",
+          "system": "zebrafish larva",
+          "perturbation": "Use CRISPR/Cas9 to knock down ERBB4 expression.",
+          "readout": "Measure syk mRNA levels via qRT-PCR.",
+          "controls": "Use a non-targeting CRISPR control group.",
+          "primary_tissues_stages": "fin at 92 hpf",
+          "expected_outcome_if_causal": "Reduced syk expression in the ERBB4 knockdown group compared to controls.",
+          "expected_outcome_if_not_causal": "No significant change in syk expression, suggesting a lack of regulatory relationship.",
+          "difficulty": "moderate",
+          "notes": "Consider verifying knockdown efficiency with Western blot."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and syk Phosphorylation Assay",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryos",
+          "perturbation": "Treat with an ERBB4 agonist (e.g., Neuregulin) from 80 to 92 hpf.",
+          "readout": "Assess syk phosphorylation via Western blot.",
+          "controls": "DMSO-treated control embryos.",
+          "primary_tissues_stages": "fin at 92 hpf",
+          "expected_outcome_if_causal": "Increased syk phosphorylation levels following ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No increase in syk phosphorylation, indicating a non-causal relationship.",
+          "difficulty": "hard",
+          "notes": "Ensure optimal dosing of agonist for specificity."
+        }
+      ],
+      "overall_recommendation": "Start with the ERBB4 knockdown experiment in the fin at 92 hpf to assess syk expression levels. Follow up with the ERBB4 activation treatment to evaluate syk activity through phosphorylation. These approaches will help establish the causal link between the RTK and NRTK.",
+      "risks_and_confounders": [
+        "Off-target effects from genetic perturbations could confound results.",
+        "Interference from compensatory signaling pathways needs to be considered.",
+        "Optimal timing and concentration of pharmacologic agents may vary."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||cskl",
+      "rtk": "ERBB4",
+      "nrtk": "cskl",
+      "novelty": "novel",
+      "mean_deltaP": 0.126269,
+      "computed_relation": "positive",
+      "n_significant_strata": 4,
+      "n_tissues": 3,
+      "priority_tissues": [
+        {
+          "tissue": "periderm",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.247071,
+          "abs_mean_deltaP": 0.247071,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "90"
+          ],
+          "mean_deltaP": 0.140778,
+          "abs_mean_deltaP": 0.140778,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "neural",
+          "stages": [
+            "114",
+            "50"
+          ],
+          "mean_deltaP": 0.058612,
+          "abs_mean_deltaP": 0.058612,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:15.952933+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates cskl in zebrafish development.",
+      "recommended_contexts": [
+        {
+          "tissue": "periderm",
+          "stages": [
+            "48"
+          ],
+          "why_this_context": "Highest mean DeltaP indicates strong signaling interaction at this stage.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "RTK Knockdown with Morpholinos",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Inject ERBB4-specific morpholinos at the 1-cell stage.",
+          "readout": "Quantitative PCR and western blot analysis for cskl expression levels.",
+          "controls": "Non-targeting morpholino and untreated embryos.",
+          "primary_tissues_stages": "periderm at 48 hpf",
+          "expected_outcome_if_causal": "Decreased cskl expression levels in ERBB4 knockdown embryos.",
+          "expected_outcome_if_not_causal": "No significant change in cskl levels, suggesting independence.",
+          "difficulty": "moderate",
+          "notes": "Consider potential off-target effects of morpholinos."
+        },
+        {
+          "priority": 2,
+          "title": "Pharmacological Inhibition of ERBB4",
+          "approach": "pharmacologic",
+          "system": "zebrafish embryo",
+          "perturbation": "Treat embryos with a selective ERBB4 inhibitor (e.g., AG1478) starting at 24 hpf.",
+          "readout": "Immunofluorescence imaging for cskl expression in periderm cells.",
+          "controls": "DMSO-treated control group.",
+          "primary_tissues_stages": "periderm at 48 hpf",
+          "expected_outcome_if_causal": "Reduced cskl expression in treated embryos compared to controls.",
+          "expected_outcome_if_not_causal": "No difference in cskl levels, indicating signaling independence.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper dosing to avoid toxicity in embryos."
+        }
+      ],
+      "overall_recommendation": "Start by focusing on the periderm at 48 hpf due to strong DeltaP values. The morpholino experiment is likely to provide clear evidence of causality, while the pharmacological approach can serve as an additional validation step. Subsequent testing in mesenchyme at stage 90 can help confirm findings across relevant tissues.",
+      "risks_and_confounders": [
+        "Potential compensatory signaling pathways may obscure results.",
+        "Morpholino or drug side effects could impact development, complicating interpretations."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||lck",
+      "rtk": "ERBB4",
+      "nrtk": "lck",
+      "novelty": "novel",
+      "mean_deltaP": 0.083987,
+      "computed_relation": "positive",
+      "n_significant_strata": 2,
+      "n_tissues": 2,
+      "priority_tissues": [
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.10915,
+          "abs_mean_deltaP": 0.10915,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "80"
+          ],
+          "mean_deltaP": 0.058824,
+          "abs_mean_deltaP": 0.058824,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:27.668729+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates lck expression in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "epidermis",
+          "stages": [
+            "96"
+          ],
+          "why_this_context": "Epidermis has the highest DeltaP, indicating a strong potential regulatory relationship.",
+          "priority": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "80"
+          ],
+          "why_this_context": "Eye shows a positive association with a slightly lower but still relevant DeltaP.",
+          "priority": 2
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Morpholino Knockdown",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Apply a morpholino targeting ERBB4 at 24 hpf.",
+          "readout": "Quantify lck expression using qPCR at 96 hpf.",
+          "controls": "Use a standard control morpholino and non-injected embryos.",
+          "primary_tissues_stages": "epidermis, 96 hpf",
+          "expected_outcome_if_causal": "Significant reduction in lck expression in ERBB4 knockdown embryos.",
+          "expected_outcome_if_not_causal": "No change in lck expression, suggesting alternative regulatory routes.",
+          "difficulty": "moderate",
+          "notes": "Ensure delivery of morpholino is effective for reliable results."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation via Ligand Treatment",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Administer EGF ligand at 48 hpf to activate ERBB4.",
+          "readout": "Assess lck levels using in situ hybridization in epidermis at 96 hpf.",
+          "controls": "Use untreated siblings and a non-specific ligand treatment.",
+          "primary_tissues_stages": "epidermis, 96 hpf",
+          "expected_outcome_if_causal": "Increased lck expression following ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No upregulation of lck expression, suggesting lack of direct functional relationship.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper timing of treatment to coincide with relevant developmental stages."
+        }
+      ],
+      "overall_recommendation": "Start by validating the causal link between ERBB4 and lck in the epidermis at 96 hpf using genetic perturbation. Follow up with pharmacologic activation of ERBB4 to further substantiate the findings in both epidermis and eye tissues at defined developmental stages.",
+      "risks_and_confounders": [
+        "Potential off-target effects from morpholino; compensatory mechanisms in lck regulation; incomplete signaling pathway knowledge."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||zap70",
+      "rtk": "ERBB4",
+      "nrtk": "zap70",
+      "novelty": "novel",
+      "mean_deltaP": 0.063771,
+      "computed_relation": "positive",
+      "n_significant_strata": 5,
+      "n_tissues": 3,
+      "priority_tissues": [
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "32"
+          ],
+          "mean_deltaP": 0.069114,
+          "abs_mean_deltaP": 0.069114,
+          "computed_relation": "positive",
+          "n_significant_strata": 3
+        },
+        {
+          "tissue": "mesenchyme",
+          "stages": [
+            "48"
+          ],
+          "mean_deltaP": 0.05735,
+          "abs_mean_deltaP": 0.05735,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.054161,
+          "abs_mean_deltaP": 0.054161,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:38.755080+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 signaling positively regulates ZAP70 expression in muscle tissues.",
+      "recommended_contexts": [
+        {
+          "tissue": "muscle",
+          "stages": [
+            "21",
+            "24",
+            "32"
+          ],
+          "why_this_context": "Muscle shows the highest DeltaP, indicating a strong potential causal relationship.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Genetic Knockdown Effects on ZAP70",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Morpholino oligonucleotide targeting ERBB4",
+          "readout": "qPCR analysis of zap70 mRNA levels in muscle tissue",
+          "controls": "Non-targeting Morpholino; wild-type embryos",
+          "primary_tissues_stages": "muscle at 21 hpf",
+          "expected_outcome_if_causal": "Significant reduction in zap70 expression upon ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No change in zap70 expression levels, indicating other regulatory mechanisms.",
+          "difficulty": "moderate",
+          "notes": "Ensure appropriate controls for specificity of Morpholino."
+        },
+        {
+          "priority": 2,
+          "title": "Pharmacologic Activation of ERBB4 and ZAP70 Measurement",
+          "approach": "pharmacologic",
+          "system": "zebrafish larvae",
+          "perturbation": "Administration of ERBB4 agonist (e.g., NRG1) at 24 hpf",
+          "readout": "Western blotting or immunofluorescence for ZAP70 protein levels in muscle tissue",
+          "controls": "Vehicle treatment control; pre-treatment with ERBB4 antagonist",
+          "primary_tissues_stages": "muscle at 24 hpf",
+          "expected_outcome_if_causal": "Increase in ZAP70 levels following activation of ERBB4.",
+          "expected_outcome_if_not_causal": "No increase in ZAP70 levels, showcasing non-specific effects of treatment.",
+          "difficulty": "moderate",
+          "notes": "Careful optimization of drug dosage and timing is essential."
+        }
+      ],
+      "overall_recommendation": "Start by implementing genetic knockdown of ERBB4 in muscle tissues at 21 hpf and assess the impact on zap70 expression. Subsequently, follow up with pharmacologic approaches to further validate the relationship in muscle at 24 hpf, using ERBB4 agonists to observe changes in ZAP70 levels. These experiments should build a strong case for causality.",
+      "risks_and_confounders": [
+        "Potential off-target effects from Morpholinos.",
+        "Non-specific effects of pharmacologic agents may confound results.",
+        "Developmental stage timing may influence signaling pathways."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||styk1a",
+      "rtk": "ERBB4",
+      "nrtk": "styk1a",
+      "novelty": "novel",
+      "mean_deltaP": 0.042857,
+      "computed_relation": "positive",
+      "n_significant_strata": 1,
+      "n_tissues": 1,
+      "priority_tissues": [
+        {
+          "tissue": "muscle",
+          "stages": [
+            "104"
+          ],
+          "mean_deltaP": 0.042857,
+          "abs_mean_deltaP": 0.042857,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:48.705876+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates styk1a in zebrafish muscle tissue during development.",
+      "recommended_contexts": [
+        {
+          "tissue": "muscle",
+          "stages": [
+            "104"
+          ],
+          "why_this_context": "This context has the highest mean DeltaP and consistency supporting the positive relationship.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown Effects on styk1a Expression",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Morpholino-mediated knockdown of ERBB4",
+          "readout": "Quantitative PCR (qPCR) analysis of styk1a mRNA levels",
+          "controls": "Non-targeting Morpholino control group",
+          "primary_tissues_stages": "muscle at 104 hpf",
+          "expected_outcome_if_causal": "Decrease in styk1a mRNA levels upon ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No change in styk1a levels would suggest ERBB4 does not regulate styk1a.",
+          "difficulty": "moderate",
+          "notes": "Ensure specific Morpholino design to minimize off-target effects."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation Modulates styk1a Expression",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treatment with ligand that activates ERBB4 (e.g., Neuregulin)",
+          "readout": "In situ hybridization for styk1a expression pattern",
+          "controls": "Untreated and baseline levels of styk1a expression",
+          "primary_tissues_stages": "muscle at 104 hpf",
+          "expected_outcome_if_causal": "Increased styk1a expression in response to ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in styk1a expression would suggest a lack of regulation.",
+          "difficulty": "moderate",
+          "notes": "Verify the effective concentration range for ligand treatment."
+        }
+      ],
+      "overall_recommendation": "Start with the ERBB4 knockdown experiment targeting muscle tissue at 104 hpf to assess the effects on styk1a expression. Follow up with ERBB4 activation studies to confirm the regulatory relationship. Due to the strong DeltaP correlation, these experiments should provide clear insights into the causative role of ERBB4 in regulating styk1a.",
+      "risks_and_confounders": [
+        "Potential compensatory mechanisms that could mask the effects of ERBB4 perturbation.",
+        "Off-target effects from genetic knockdowns or pharmacologic treatments.",
+        "Temporal window of RTK activation effect may not align perfectly with assay timing."
+      ]
+    },
+    {
+      "candidate_id": "ERBB4||ptk6b",
+      "rtk": "ERBB4",
+      "nrtk": "ptk6b",
+      "novelty": "novel",
+      "mean_deltaP": 0.038385,
+      "computed_relation": "positive",
+      "n_significant_strata": 3,
+      "n_tissues": 2,
+      "priority_tissues": [
+        {
+          "tissue": "neural",
+          "stages": [
+            "24",
+            "78"
+          ],
+          "mean_deltaP": 0.041721,
+          "abs_mean_deltaP": 0.041721,
+          "computed_relation": "positive",
+          "n_significant_strata": 2
+        },
+        {
+          "tissue": "eye",
+          "stages": [
+            "96"
+          ],
+          "mean_deltaP": 0.031714,
+          "abs_mean_deltaP": 0.031714,
+          "computed_relation": "positive",
+          "n_significant_strata": 1
+        }
+      ],
+      "generated_at": "2027-01-01T01:23:57.019488+00:00",
+      "model": "gpt-4o-mini",
+      "status": "ok",
+      "hypothesis": "ERBB4 positively regulates ptk6b during development in zebrafish.",
+      "recommended_contexts": [
+        {
+          "tissue": "neural",
+          "stages": [
+            "24",
+            "78"
+          ],
+          "why_this_context": "Strong DeltaP suggests significant interaction at early neural stages.",
+          "priority": 1
+        }
+      ],
+      "suggested_experiments": [
+        {
+          "priority": 1,
+          "title": "ERBB4 Knockdown and ptk6b Expression Assessment",
+          "approach": "genetic",
+          "system": "zebrafish embryo",
+          "perturbation": "Use morpholino oligonucleotides to knock down ERBB4 at 24 hpf.",
+          "readout": "Quantitative RT-PCR and in situ hybridization to assess ptk6b expression.",
+          "controls": "Control morpholino to evaluate non-specific effects; sibling controls for genetic consistency.",
+          "primary_tissues_stages": "neural at 24 hpf",
+          "expected_outcome_if_causal": "Reduced ptk6b levels following ERBB4 knockdown.",
+          "expected_outcome_if_not_causal": "No change in ptk6b expression despite ERBB4 knockdown, suggesting independent regulation.",
+          "difficulty": "moderate",
+          "notes": "Ensure proper morpholino design to avoid off-target effects."
+        },
+        {
+          "priority": 2,
+          "title": "ERBB4 Activation and ptk6b Activity Measurement",
+          "approach": "pharmacologic",
+          "system": "zebrafish larva",
+          "perturbation": "Treat with an ERBB4 agonist at 78 hpf.",
+          "readout": "Western blot analysis of ptk6b phosphorylation and activity.",
+          "controls": "DMSO treated controls to ensure the results are specific to the treatment.",
+          "primary_tissues_stages": "neural at 78 hpf",
+          "expected_outcome_if_causal": "Increased ptk6b phosphorylation following ERBB4 activation.",
+          "expected_outcome_if_not_causal": "No change in ptk6b activity despite ERBB4 stimulation, indicating a lack of regulation.",
+          "difficulty": "moderate",
+          "notes": "Carefully time drug treatment to coincide with expected signaling dynamics."
+        }
+      ],
+      "overall_recommendation": "Start experimentation in neural tissue at 24 hpf to assess the impact of ERBB4 knockdown on ptk6b expression levels. Follow with pharmacologic activation of ERBB4 at 78 hpf, measuring downstream effects on ptk6b activity to establish causality.",
+      "risks_and_confounders": [
+        "Potential compensatory mechanisms if ERBB4 is knocked down; off-target effects from morpholinos could affect downstream signaling.",
+        "Timing of pharmacologic treatment may not align perfectly with peak NRTK activity."
       ]
     }
   ]

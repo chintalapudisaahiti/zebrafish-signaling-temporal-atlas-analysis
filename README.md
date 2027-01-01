@@ -12,7 +12,7 @@ Run the scripts in `code/`. They read and write the `data/` directory. Commands 
 
 Tyrosine kinases regulate vertebrate embryogenesis through signaling relationships that vary across tissues and developmental stages. Zebrafish (*Danio rerio*), with its rapid development and rich single-cell atlases, provides a powerful system for discovering and prioritizing candidate RTK→NRTK dependencies for experimental validation of developmental signaling mechanisms.
 
-We present the Zebrafish Tyrosine Kinase Temporal Atlas, a data-driven, minimal-assumption framework for discovering and prioritizing tissue- and stage-resolved receptor tyrosine kinase (RTK) to non-receptor tyrosine kinase (NRTK) candidate dependencies from the DanioCell single-cell transcriptomic dataset. Rather than relying primarily on static pathway knowledge, co-expression, or fitted network models, the framework uses the biological RTK→NRTK orientation and introduces a causal-strength statistic that measures how much NRTK detection probability differs between RTK-positive and RTK-negative cells within the same tissue and developmental stage. This statistic is used for candidate discovery rather than as evidence of biochemical causation. Analysis of 76 RTKs and 43 NRTKs defined 3,268 possible pairs across 20 tissues and 63 developmental-stage labels, with 3,008 showing a significant dependency in at least one tissue–stage context. Evaluating contexts independently preserves transient and tissue-restricted relationships and reconstructs developmental trajectories showing when candidate dependencies emerge, strengthen, weaken, disappear, recur, or change sign. To assess prior evidence, we developed an AI-assisted literature pipeline that classifies support for each candidate, links supported relationships to relevant literature, and identifies literature-unresolved relationships; an AI-based module then proposes context-specific experimental strategies for unresolved candidates. Independently, directed RTK→NRTK relationships from zebrafish KEGG pathway graphs provide a positive-control benchmark for recovery of established signaling structure.
+We present the Zebrafish Tyrosine Kinase Temporal Atlas, a data-driven, minimal-assumption framework for discovering and prioritizing tissue- and stage-resolved receptor tyrosine kinase (RTK) to non-receptor tyrosine kinase (NRTK) candidate dependencies from the DanioCell single-cell transcriptomic dataset. Rather than relying primarily on static pathway knowledge, co-expression, or fitted network models, the framework uses the biological RTK→NRTK orientation and introduces a causal-strength statistic that measures how much NRTK detection probability differs between RTK-positive and RTK-negative cells within the same tissue and developmental stage. This statistic is used for candidate discovery rather than as evidence of biochemical causation. Analysis of 76 RTKs and 43 NRTKs defined 3,268 possible pairs across 20 tissues and 63 developmental-stage labels, with 3,039 showing a significant dependency in at least one tissue–stage context. Evaluating contexts independently preserves transient and tissue-restricted relationships and reconstructs developmental trajectories showing when candidate dependencies emerge, strengthen, weaken, disappear, recur, or change sign. To assess prior evidence, we developed an AI-assisted literature pipeline that classifies support for each candidate, links supported relationships to relevant literature, and identifies literature-unresolved relationships; an AI-based module then proposes context-specific experimental strategies for unresolved candidates. Independently, directed RTK→NRTK relationships from zebrafish KEGG pathway graphs provide a positive-control benchmark for recovery of established signaling structure.
 
 The Atlas therefore integrates minimal-assumption candidate discovery, temporal localization, literature evidence and references, pathway-based benchmarking, and experimental hypothesis generation to identify which RTK→NRTK relationships merit investigation, where they should be examined, and when perturbational testing during development may be most informative.
 
@@ -64,9 +64,9 @@ Two count rows are two genes, with one exception. The mapping does not merge sym
 | `data/rtk_list.csv` | Released RTK table (82 rows) |
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
 | `data/candidate_pairs.csv` | Released significant summary (27,138 tissue rows) |
-| `data/literature_results.csv` | Released literature survey (3,008 pairs) |
-| `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,512 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
-| `data/experiment_plans/` | Released experiment plans for the 2,636 literature-unresolved pairs |
+| `data/literature_results.csv` | Released literature survey (3,039 pairs) |
+| `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,595 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
+| `data/experiment_plans/` | Released experiment plans for the 2,661 literature-unresolved pairs |
 | `data/supplementary/` | Supplementary Tables S1 and S2 |
 | `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
@@ -216,7 +216,7 @@ python code/KEGG_Random_Set_Permutation_Test.py
 | | |
 |--|--|
 | Input | `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant_summary.csv`, `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, `code/.env` |
-| Output | The stage directories above. `data/literature_results.csv` is the released survey (3,008 pairs) |
+| Output | The stage directories above. `data/literature_results.csv` is the released survey (3,039 pairs) |
 
 ```bash
 python code/Literature_Analysis_for_RTK_NRTK_Causality.py
@@ -247,12 +247,12 @@ Resume is the default; the run checkpoints to the JSONL after every pair. `--ove
 
 `survey_results.json` is written by the literature survey final stage and is not in this repository, so run that stage first. `--assume-novel` treats every pair in the significant summary as novel instead, which is a different and much larger candidate set.
 
-The released run used `gpt-4o-mini` on 22–23 July 2026 and produced 2,636 plans, one per literature-unresolved pair, holding 5,871 experiments in total. The CSV has one row per experiment and the JSON one record per pair.
+The released plans use `gpt-4o-mini` and hold 2,661 plans, one per literature-unresolved pair, with 5,930 experiments in total. 2,631 were generated on 22–23 July 2026; the 30 for ERBB4 pairs were generated on 1 January 2027, after the two ERBB4 matrix rows were combined. The CSV has one row per experiment and the JSON one record per pair.
 
 Two things to know when reading the released plans.
 
 - Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b` (see [docs/Gene_Identity_ERBB4_and_ephb3b.md](docs/Gene_Identity_ERBB4_and_ephb3b.md)). `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
-- The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 239 of the 2,636 plans those counts are higher than the current table gives; the other 2,397 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
+- The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 237 of the 2,661 plans those counts are higher than the current table gives; the other 2,424 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
 
 ## Supplementary tables
 
@@ -275,9 +275,9 @@ python code/Build_Supplementary_Tables.py
 | Check | Released value |
 |-------|----------------|
 | `data/candidate_pairs.csv` | 27,138 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
-| `data/literature_results.csv` | 3,008 data rows |
-| `data/experiment_plans/novel_experiment_suggestions.json` | 2,636 plans |
-| `data/experiment_plans/novel_experiment_suggestions.csv` | 5,871 data rows, one per experiment |
+| `data/literature_results.csv` | 3,039 data rows |
+| `data/experiment_plans/novel_experiment_suggestions.json` | 2,661 plans |
+| `data/experiment_plans/novel_experiment_suggestions.csv` | 5,930 data rows, one per experiment |
 | `data/rtk_list.csv` / `data/nrtk_list.csv` | 82 and 47 data rows |
 | `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` | 41 flow pairs; 4 pathway IDs |
 | `data/pathway_json/` | 195 JSON maps |
