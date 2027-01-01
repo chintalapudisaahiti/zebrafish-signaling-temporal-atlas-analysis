@@ -6,6 +6,29 @@ It unifies material that previously lived in several files (listed at the end). 
 
 ---
 
+## Update, 1 January 2027: the ERBB4 pairs
+
+Every count below describes the run of 17-22 July 2026 over 3,008 pairs, and is kept as the record of that run.
+
+Combining the two ERBB4 matrix rows (see [Gene_Identity_ERBB4_and_ephb3b.md](Gene_Identity_ERBB4_and_ephb3b.md)) added 31 candidate pairs, which were put through the same code with the same settings on 1 January 2027: `gpt-4o-mini`, Stage 2 with spaCy lemmatization and embeddings on at threshold 0.42. Stage 1 retrieved 102 pair-PMID records over 62 papers for 25 of the 31 pairs; Stage 2 kept 83 records over 47 papers for 22 pairs; Stage 3 found 10 supporting records for 6 pairs, all tier A (frk, fyna, jak2a, src, tec, tyk2). The remaining 25 pairs are literature-unresolved, and all 6 supported pairs are `literature_broader`, so the two context overlaps are unchanged.
+
+The released tables therefore now cover **3,039** pairs:
+
+| | July 2026 run | Released tables |
+|--|--|--|
+| Pairs surveyed | 3,008 | **3,039** |
+| Stage 1 pair-PMID records / pairs | 6,685 / 1,582 | **6,787 / 1,607** |
+| Stage 2 records / pairs | 5,512 / 1,475 | **5,595 / 1,497** |
+| Stage 3 supporting records / pairs | 628 / 372 | **638 / 378** |
+| Tiers A / B / C | 359 / 1 / 12 | **365 / 1 / 12** |
+| Literature-unresolved | 2,636 | **2,661** |
+| Experiment plans | 2,636 | **2,661** (5,930 experiments) |
+| Pair-tissue rows in the screen | 26,868 | **27,138** |
+
+The funnel closes as 1,432 with no PubMed hit + 110 whose papers were all rejected at Stage 2 + 1,119 with a wrong or insufficient edge = 2,661.
+
+---
+
 ## 1. Place in the larger project
 
 ```
