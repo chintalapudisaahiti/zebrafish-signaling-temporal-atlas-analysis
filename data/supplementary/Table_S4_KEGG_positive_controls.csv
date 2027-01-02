@@ -1,0 +1,42 @@
+pathway_id,pathway_title,rtk_family,nrtk_family,receptor,target,shortest_path_length,testable_contexts,screen_positive_P,screen_positive_N
+dre04012,ErbB signaling pathway,EGFR family [OT],ABL family,egfra,abl1,2,1000,176,1
+dre04012,ErbB signaling pathway,EGFR family [OT],ABL family,egfra,abl2,2,1000,82,0
+dre04012,ErbB signaling pathway,EGFR family [OT],FAK family,egfra,ptk2aa,2,1000,110,1
+dre04012,ErbB signaling pathway,EGFR family [OT],FAK family,egfra,ptk2ab,2,1000,152,6
+dre04012,ErbB signaling pathway,EGFR family [OT],SRC family,egfra,src,1,1000,147,2
+dre04370,VEGF signaling pathway,VEGFR family [OT],FAK family,kdr,ptk2aa,1,1000,44,0
+dre04370,VEGF signaling pathway,VEGFR family [OT],FAK family,kdr,ptk2ab,1,1000,41,0
+dre04370,VEGF signaling pathway,VEGFR family [OT],SRC family,kdr,src,1,1000,15,0
+dre04510,Focal adhesion,EGFR family [OT],FAK family,egfra,ptk2aa,1,1000,110,1
+dre04510,Focal adhesion,EGFR family [OT],FAK family,egfra,ptk2ab,1,1000,152,6
+dre04510,Focal adhesion,EGFR family [OT],FAK family,erbb2,ptk2aa,1,1000,163,0
+dre04510,Focal adhesion,EGFR family [OT],FAK family,erbb2,ptk2ab,1,1000,213,1
+dre04510,Focal adhesion,EGFR family [OT],SRC family,egfra,src,2,1000,147,2
+dre04510,Focal adhesion,EGFR family [OT],SRC family,erbb2,src,2,1000,199,0
+dre04510,Focal adhesion,INSR family [OT],FAK family,igf1ra,ptk2aa,1,1000,145,0
+dre04510,Focal adhesion,INSR family [OT],FAK family,igf1ra,ptk2ab,1,1000,149,0
+dre04510,Focal adhesion,INSR family [OT],FAK family,igf1rb,ptk2aa,1,1000,142,0
+dre04510,Focal adhesion,INSR family [OT],FAK family,igf1rb,ptk2ab,1,1000,123,0
+dre04510,Focal adhesion,INSR family [OT],SRC family,igf1ra,src,2,1000,167,0
+dre04510,Focal adhesion,INSR family [OT],SRC family,igf1rb,src,2,1000,148,1
+dre04510,Focal adhesion,MET family,FAK family,met,ptk2aa,1,1000,84,0
+dre04510,Focal adhesion,MET family,FAK family,met,ptk2ab,1,1000,84,3
+dre04510,Focal adhesion,MET family,SRC family,met,src,2,1000,66,6
+dre04510,Focal adhesion,PDGFR family [OT],FAK family,pdgfra,ptk2aa,1,1000,83,6
+dre04510,Focal adhesion,PDGFR family [OT],FAK family,pdgfra,ptk2ab,1,1000,63,39
+dre04510,Focal adhesion,PDGFR family [OT],FAK family,pdgfrb,ptk2aa,1,1000,62,2
+dre04510,Focal adhesion,PDGFR family [OT],FAK family,pdgfrb,ptk2ab,1,1000,32,18
+dre04510,Focal adhesion,PDGFR family [OT],SRC family,pdgfra,src,2,1000,60,28
+dre04510,Focal adhesion,PDGFR family [OT],SRC family,pdgfrb,src,2,1000,31,14
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,flt4,ptk2aa,1,1000,52,0
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,flt4,ptk2ab,1,1000,38,6
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,kdr,ptk2aa,1,1000,44,0
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,kdr,ptk2ab,1,1000,41,0
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,kdrl,ptk2aa,1,1000,51,1
+dre04510,Focal adhesion,VEGFR family [OT],FAK family,kdrl,ptk2ab,1,1000,48,2
+dre04510,Focal adhesion,VEGFR family [OT],SRC family,flt4,src,2,1000,19,3
+dre04510,Focal adhesion,VEGFR family [OT],SRC family,kdr,src,2,1000,15,0
+dre04510,Focal adhesion,VEGFR family [OT],SRC family,kdrl,src,2,1000,35,2
+dre04540,Gap junction,EGFR family [OT],SRC family,egfra,src,1,1000,147,2
+dre04540,Gap junction,PDGFR family [OT],SRC family,pdgfra,src,1,1000,60,28
+dre04540,Gap junction,PDGFR family [OT],SRC family,pdgfrb,src,1,1000,31,14

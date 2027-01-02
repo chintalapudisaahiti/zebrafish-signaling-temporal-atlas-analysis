@@ -65,8 +65,8 @@ Two count rows are two genes, with one exception. The mapping does not merge sym
 | `data/nrtk_list.csv` | Released NRTK table (47 rows) |
 | `data/candidate_pairs.csv` | Released significant summary (27,138 tissue rows) |
 | `data/literature_results.csv` | Released literature survey (3,039 pairs) |
-| `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,595 rows). `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
-| `data/experiment_plans/` | Released experiment plans for the 2,661 literature-unresolved pairs |
+| `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,595 rows). `supports_edge` is the grader's own call and `audit_supports_edge` the call after the January 2027 quote-level audit. `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
+| `data/experiment_plans/` | Released experiment plans for the 2,840 literature-unresolved pairs |
 | `data/supplementary/` | Supplementary Tables S1 and S2 |
 | `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
@@ -247,12 +247,12 @@ Resume is the default; the run checkpoints to the JSONL after every pair. `--ove
 
 `survey_results.json` is written by the literature survey final stage and is not in this repository, so run that stage first. `--assume-novel` treats every pair in the significant summary as novel instead, which is a different and much larger candidate set.
 
-The released plans use `gpt-4o-mini` and hold 2,661 plans, one per literature-unresolved pair, with 5,930 experiments in total. 2,631 were generated on 22–23 July 2026; the 30 for ERBB4 pairs were generated on 1 January 2027, after the two ERBB4 matrix rows were combined. The CSV has one row per experiment and the JSON one record per pair.
+The released plans use `gpt-4o-mini` and hold 2,840 plans, one per literature-unresolved pair, with 6,338 experiments in total. 2,631 were generated on 22–23 July 2026; the 30 for ERBB4 pairs were generated on 1 January 2027, after the two ERBB4 matrix rows were combined; the remaining 179 were generated on 1 January 2027 for pairs that the literature audit moved into the unresolved set. The CSV has one row per experiment and the JSON one record per pair.
 
 Two things to know when reading the released plans.
 
 - Gene symbols are as the survey supplied them. 38 plans are for a pair whose symbol is the bare `ephb3`, and 45 plans mention bare `ephb3` somewhere in their text; a further 39 are for `ephb3a`. In this dataset bare `ephb3` is `ephb3b` (see [docs/Gene_Identity_ERBB4_and_ephb3b.md](docs/Gene_Identity_ERBB4_and_ephb3b.md)). `ephb3a` is a separate gene and is correct as written. The plan text is kept exactly as generated, so the old label is still in it.
-- The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 237 of the 2,661 plans those counts are higher than the current table gives; the other 2,424 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
+- The tissue and stage counts inside each plan (`n_significant_strata`, `n_tissues`, `priority_tissues`) come from the significant table as it stood in July 2026, before the repeated comparisons were removed from it. For 237 of the 2,840 plans those counts are higher than the current table gives; the other 2,603 agree. The pairs themselves, the tissues and the stages are unaffected. Rerun the script to regenerate the plans against the current tables.
 
 ## Supplementary tables
 
@@ -262,6 +262,7 @@ Two things to know when reading the released plans.
 |--|--|
 | Input | `data/RTK_NRTK_Gene_Mapping/rtk_nrtk_gene_mapping.json`, `data/rtk_list.csv`, `data/nrtk_list.csv`, `data/rtk_nrtk_full_list_causal_strength/full_list_causal_strength_significant.csv` |
 | Output | `data/supplementary/Table_S1_kinase_inventory.csv`, `data/supplementary/Table_S2_screen_positive_contexts.csv` |
+| Also in `data/supplementary/` | `Table_S4_KEGG_positive_controls.csv`, `Table_S5_literature_results.csv`, `Table_S6_literature_audit.csv`, built by `code/Build_Supplementary_Tables_S4_S6.py` |
 
 ```bash
 python code/Build_Supplementary_Tables.py
@@ -269,6 +270,17 @@ python code/Build_Supplementary_Tables.py
 
 - **Table S1** has one row per mapped kinase (122: 78 RTKs and 44 NRTKs), with its identifiers and whether it was screened (119 were). `exclusion_reason` says why a kinase was not screened. `sur2023_row_name` gives the main matrix row; for `ERBB4` the screen also reads `ERBB4 (1 of many)`. `n_source_records` and `source_row_names` trace the 129 rows of `rtk_list.csv` and `nrtk_list.csv` to the mapped kinases.
 - **Table S2** has one row per screen-positive pair, tissue, and stage (120,024 rows), with cell counts, detection probabilities, ΔP, the test used, and its p-value. The values are copied unchanged from the significant table; only the column names differ.
+- **Table S4** has one row per KEGG pathway-instance pair (41 rows): map, kinase families, shortest path length, testable contexts, and screen-positive contexts by sign.
+- **Table S5** is `data/literature_results.csv` under its manuscript name: one row per candidate pair (3,039 rows).
+- **Table S6** has one row for each of the 378 pairs that Stage 3 called supported (378 rows), with the audited verdict and the PMIDs retained and discarded.
+
+## The January 2027 literature audit
+
+Stage 3 of the literature survey over-counted support. It accepted quotes that list kinases without relating them, quotes naming a different protein whose symbol resembles the queried one (`SRC-1` the transcriptional coactivator for SRC, "Yes1-associated transcriptional regulator" which is YAP, the cell line `Kit 225`, and "TECs" meaning epithelial cells rather than TEC kinase), and quotes about the right receptor with an unrelated partner.
+
+Every supporting record was therefore re-read against its queried pair and kept only where the quote asserts a relationship between that receptor and that non-receptor kinase. This reduced support from 638 records over 378 pairs to **291 records over 199 pairs** (193 Tier A, 1 Tier B, 5 Tier C) across 161 papers, and raised the literature-unresolved set from 2,661 to 2,840 pairs. The audit was generous where a gene appeared under a protein alias or its ligand, and counted direct links in either direction, so 199 is an upper bound.
+
+**The audit was carried out by a language model (Claude, Anthropic), not by expert review.** Its per-pair outcome is released as Table S6 so that individual calls can be rechecked, and `literature_evidence_trimmed.csv` keeps the grader's original `supports_edge` column alongside `audit_supports_edge`.
 
 ## Check a run against the released tables
 
@@ -276,8 +288,8 @@ python code/Build_Supplementary_Tables.py
 |-------|----------------|
 | `data/candidate_pairs.csv` | 27,138 data rows; columns `NRTK`, `RTK`, `Tissue`, `stages` |
 | `data/literature_results.csv` | 3,039 data rows |
-| `data/experiment_plans/novel_experiment_suggestions.json` | 2,661 plans |
-| `data/experiment_plans/novel_experiment_suggestions.csv` | 5,930 data rows, one per experiment |
+| `data/experiment_plans/novel_experiment_suggestions.json` | 2,840 plans |
+| `data/experiment_plans/novel_experiment_suggestions.csv` | 6,338 data rows, one per experiment |
 | `data/rtk_list.csv` / `data/nrtk_list.csv` | 82 and 47 data rows |
 | `RTK_NRTK_KEGG_Flow_Pairs_Compiled.json` | 41 flow pairs; 4 pathway IDs |
 | `data/pathway_json/` | 195 JSON maps |
