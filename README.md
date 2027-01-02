@@ -67,7 +67,7 @@ Two count rows are two genes, with one exception. The mapping does not merge sym
 | `data/literature_results.csv` | Released literature survey (3,039 pairs) |
 | `data/literature_evidence/literature_evidence_trimmed.csv` | Paper-level grades behind the survey, one row per pair and PMID (5,595 rows). `supports_edge` is the grader's own call and `audit_supports_edge` the call after the January 2027 quote-level audit. `verbatim_quote` holds short excerpts from PubMed abstracts, cited by PMID; full abstracts are not included |
 | `data/experiment_plans/` | Released experiment plans for the 2,840 literature-unresolved pairs |
-| `data/supplementary/` | Supplementary Tables S1 and S2 |
+| `data/supplementary/` | Supplementary Tables S1, S2 and S4–S6 |
 | `code/outputs/` | Literature-stage and experiment-plan files. This directory is gitignored |
 
 `candidate_pairs.csv` has one row per NRTK, RTK, and tissue, with the significant stages in `stages`. `literature_results.csv` has one row per pair.
